@@ -135,7 +135,7 @@
    "$25/mo more without Gymdesk Payments",
    "Door access ($100/mo) and branded app ($100/mo) are add-ons"
   ],
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-11-29",
   "add_ons": "Branded member app (your gym's own App Store and Google Play listing) $100/mo, first month free; door access $100/mo for up to 3 doors, then $29 per extra door (pricing page, checked 2026-11-13); SMS is a usage-based add-on (monthly fee for a texting number plus a per-message rate, varies by region; amounts not published). Email and push notifications included (SMS page, checked 2026-11-24)"
  },
  {
@@ -767,7 +767,7 @@
    "Payment processing rates are not published",
    "Contract and cancellation terms are not published"
   ],
-  "last_verified": "2026-11-12",
+  "last_verified": "2026-11-29",
   "who_html": "<p>Studio Helper describes itself as studio management software for music studios, yoga studios, dance studios, martial arts dojos and other teaching studios (music, dance, fitness, sports, martial arts). The testimonials on its homepage come mostly from music teaching businesses, including a studio with 5 teachers and more than 100 students. Features it lists: a real-time calendar for students, teachers and staff with room and teacher scheduling, reminders and attendance tracking; online invoicing and payments; payroll, expense and inventory tracking; built-in reports for key metrics and tax returns; permissions per role; student skill updates with parent alerts; mass email messaging; to-do assignments; and embedding into your existing website to show availability.</p>",
   "compare_html": "<p>For a solo music teacher, flat-priced tools cost less on paper: <a href=\"/tools/duet/\">Duet</a> ($9/mo), <a href=\"/tools/my-music-staff/\">My Music Staff</a> ($16.95/mo plus $4.95 per extra teacher) and <a href=\"/tools/fons/\">Fons</a> ($19.95/mo). At Studio Helper's published rate, 40 students works out to $60/mo and 100 students to $75/mo. <a href=\"/tools/teach-n-go/\">Teach 'n Go</a> is $79/mo for up to 100 live students, so the two are close for a mid-size multi-teacher studio; Studio Helper adds payroll, expense and inventory tracking. <a href=\"/tools/mysymphony/\">mySymphony</a> charges $0.25 per booked lesson rather than per student. See <a href=\"/best-music-lesson-studio-software/\">music lesson studio software compared</a>, <a href=\"/studios/music-lessons/\">all music lesson studio tools</a> and <a href=\"/best-dance-studio-software/\">dance studio software</a>.</p>"
  },
@@ -826,7 +826,7 @@
    "Free plan card rate is 4.99% + $0.30",
    "Trial and contract terms not published on pricing page"
   ],
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-11-29",
   "autopay": "Yes: pro-rated recurring billing (pricing page)",
   "parent_portal": "Members app for booking, purchases and profile updates (pricing page)",
   "add_ons": "Branded App (white-labeled member app with your branding and logo, check-ins, class booking, workout tracking, push notifications) $97/mo; Train $79/mo; Grow $329/mo (pricing page FAQ, checked 2026-11-13). Black Friday: 30% off any PushPress product incl. Branded App for the first 6 months, sign up by Dec 11, 2026",
@@ -837,7 +837,8 @@
   "name": "Recess",
   "website": "https://www.recess.tv/",
   "trades": [
-   "martial"
+   "martial",
+   "dance"
   ],
   "free_trial": "Not applicable (free; no monthly fee)",
   "contract": "No setup fee, contract or minimum (features page)",
@@ -858,7 +859,8 @@
   "sources": [
    "https://www.recess.tv/pricing",
    "https://www.recess.tv/martial-arts-school-software",
-   "https://www.recess.tv/features"
+   "https://www.recess.tv/features",
+   "https://www.recess.tv/dance-studio-software"
   ],
   "best_for": "Schools willing to pass a ~5% checkout fee to families instead of paying a subscription",
   "starting_price": "$0/mo (members pay ~5% at checkout)",
@@ -871,7 +873,7 @@
    "Members pay about 5% on every checkout payment",
    "Exact fee is described as 'about 5%', not a fixed published rate"
   ],
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "autopay": "Yes: memberships with automatic retry of failed payments (pricing page)",
   "parent_portal": "Family accounts: several children under one payer and one login (pricing page)"
  },
@@ -1151,7 +1153,7 @@
    "Price rises $10/mo per bookable calendar up to 7",
    "Card processing rates not published on pricing page"
   ],
-  "last_verified": "2026-11-27"
+  "last_verified": "2026-11-29"
  },
  {
   "slug": "trio",
@@ -1557,7 +1559,7 @@
    "Branded app costs extra ($93/mo+ plus $169 setup)",
    "No published free trial or processing rates"
   ],
-  "last_verified": "2026-11-10",
+  "last_verified": "2026-11-29",
   "who_html": "<p>Jackrabbit sells one class-management product to gymnastics gyms, swim schools, cheer programs, music schools and dance studios, and markets a dance edition as Jackrabbit Dance. It says it has served 7,000+ businesses since 2004. Dance features it lists: automated tuition billing, recital planning, costume sizing and ordering, policies and waivers by class or by recreational vs competitive level, parent engagement tools and an integration marketplace.</p>",
   "compare_html": "<p>Jackrabbit's $49/mo entry price is in the same range as <a href=\"/tools/studio-pro/\">Studio Pro</a> ($49/mo, unlimited students) and <a href=\"/tools/akada/\">Akada</a> ($60/mo flat), but Jackrabbit rises with student count and the higher tiers aren't published. <a href=\"/tools/studio-director/\">The Studio Director</a> publishes its full student-count table. See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },
@@ -1617,7 +1619,7 @@
    "1.35% tech fee if you use a third-party payment processor",
    "Contract terms not published"
   ],
-  "last_verified": "2026-11-21",
+  "last_verified": "2026-11-29",
   "who_html": "<p>Studio Pro is the current name of DanceStudio-Pro (dancestudio-pro.com now redirects to gostudiopro.com/dance). It also sells versions for cheer, gymnastics and other class programs and says it serves 7,000+ educators. It offers free data import from a spreadsheet.</p>",
   "compare_html": "<p>Studio Pro and <a href=\"/tools/akada/\">Akada</a> are both flat-priced with recital and costume tools; Akada is $60/mo with every feature and Studio Pro is $49-$165/mo by plan. See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },
@@ -1663,7 +1665,7 @@
    "Contract terms not published",
    "Processing rates not published"
   ],
-  "last_verified": "2026-11-10",
+  "last_verified": "2026-11-29",
   "who_html": "<p>Akada is a family-run company that says it has built dance studio software for over 30 years (one homepage testimonial refers to its older Danceworks product). Features it lists: online registration with approvals, class scheduling with conflict finding, tuition billing and digital payments, staff time tracking, performance and recital scheduling with costume sizing and billing, 200+ reports, free texting and 2-way messaging, and two apps (Akada Portal for families, Akada Studio for instructors).</p>",
   "compare_html": "<p>Akada's $60/mo flat price sits between <a href=\"/tools/studio-pro/\">Studio Pro</a> Essentials ($49/mo) and Premier ($79/mo). See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },
@@ -1732,7 +1734,7 @@
    "No free trial published",
    "Processing rates not published"
   ],
-  "last_verified": "2026-11-21",
+  "last_verified": "2026-11-29",
   "who_html": "<p>The Studio Director markets itself mainly to dance studios and gymnastics businesses and also lists cheer, fitness, martial arts, music, pilates, yoga and youth sports. Features it lists: texting and email with drip campaigns, virtual class links, events and recitals with ticket sales, stored card and bank payments, online enrollment through a parent portal, reports, and costume management with preloaded vendor size charts.</p>",
   "compare_html": "<p>For a studio under 100 students using built-in payments, The Studio Director's $39/mo is below <a href=\"/tools/studio-pro/\">Studio Pro</a> ($49/mo) and <a href=\"/tools/akada/\">Akada</a> ($60/mo). See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },

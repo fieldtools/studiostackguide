@@ -214,5 +214,35 @@
   "url": "https://goteamup.com/",
   "program": "No affiliate program checked or joined (non-affiliate)",
   "status": "plain"
+ },
+ "finegym": {
+  "url": "https://www.finegym.io/pricing",
+  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+  "status": "plain"
+ },
+ "stepsi": {
+  "url": "https://www.stepsi.dance/pricing",
+  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+  "status": "plain"
+ },
+ "spoteca": {
+  "url": "https://spoteca.com/dance-studio-management-software",
+  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+  "status": "plain"
+ },
+ "userssolutions": {
+  "url": "https://users.solutions/pricing.html",
+  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+  "status": "plain"
+ },
+ "squareappointments": {
+  "url": "https://squareup.com/us/en/appointments/pricing",
+  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+  "status": "plain"
+ },
+ "stripe": {
+  "url": "https://stripe.com/pricing",
+  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+  "status": "plain"
  }
 }
