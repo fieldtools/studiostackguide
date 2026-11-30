@@ -6,6 +6,7 @@ R = Path(__file__).parent; D = R/"data"; OUT = R/"dist"
 site = json.loads((D/"site.json").read_text()); aff = json.loads((D/"affiliates.json").read_text())
 tools = {t["slug"]: t for t in json.loads((D/"tools.json").read_text())}
 trades = json.loads((D/"trades.json").read_text())
+current_offers = json.loads((D/"current_offers.json").read_text()).get("offers", [])
 PAGE_FILES = sorted((D/"pages").glob("*.json"))
 pages = [json.loads(p.read_text()) for p in PAGE_FILES]
 BASE, LC = site["base_url"].rstrip("/"), site["last_checked"]
@@ -128,6 +129,64 @@ def toolcard(x, full=False):
             f'<p class="src">Source: <a href="{e(x["sources"][0])}" rel="nofollow">vendor pricing page</a> · verified {x.get("last_verified") or LC}</p></article>')
 def trustbar(d=None):
     return f'<p class="trust"><span>✔ Last verified {d or LC}</span><span>✔ Prices linked to vendor sources</span><span><a href="/about/">✔ Our methodology</a></span><span><a href="/disclosure/">Affiliate disclosure</a></span></p><p class="note disc">We may earn a commission if you buy through some links on this site. It doesn&rsquo;t change our rankings. <a href="/disclosure/">Disclosure</a></p>'
+
+# Dated vendor promo notes (data/current_offers.json). Omitted once ends_at (UTC) has passed.
+BUILD_AT = None  # set to a timezone-aware UTC datetime to simulate a future build
+def now_utc():
+    return BUILD_AT or datetime.datetime.now(datetime.timezone.utc)
+def offer_end(o):
+    if o.get("ends_at"):
+        return datetime.datetime.fromisoformat(o["ends_at"].replace("Z", "+00:00"))
+    if o.get("remove_on"):  # date-only, omitted on or after this UTC date (TradeStackGuide-style)
+        return datetime.datetime.combine(datetime.date.fromisoformat(o["remove_on"]), datetime.time.min, tzinfo=datetime.timezone.utc)
+    return None
+OFFERS_BY_ID = {o["id"]: o for o in current_offers}
+def offer_is_active(o):
+    end = offer_end(o)
+    return True if end is None else now_utc() < end
+def require_offer(oid):
+    o = OFFERS_BY_ID.get(oid)
+    if not o:
+        raise ValueError(f"unknown promo id {oid!r} (not in data/current_offers.json)")
+    return o
+def expand_promos(text):
+    """Resolve {{promo:id}}active{{else}}expired{{/promo}} and {{promo_any:id,id}}...{{/promo_any}}."""
+    if not isinstance(text, str) or "{{promo" not in text:
+        return text
+    def one(m):
+        o = require_offer(m.group(1))
+        body = m.group(2)
+        if "{{else}}" in body:
+            active, expired = body.split("{{else}}", 1)
+        else:
+            active, expired = body, ""
+        return active if offer_is_active(o) else expired
+    text = re.sub(r"\{\{promo:([a-z0-9-]+)\}\}(.*?)\{\{/promo\}\}", one, text, flags=re.S)
+    def any_(m):
+        ids = [i.strip() for i in m.group(1).split(",") if i.strip()]
+        if any(offer_is_active(require_offer(i)) for i in ids):
+            return m.group(2)
+        return ""
+    return re.sub(r"\{\{promo_any:([a-z0-9,-]+)\}\}(.*?)\{\{/promo_any\}\}", any_, text, flags=re.S)
+def expand_obj(o):
+    if isinstance(o, str): return expand_promos(o)
+    if isinstance(o, list): return [expand_obj(x) for x in o]
+    if isinstance(o, dict): return {k: expand_obj(v) for k, v in o.items()}
+    return o
+def current_offers_html(tool_slugs):
+    """Dated vendor promo notes. Omitted once each offer's ends_at has passed. Never invent figures."""
+    slugs = set(tool_slugs or [])
+    blocks = []
+    for o in current_offers:
+        if not offer_is_active(o):
+            continue
+        if slugs.isdisjoint(o.get("tool_slugs") or []):
+            continue
+        blocks.append(f'<section>{o["body_html"]}<p class="src">Source: <a href="{e(o["source_url"])}" rel="nofollow noopener">{e(o.get("source_label") or o["source_url"])}</a> · verified {o.get("last_verified") or LC}</p></section>')
+    if not blocks:
+        return ""
+    title = "Current offers" if len(blocks) > 1 else "Current offer"
+    return f'<aside class="current-offers" aria-label="{title}"><h2>{title}</h2>{"".join(blocks)}</aside>'
 
 def layout(path, title, desc, body, schema=None):
     nav = "".join(f'<a href="/studios/{t["slug"]}/">{t["name"]}</a>' for t in trades)
@@ -252,6 +311,9 @@ def similar(x, k=4):
     return f"<section class='related'><h2>Similar tools</h2><ul>{li}</ul></section>"
 
 def build():
+    global tools, pages
+    tools = {t["slug"]: expand_obj(t) for t in json.loads((D/"tools.json").read_text())}
+    pages = [expand_obj(json.loads(pf.read_text())) for pf in PAGE_FILES]
     if OUT.exists(): shutil.rmtree(OUT)
     OUT.mkdir(); shutil.copy(R/"static/style.css", OUT/"style.css"); shutil.copy(R/"static/favicon.svg", OUT/"favicon.svg"); shutil.copy(R/"static/ads.txt", OUT/"ads.txt"); shutil.copytree(R/"static/img", OUT/"img")
     _k=(R/"static/indexnow-key.txt").read_text().strip(); (OUT/f"{_k}.txt").write_text(_k)
@@ -285,7 +347,7 @@ def build():
         lm(path, gitdate(D/"trades.json"), *[x.get("last_verified") for x in ts])
         write(path, layout(path, (t["seo_title"].replace("{n}", str(len(ts))) if t.get("seo_title") else fit_title(f"{t['name']} Software: Tools, Prices & Comparisons ({LC[:4]})", f"{t['name']} Software: {len(ts)} Tools Compared ({LC[:4]})")),
             (t["seo_description"].replace("{n}", str(len(ts))) if t.get("seo_description") else None) or fit_desc(f"{t['name']} software compared: ", [x['name'] for x in ts], f"Sourced prices and trials, checked {LC}."),
-            f"{pic(t['key'])}<div class='ph'>{icon(t['key'],'ic big')}<h1>{e(t.get('h1','').replace('{n}', str(len(ts))) or t['name']+' software')}</h1></div><p class='lead'>{t['intro']}{(' '+t['lead_html']) if t.get('lead_html') else ''}</p>{trustbar(min([x['last_verified'] for x in ts if x.get('last_verified')] or [LC]))}<h2>Tools</h2><div class='grid tools-g'>{''.join(toolcard(x) for x in ts)}</div><h2>Side-by-side comparison</h2>{table([x['slug'] for x in ts])}<ul class='sr'>{li}</ul>" + (f"<h2>Guides</h2><ul>{rel}</ul>" if rel else "") + SIGNUP,
+            f"{pic(t['key'])}<div class='ph'>{icon(t['key'],'ic big')}<h1>{e(t.get('h1','').replace('{n}', str(len(ts))) or t['name']+' software')}</h1></div><p class='lead'>{t['intro']}{(' '+t['lead_html']) if t.get('lead_html') else ''}</p>{trustbar(min([x['last_verified'] for x in ts if x.get('last_verified')] or [LC]))}{current_offers_html([x['slug'] for x in ts])}<h2>Tools</h2><div class='grid tools-g'>{''.join(toolcard(x) for x in ts)}</div><h2>Side-by-side comparison</h2>{table([x['slug'] for x in ts])}<ul class='sr'>{li}</ul>" + (f"<h2>Guides</h2><ul>{rel}</ul>" if rel else "") + SIGNUP,
             [crumbs([("Home","/"),(t["name"],path)])]))
     PIMG = {slug: k for _, slug, k in page_targets()}
     # tools
@@ -295,7 +357,7 @@ def build():
         key = x["slug"] if x["slug"] in aff else x["slug"].replace("-","")
         cta = afflink(key, f"Visit {x['name']}") if key in aff else ""
         write(path, layout(path, tool_title(x), x.get("seo_description") or f"{x['name']} plans, prices, trial and key features from the vendor's public pricing page, last checked {LC}.",
-            f"{pic(PIMG['tools/'+x['slug']])}<h1>{e(x.get('seo_h1') or x['name']+': pricing and features')}</h1>{trustbar(x.get('last_verified'))}{tool_lead(x)}<div class='summary card'><p class='bf'><span class='lbl'>Best for</span> {e(x.get('best_for','unknown'))}</p><p class='price'><span class='lbl'>Starting price</span> {e(x.get('starting_price','unknown'))}</p>{proscons(x)}<div class='actions'>{cta}</div></div><h2>Plans</h2><div class='tw' tabindex='0' role='region' aria-label='Plans table'><table><tr><th>Plan</th><th>Users</th><th>Monthly</th><th>Annual</th></tr>{plans}</table></div>"+(f"<h2>Price by active members</h2>{x['tiers_html']}" if x.get('tiers_html') else "")+(f"<h2>Who it's for</h2>{x['who_html']}" if x.get('who_html') else "")+(f"<h2>How it compares</h2>{x['compare_html']}" if x.get('compare_html') else "")+f"<h2>Key facts</h2><ul class='facts'><li>Trial: {x['free_trial']}</li><li>Contract: {x['contract']}</li><li>Pricing basis: {x['extra_user']}</li>"+(f"<li>Add-ons: {e(x['add_ons'])}</li>" if x.get('add_ons') else "")+f"<li>Belt/rank tracking: {x['belt_tracking']}</li><li>Attendance: {x['attendance']}</li><li>Booking: {x['online_booking']}</li><li>Last verified: {x['last_verified']}</li><li>Payments: {x['card_fee']}</li><li>Rating: {x['rating']}</li></ul><p>Sources: "+" ".join(f'<a href="{s}" rel="nofollow">{s}</a>' for s in x['sources'])+"</p>"+(("<h2>Guides featuring "+x['name']+"</h2><ul>"+"".join(f'<li><a href="/{p["slug"]}/">{e(p["h1"])}</a></li>' for p in pages if x['slug'] in p.get('tools',[]))+"</ul>") if any(x['slug'] in p.get('tools',[]) for p in pages) else "")+similar(x)+f"<div class='actions'>{cta}</div>"+SIGNUP,
+            f"{pic(PIMG['tools/'+x['slug']])}<h1>{e(x.get('seo_h1') or x['name']+': pricing and features')}</h1>{trustbar(x.get('last_verified'))}{tool_lead(x)}{current_offers_html([x['slug']])}<div class='summary card'><p class='bf'><span class='lbl'>Best for</span> {e(x.get('best_for','unknown'))}</p><p class='price'><span class='lbl'>Starting price</span> {e(x.get('starting_price','unknown'))}</p>{proscons(x)}<div class='actions'>{cta}</div></div><h2>Plans</h2><div class='tw' tabindex='0' role='region' aria-label='Plans table'><table><tr><th>Plan</th><th>Users</th><th>Monthly</th><th>Annual</th></tr>{plans}</table></div>"+(f"<h2>Price by active members</h2>{x['tiers_html']}" if x.get('tiers_html') else "")+(f"<h2>Who it's for</h2>{x['who_html']}" if x.get('who_html') else "")+(f"<h2>How it compares</h2>{x['compare_html']}" if x.get('compare_html') else "")+f"<h2>Key facts</h2><ul class='facts'><li>Trial: {x['free_trial']}</li><li>Contract: {x['contract']}</li><li>Pricing basis: {x['extra_user']}</li>"+(f"<li>Add-ons: {e(x['add_ons'])}</li>" if x.get('add_ons') else "")+f"<li>Belt/rank tracking: {x['belt_tracking']}</li><li>Attendance: {x['attendance']}</li><li>Booking: {x['online_booking']}</li><li>Last verified: {x['last_verified']}</li><li>Payments: {x['card_fee']}</li><li>Rating: {x['rating']}</li></ul><p>Sources: "+" ".join(f'<a href="{s}" rel="nofollow">{s}</a>' for s in x['sources'])+"</p>"+(("<h2>Guides featuring "+x['name']+"</h2><ul>"+"".join(f'<li><a href="/{p["slug"]}/">{e(p["h1"])}</a></li>' for p in pages if x['slug'] in p.get('tools',[]))+"</ul>") if any(x['slug'] in p.get('tools',[]) for p in pages) else "")+similar(x)+f"<div class='actions'>{cta}</div>"+SIGNUP,
             [crumbs([("Home","/"),(x["name"],path)]),{**{"@context":"https://schema.org","@type":"SoftwareApplication","name":x["name"],"applicationCategory":"BusinessApplication","url":x["website"]}, **({"offers": offer(x)} if offer(x) else {})}]))
     # articles
     for pf, p in zip(PAGE_FILES, pages):
@@ -303,7 +365,7 @@ def build():
         faq = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q,a in p.get("faq",[]))
         sch = [crumbs([("Home","/"),(p["h1"],path)]),{"@context":"https://schema.org","@type":"Article","headline":p["h1"],"dateModified":page_date(p) or LC,"datePublished":first_commit(pf) or TODAY,"image":f"{BASE}/img/{IMG[share_img(PIMG[p['slug']])][0]}","author":{"@type":"Organization","name":site["name"]},"publisher":{"@type":"Organization","name":site["name"],"url":BASE+"/"}}]
         if p.get("faq"): sch.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p["faq"]]})
-        write(path, layout(path, p["title"], p["description"], f"{pic(PIMG[p['slug']])}<h1>{e(p['h1'])}</h1>{trustbar(page_date(p))}{render(p['body'])}" + related(p) + (f"<h2>FAQ</h2>{faq}" if faq else "") + ("" if "buttondown" in json.dumps(p) else SIGNUP), sch))
+        write(path, layout(path, p["title"], p["description"], f"{pic(PIMG[p['slug']])}<h1>{e(p['h1'])}</h1>{trustbar(page_date(p))}{current_offers_html(p.get('tools') or [])}{render(p['body'])}" + related(p) + (f"<h2>FAQ</h2>{faq}" if faq else "") + ("" if "buttondown" in json.dumps(p) else SIGNUP), sch))
     build_404()
     shutil.copytree(R/"static/.well-known", OUT/".well-known"); (OUT/".nojekyll").write_text("")
     (OUT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{LASTMOD.get(u) or (max(LASTMOD.values()) if u == '/' and LASTMOD else LC)}</lastmod></url>" for u in urls) + "</urlset>\n")

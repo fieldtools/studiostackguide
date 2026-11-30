@@ -1,0 +1,65 @@
+{
+  "_note": "Dated promo notes rendered by build.py. An offer is omitted once ends_at (UTC) has passed at build time. End-of-day Pacific is stored as 08:00 UTC the next calendar day (PST, UTC-8). Page and tools.json copy can wrap time-limited phrases in {{promo:id}}…{{/promo}} or {{promo:id}}active{{else}}expired{{/promo}}, and {{promo_any:id1,id2}}…{{/promo_any}} for a block that should vanish only after every listed offer ends. Every figure must come from source_url.",
+  "offers": [
+    {
+      "id": "wodify-99-2026",
+      "tool_slugs": [
+        "wodify"
+      ],
+      "headline": "Current offer, book a demo by Nov 30, 2026",
+      "body_html": "<p><strong>Current offer, book a demo by Nov 30, 2026.</strong> Wodify&rsquo;s pricing page (checked Nov 20, 2026) shows a banner: &ldquo;Book a demo by Nov. 30 and save $100 every month.&rdquo; List prices from the page source are Essentials $199/mo, Accelerate $299/mo and Ultimate $499/mo, which would be $99, $199 and $399/mo with the discount. The offer page also lists &ldquo;starting at $199 $99/month per location.&rdquo; Confirm the current offer on <a href=\"https://www.wodify.com/pricing\" rel=\"nofollow noopener\">Wodify&rsquo;s pricing page</a> before you book a demo.</p>",
+      "source_url": "https://www.wodify.com/pricing",
+      "source_label": "Wodify pricing page",
+      "ends_at": "2026-12-01T08:00:00Z",
+      "last_verified": "2026-11-20"
+    },
+    {
+      "id": "mystudio-bf-2026",
+      "tool_slugs": [
+        "mystudio"
+      ],
+      "headline": "Current offer, ends Nov 30, 2026 at 11:59 p.m. PT",
+      "body_html": "<p><strong>Current offer, ends Nov 30, 2026 at 11:59 p.m. PT.</strong> MyStudio&rsquo;s pricing page (checked Nov 30, 2026) showed a Black Friday offer of 50% off the first year for the first 50 customers (for example, Essentials $39.50/mo for 12 months, then $79/mo). The same page also said the offer has closed, so confirm whether it is still available on <a href=\"https://www.mystudio.io/pricing\" rel=\"nofollow noopener\">MyStudio&rsquo;s pricing page</a> before you sign up.</p>",
+      "source_url": "https://www.mystudio.io/pricing",
+      "source_label": "MyStudio pricing page",
+      "ends_at": "2026-12-01T08:00:00Z",
+      "last_verified": "2026-11-30"
+    },
+    {
+      "id": "gymdesk-months-free-2026",
+      "tool_slugs": [
+        "gymdesk"
+      ],
+      "headline": "Current offer, ends Nov 30, 2026",
+      "body_html": "<p><strong>Current offer, ends Nov 30, 2026.</strong> Gymdesk&rsquo;s pricing page (checked Nov 29, 2026) showed a limited offer: pay for month 1 and get months 2 and 3 free, plus 100 Smoothcomp credits, ending November 30. Confirm the current offer on <a href=\"https://gymdesk.com/pricing\" rel=\"nofollow noopener\">Gymdesk&rsquo;s pricing page</a> before you sign up.</p>",
+      "source_url": "https://gymdesk.com/pricing",
+      "source_label": "Gymdesk pricing page",
+      "ends_at": "2026-12-01T08:00:00Z",
+      "last_verified": "2026-11-29"
+    },
+    {
+      "id": "spark-bf-2026",
+      "tool_slugs": [
+        "spark-membership"
+      ],
+      "headline": "Current offer, ends Dec 4, 2026",
+      "body_html": "<p><strong>Current offer, ends Dec 4, 2026.</strong> Spark Membership&rsquo;s pricing page (checked Nov 26, 2026) shows a Black Friday offer of 50% off for 12 months plus the 8 weeks free, for new schools only. Spark says this saves $1,592 in year one. Confirm the current offer on <a href=\"https://sparkmembership.com/pricing/\" rel=\"nofollow noopener\">Spark&rsquo;s pricing page</a> before you sign up.</p>",
+      "source_url": "https://sparkmembership.com/pricing/",
+      "source_label": "Spark Membership pricing page",
+      "ends_at": "2026-12-05T08:00:00Z",
+      "last_verified": "2026-11-26"
+    },
+    {
+      "id": "pushpress-bf-2026",
+      "tool_slugs": [
+        "pushpress"
+      ],
+      "headline": "Current offer, sign up by Dec 11, 2026",
+      "body_html": "<p><strong>Current offer, sign up by Dec 11, 2026.</strong> PushPress&rsquo;s pricing page (checked Nov 26, 2026) shows a Black Friday offer of 30% off any PushPress product (Core, Grow, Branded App, Train) for the first 6 months: Pro $111.30/mo, Max $160.30/mo, then $159 or $229/mo. It is for new and returning gyms, can&rsquo;t be combined with other promotions, and the Free plan stays $0. Confirm the current offer on <a href=\"https://www.pushpress.com/pricing\" rel=\"nofollow noopener\">PushPress&rsquo;s pricing page</a> before you sign up.</p>",
+      "source_url": "https://www.pushpress.com/pricing",
+      "source_label": "PushPress pricing page",
+      "ends_at": "2026-12-12T08:00:00Z",
+      "last_verified": "2026-11-26"
+    }
+  ]
+}
