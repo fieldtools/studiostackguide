@@ -7,30 +7,35 @@
   "name": "Martial Arts / Karate",
   "seo_title": "Martial Arts Software Directory: {n} Tools & Guides (2026)",
   "seo_description": "Martial arts studio software for student tracking, attendance and belt ranks: {n} tools compared, including free plans (PushPress, MatPilot).",
-  "intro": "Dojos need recurring billing, attendance, and belt and rank tracking tied to promotion. These are the tools we track."
+  "intro": "Dojos need recurring billing, attendance, and belt and rank tracking tied to promotion. These are the tools we track.",
+  "last_verified": "2026-11-24"
  },
  {
   "slug": "bjj",
   "key": "bjj",
   "name": "BJJ & MMA",
-  "intro": "BJJ and MMA gyms need stripe and belt tracking, class check-in and simple memberships."
+  "intro": "BJJ and MMA gyms need stripe and belt tracking, class check-in and simple memberships.",
+  "last_verified": "2026-10-22"
  },
  {
   "slug": "dance",
   "key": "dance",
   "name": "Dance Studio",
-  "intro": "Dance studios need class registration, family accounts, recurring tuition and booking."
+  "intro": "Dance studios need class registration, family accounts, recurring tuition and booking.",
+  "last_verified": "2026-10-22"
  },
  {
   "slug": "yoga",
   "key": "yoga",
   "name": "Yoga Studio",
-  "intro": "Yoga studios need class booking, class packs and memberships, and drop-in payments."
+  "intro": "Yoga studios need class booking, class packs and memberships, and drop-in payments.",
+  "last_verified": "2026-10-22"
  },
  {
   "slug": "music-lessons",
   "key": "music",
   "name": "Music Lesson Studios",
-  "intro": "Private piano, voice and instrument teachers and small music schools need recurring lesson scheduling, make-ups, automatic invoicing or autopay, and a way for parents to see schedules and pay."
+  "intro": "Private piano, voice and instrument teachers and small music schools need recurring lesson scheduling, make-ups, automatic invoicing or autopay, and a way for parents to see schedules and pay.",
+  "last_verified": "2026-10-25"
  }
 ]
