@@ -98,6 +98,12 @@
     "users": "Unlimited staff",
     "monthly_no_commit": "$240/mo; $200/mo with Gymdesk Payments",
     "annual": "unknown"
+   },
+   {
+    "name": "Enterprise (251+)",
+    "users": "Unlimited staff",
+    "monthly_no_commit": "unknown (sized with Gymdesk, not published)",
+    "annual": "unknown"
    }
   ],
   "extra_user": "Priced by active members; extra location $50/mo (Gymdesk Payments) or $100/mo (own processor)",
@@ -135,7 +141,7 @@
    "$25/mo more without Gymdesk Payments",
    "Door access ($100/mo) and branded app ($100/mo) are add-ons"
   ],
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-01",
   "add_ons": "Branded member app (your gym's own App Store and Google Play listing) $100/mo, first month free; door access $100/mo for up to 3 doors, then $29 per extra door (pricing page, checked 2026-11-13); SMS is a usage-based add-on (monthly fee for a texting number plus a per-message rate, varies by region; amounts not published). Email and push notifications included (SMS page, checked 2026-11-24)"
  },
  {
@@ -273,7 +279,7 @@
    "Branded app price differs between Zen Planner's pages ($39 vs $99/mo)",
    "Payments pricing is custom (not published)"
   ],
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-01",
   "add_ons": "Zen Planner Engage $249/mo, Website from $99/mo, Branded app $39/mo on the active-member tiers page but $99/mo on the main pricing page (both checked 2026-11-18), Card reader (Lane 3600) $39/mo; Zen Planner Payments custom pricing. Tools already in your package aren't billed twice. The $199/mo New Business Bundle we listed on Nov 2 is no longer on the pricing page (checked 2026-11-09)",
   "tiers_html": "<div class=\"tw\" tabindex=\"0\" role=\"region\" aria-label=\"Zen Planner price by active members\"><table><tr><th>Active members</th><th>Studio</th><th>Essentials</th><th>Ultimate</th></tr><tr><td>0-45</td><td>$99/mo</td><td>$198/mo</td><td>$348/mo</td></tr><tr><td>46-60</td><td>$133/mo</td><td>$232/mo</td><td>$382/mo</td></tr><tr><td>61-75</td><td>$155/mo</td><td>$254/mo</td><td>$404/mo</td></tr><tr><td>76-100</td><td>$189/mo</td><td>$288/mo</td><td>$438/mo</td></tr><tr><td>101-150</td><td>$229/mo</td><td>$328/mo</td><td>$478/mo</td></tr><tr><td>151-200</td><td>$239/mo</td><td>$338/mo</td><td>$488/mo</td></tr><tr><td>201-250</td><td>$269/mo</td><td>$368/mo</td><td>$518/mo</td></tr><tr><td>251+</td><td>$289/mo</td><td>$388/mo</td><td>$538/mo</td></tr></table></div><p class=\"note\">From <a href=\"https://www.zenplanner.com/pricing/active-member-tiers\" rel=\"nofollow\">Zen Planner's active-member tiers page</a>, checked 2026-11-18. Essentials includes the website; Ultimate includes the website and Engage. Add-ons: Engage $249/mo, Website $99/mo, Branded app $39/mo (the main pricing page lists $99/mo, checked 2026-11-18), Card reader (Lane 3600) $39/mo.</p>"
  },
@@ -436,7 +442,7 @@
    "Only the entry price is published",
    "App bookings from new clients carry a 20% fee (capped $30)"
   ],
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-12-01"
  },
  {
   "slug": "my-music-staff",
@@ -721,7 +727,7 @@
    "Onboarding typically takes five to eight weeks",
    "Marketing automation and two-way texting need Core + Growth or above"
   ],
-  "last_verified": "2026-11-21",
+  "last_verified": "2026-12-01",
   "who_html": "<p>Mariana Tek describes itself as software for boutique fitness studios that want a high-end, branded customer experience, from single-location studios to global brands and franchises. Its customers run group classes including pilates (Lagree, Megaformer and mat), yoga, barre, indoor cycling, HIIT and boxing. Mariana Tek says typical onboarding takes five to eight weeks with dedicated onboarding specialists and a demo environment. Every plan includes multi-location management, unlimited classes and instructors, intro offers, packs and memberships, CRM, reporting, kiosk check-in, digital waivers and transactional emails.</p>",
   "compare_html": "<p><a href=\"/tools/mindbody/\">Mindbody</a> publishes an entry price (from $79/mo per location) and lists studios on its consumer app, with a 20% fee (capped at $30) on new clients' first app purchase. Mariana Tek publishes no prices and focuses on your own branded app instead of a marketplace. <a href=\"/tools/zen-planner/\">Zen Planner</a> (from $99/mo) and <a href=\"/tools/gymdesk/\">Gymdesk</a> (from $75/mo) publish prices and suit membership gyms and martial arts schools; Mariana Tek is aimed at boutique class studios with features like pick-a-spot floor plans for reformers and bikes. See also <a href=\"/studios/yoga/\">yoga studio tools</a> and <a href=\"/best-dance-studio-software/\">dance and yoga studio software compared</a>.</p>"
  },
@@ -992,7 +998,7 @@
    "Starter plan is limited to one staff member",
    "Card processing rates not published on the pricing page"
   ],
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-01",
   "autopay": "Yes: memberships and auto-pay billing (pricing page)",
   "parent_portal": "Branded client web portal and Achieve client app (pricing page)"
  },
@@ -1053,7 +1059,7 @@
    "Individual plan charges a 3% transaction fee on top of Stripe",
    "Studio plan prices are quote only"
   ],
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-12-01",
   "autopay": "Yes: memberships and recurring packages (pricing page)",
   "parent_portal": "Client booking app (pricing page)"
  },
@@ -1070,13 +1076,13 @@
   "plans": [
    {
     "name": "Core",
-    "users": "Unlimited users; classes, appointments and Book-a-Spot, payments, payroll and pay rates, email, Walla app",
+    "users": "Unlimited users; classes, appointments and Book-a-Spot, payments, payroll and pay rates, email, Walla app, 2,000 transactional texts a month; branded studio app and Marketing Suite available as paid add-ons (prices not published)",
     "monthly_no_commit": "$299/mo per location (\"plans start at\")",
     "annual": "unknown"
    },
    {
     "name": "Pro",
-    "users": "Core + Marketing Suite and custom automations, two-way texting, branded studio app, video on-demand courses, AI dashboards",
+    "users": "Core + Marketing Suite and custom automations, two-way texting, branded studio app, video on-demand courses, AI dashboards, 3,000 texts a month including marketing",
     "monthly_no_commit": "unknown (contact sales)",
     "annual": "unknown"
    },
@@ -1108,9 +1114,10 @@
    "Highest published entry price on this page",
    "Pro and Scale prices not published"
   ],
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-01",
   "autopay": "Plans and intro offers with failed-payment reminders (pricing page)",
-  "parent_portal": "Walla client app (pricing page)"
+  "parent_portal": "Walla client app (pricing page)",
+  "add_ons": "Branded studio app, Marketing Suite, Walla Voice, Retention Suite and Concierge Agent are listed as add-ons \"available for a monthly fee\" on some plans; add-on prices not published (pricing page, checked 2026-12-01)"
  },
  {
   "slug": "vagaro",
@@ -1151,7 +1158,8 @@
    "Price rises $10/mo per bookable calendar up to 7",
    "Card processing rates not published on pricing page"
   ],
-  "last_verified": "2026-11-29"
+  "last_verified": "2026-12-01",
+  "add_ons": "Text marketing from $20/mo, email marketing free to start, forms $10/mo, online shopping cart $10/mo, MySite website builder $20/mo, branded app $100/mo, payroll $34/mo + $5 per employee, check-in app $10/mo, live stream $10/mo, QuickBooks $10/mo, Xero $30/mo (pricing page, checked 2026-12-01). Free card reader requires 12 months on Vagaro Merchant Services or a $150 early cancellation fee"
  },
  {
   "slug": "trio",
@@ -2079,7 +2087,7 @@
    "Anyone who books or buys in a month counts as an active customer",
    "Processing rates and free trial not published"
   ],
-  "last_verified": "2026-11-28"
+  "last_verified": "2026-12-01"
  },
  {
   "slug": "mystudio",
