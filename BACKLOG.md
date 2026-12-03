@@ -1,5 +1,17 @@
 # Backlog (status: todo / done (date))
 
+## Improvement queue (existing pages only; no new pages per Jacob 2026-12-02)
+| # | Idea | Status |
+|---|---|---|
+| I1 | /best-martial-arts-school-software/: cost-by-size table, fees section, gotchas, who-picks-which, query FAQs; MASS/Martialytics facts fixed site-wide | done (2026-12-03, see research/ssg_improvement_log.md) |
+| I2 | Title on /best-martial-arts-school-software/ says "8 School Tools" but the page now compares 10: proposed "Best Martial Arts School Software 2026: 10 Tools Priced" (needs Jacob) | todo |
+| I3 | Mindbody "20% (capped $30) new-client app fee": the Mindbody app page (checked 2026-12-03) now only says fees "may apply". Find the current source (payments page or support article) or soften the claim in tools.json and on mindbody pages | todo |
+| I4 | Martialytics now lists a free school website and "the branded member app" on every plan (pricing page and pricing.md, 2026-12-03). /martial-arts-software-with-website-included/ still says "Not offered" and /martial-arts-software-with-branded-app/ says the branded app isn't mentioned; rewrite those rows and the FAQ when improving those pages | todo |
+| I5 | Gymdesk table cell "Invoicing / autopay" is unknown: check gymdesk.com billing feature page and fill in tools.json | todo |
+| I6 | Candidates for next nights (GSC Nov 5-Dec 2): /best-mma-gym-software/ (1,358 impr, pos 67), /best-dance-studio-software/ (1,286, pos 74), /studios/martial-arts/ (1,265, pos 86), /best-yoga-studio-software/ (721), /best-karate-school-software/ (717). Low-position wins: /mindbody-pricing/ (97 impr, pos 15.7), /membership-revenue-calculator/ (100, pos 13.3), /best-krav-maga-software/ (122, pos 39.5) | todo |
+| I7 | Spark pricing page nav shows "Claim 50% off." with no terms on the page; check what the offer is before mentioning it anywhere | todo |
+| I8 | Konjo pricing page says no school is billing live on it yet and founding dojos are free in pilots; re-check monthly and drop the "very new" note once that changes | todo |
+
 ## Priority queue: keyword plan 2026-11-24 (work these first, top to bottom)
 Source: Search Console, Aug 24 to Nov 23 2026 (research/keyword_coverage_2026-11-24.md). Ranked by impressions in each uncovered cluster. Rows marked "promoted existing row" point to an item further down; build that item and mark both rows done. Each page must target its own intent, use only vendor-sourced facts, and must not be a near-duplicate or doorway page (no per-city or synonym pages). Approved by Jacob 2026-11-24 ("Add the new page ideas to the nightly queue").
 

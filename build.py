@@ -219,7 +219,7 @@ def table(slugs):
             ("Source", lambda t: " ".join(f'<a href="{s}" rel="nofollow">vendor page</a>' for s in t["sources"]))]
     rows = [(n, f) for n, f in rows if not all(f(t) in (None, "Not applicable (music lessons)") for t in ts)]  # drop rows that don't apply to any tool shown
     h = "<tr><th></th>" + "".join(f'<th><a href="/tools/{t["slug"]}/">{t["name"]}</a></th>' for t in ts) + "</tr>"
-    b = "".join("<tr><th>"+n+"</th>"+"".join(f"<td>{f(t)}</td>" for t in ts)+"</tr>" for n, f in rows)
+    b = "".join("<tr><th>"+n+"</th>"+"".join(f"<td>{f(t) if f(t) is not None else 'unknown'}</td>" for t in ts)+"</tr>" for n, f in rows)
     return f'<div class="tw" tabindex="0" role="region" aria-label="Comparison table (scroll sideways)"><table class="cmp">{h}{b}</table></div><p class="hint">Swipe sideways to see every tool →</p><p class="note">Prices as published (monthly no-commitment / annual where shown). "unknown" = not published. Checked {LC}.</p>'
 
 def render(body):
