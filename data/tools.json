@@ -1022,56 +1022,50 @@
    "yoga",
    "dance"
   ],
-  "free_trial": "Yes: free trial on the Individual plan (length not stated); Studio plans by demo",
-  "contract": "Individual renews month to month unless you choose annual; Studio plans renew annually (pricing page FAQ, checked 2026-11-14)",
+  "free_trial": "Yes: 7-day free trial on Lite (\"Start for free\"); studios with staff or 2+ locations book a demo (pricing page, checked 2026-12-04)",
+  "contract": "Lite renews month to month unless you sign up for an annual plan; Core and the Bundle renew annually; 2 months free when you pay annually, on every plan (pricing page FAQ, checked 2026-12-04)",
   "plans": [
    {
-    "name": "Individual",
-    "users": "1 team member login, 1 location",
-    "monthly_no_commit": "unknown",
-    "annual": "$49/mo billed annually (save 17%)"
+    "name": "Lite",
+    "users": "1 admin login; 100 emails a month; SMS $99/mo for 500; branded app and Financial Suite are add-ons; for solo and new studios",
+    "monthly_no_commit": "$59/mo",
+    "annual": "2 months free when you pay annually (dollar total not shown)"
    },
    {
-    "name": "Studio Core",
-    "users": "Unlimited team members, multiple rooms and locations, POS, payroll reporting",
+    "name": "Core",
+    "users": "Unlimited admin logins; $10 of AI credits a month; emails $99/mo for 10,000; SMS $99/mo for 2,500; branded app and Financial Suite are add-ons; for growing studios",
     "monthly_no_commit": "unknown (custom quote)",
     "annual": "unknown"
    },
    {
-    "name": "Studio Growth",
-    "users": "Core + email/text campaigns, automations, lead pipeline",
-    "monthly_no_commit": "unknown (custom quote)",
-    "annual": "unknown"
-   },
-   {
-    "name": "Studio Suite",
-    "users": "Growth + custom branded iOS/Android app and branded website",
+    "name": "The Bundle",
+    "users": "Unlimited admin logins; $25 of AI credits a month; 10,000 emails and 2,500 SMS included; branded app included; Financial Suite is an add-on; for studios ready to scale",
     "monthly_no_commit": "unknown (custom quote)",
     "annual": "unknown"
    }
   ],
-  "extra_user": "Individual: 1 login; Studio plans: unlimited team members",
-  "card_fee": "Stripe 2.9% + $0.30 (US); Individual plan adds a 3% transaction fee; Studio fees by negotiation",
+  "extra_user": "Lite: 1 admin login; Core and the Bundle: unlimited admin logins; studios with staff or 2+ locations are directed to book a demo (pricing page, checked 2026-12-04)",
+  "card_fee": "Lite: starting at 5.9% + $0.30 per transaction; Core and the Bundle: starting at 2.9% + $0.30 with no added transaction fee; rates are flat and set per studio (pricing page FAQ, checked 2026-12-04)",
   "belt_tracking": "Not applicable (boutique fitness)",
   "attendance": "Yes: check-in and waitlist management (pricing page)",
-  "online_booking": "Yes: booking app, embeddable widgets, classes, privates, duets, events and on-demand video; spot booking lets clients pick their reformer or megaformer (pricing page, Pilates + Lagree page). Individual plan's comparison table ticks appointments, privates + semi-privates, Google Calendar sync, check-in and waitlists, with 1 team member and 1 location (pricing page, checked 2026-11-25)",
+  "online_booking": "Yes: booking app, embeddable widgets, classes, privates, duets, events and on-demand video; spot booking lets clients pick their reformer or megaformer (Pilates + Lagree page, checked 2026-11-25)",
   "rating": "unknown",
   "sources": [
    "https://www.arketa.com/pricing",
    "https://www.arketa.com/business-type/pilates-lagree"
   ],
   "best_for": "Solo instructors and boutique yoga/pilates studios that also sell on-demand video",
-  "starting_price": "$49/mo billed annually (Individual)",
+  "starting_price": "$59/mo (Lite)",
   "pros": [
-   "Unlimited on-demand video storage on every plan",
-   "Individual plan is month to month unless you choose annual",
-   "Full data export listed on every plan"
+   "Lite is month to month unless you sign up for an annual plan",
+   "7-day free trial on Lite",
+   "Free data transfer from your current software (pricing page)"
   ],
   "cons": [
-   "Individual plan charges a 3% transaction fee on top of Stripe",
-   "Studio plan prices are quote only"
+   "Lite card payments start at 5.9% + $0.30 per transaction",
+   "Core and the Bundle prices are custom quotes"
   ],
-  "last_verified": "2026-12-01",
+  "last_verified": "2026-12-04",
   "autopay": "Yes: memberships and recurring packages (pricing page)",
   "parent_portal": "Client booking app (pricing page)"
  },
@@ -1150,7 +1144,7 @@
    }
   ],
   "extra_user": "$10/mo per extra bookable calendar (US), up to 7 licenses; more employees free after that",
-  "card_fee": "unknown (Vagaro Merchant Services rates not published on pricing page)",
+  "card_fee": "unknown (Vagaro Merchant Services rates not published on pricing page); optional \"Free with Credit Card Processing\" plan: you can add a platform fee of up to 3% on client transactions to pay for the subscription, which can be as low as $0/mo with enough volume (volume not published; pricing page, checked 2026-12-04)",
   "belt_tracking": "unknown",
   "attendance": "unknown",
   "online_booking": "Yes: booking widget, plus booking through Google, Apple Maps, Instagram and Facebook (pricing page)",
@@ -1170,7 +1164,7 @@
    "Price rises $10/mo per bookable calendar up to 7",
    "Card processing rates not published on pricing page"
   ],
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-04",
   "add_ons": "Text marketing from $20/mo, email marketing free to start, forms $10/mo, online shopping cart $10/mo, MySite website builder $20/mo, branded app $100/mo, payroll $34/mo + $5 per employee, check-in app $10/mo, live stream $10/mo, QuickBooks $10/mo, Xero $30/mo (pricing page, checked 2026-12-01). Free card reader requires 12 months on Vagaro Merchant Services or a $150 early cancellation fee"
  },
  {
