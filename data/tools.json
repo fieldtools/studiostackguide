@@ -145,7 +145,7 @@
    "$25-$40/mo more without Gymdesk Payments (Gymdesk Payments: US and Canada)",
    "Door access ($100/mo) and branded app ($100/mo) are add-ons"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-04",
   "add_ons": "Branded member app (your gym's own App Store and Google Play listing) $100/mo, first month free; door access $100/mo for up to 3 doors, then $29 per extra door (pricing page, checked 2026-11-13); SMS is a usage-based add-on (monthly fee for a texting number plus a per-message rate, varies by region; amounts not published). Email and push notifications included (SMS page, checked 2026-11-24)",
   "parent_portal": "Members book from their phone; your own branded App Store and Google Play app is a $100/mo add-on, first month free (pricing page)"
  },
@@ -286,8 +286,8 @@
    "Branded app price differs between Zen Planner's pages ($39 vs $99/mo)",
    "Payments pricing is custom (not published)"
   ],
-  "last_verified": "2026-12-03",
-  "add_ons": "Zen Planner Engage $249/mo, Website from $99/mo, Branded app $39/mo on the active-member tiers page but $99/mo on the main pricing page (both checked 2026-11-18), Card reader (Lane 3600) $39/mo; Zen Planner Payments custom pricing. Tools already in your package aren't billed twice. The $199/mo New Business Bundle we listed on Nov 2 is no longer on the pricing page (checked 2026-11-09)",
+  "last_verified": "2026-12-04",
+  "add_ons": "Zen Planner Engage $249/mo, Website from $99/mo, Branded app $39/mo on the active-member tiers page but $99/mo on the main pricing page (both still differ, checked 2026-12-04), Card reader (Lane 3600) $39/mo; Zen Planner Payments custom pricing. Tools already in your package aren't billed twice. The $199/mo New Business Bundle we listed on Nov 2 is no longer on the pricing page (checked 2026-11-09)",
   "tiers_html": "<div class=\"tw\" tabindex=\"0\" role=\"region\" aria-label=\"Zen Planner price by active members\"><table><tr><th>Active members</th><th>Studio</th><th>Essentials</th><th>Ultimate</th></tr><tr><td>0-45</td><td>$99/mo</td><td>$198/mo</td><td>$348/mo</td></tr><tr><td>46-60</td><td>$133/mo</td><td>$232/mo</td><td>$382/mo</td></tr><tr><td>61-75</td><td>$155/mo</td><td>$254/mo</td><td>$404/mo</td></tr><tr><td>76-100</td><td>$189/mo</td><td>$288/mo</td><td>$438/mo</td></tr><tr><td>101-150</td><td>$229/mo</td><td>$328/mo</td><td>$478/mo</td></tr><tr><td>151-200</td><td>$239/mo</td><td>$338/mo</td><td>$488/mo</td></tr><tr><td>201-250</td><td>$269/mo</td><td>$368/mo</td><td>$518/mo</td></tr><tr><td>251+</td><td>$289/mo</td><td>$388/mo</td><td>$538/mo</td></tr></table></div><p class=\"note\">From <a href=\"https://www.zenplanner.com/pricing/active-member-tiers\" rel=\"nofollow\">Zen Planner's active-member tiers page</a>, checked 2026-11-18. Essentials includes the website; Ultimate includes the website and Engage. Add-ons: Engage $249/mo, Website $99/mo, Branded app $39/mo (the main pricing page lists $99/mo, checked 2026-11-18), Card reader (Lane 3600) $39/mo.</p>",
   "autopay": "Yes: membership management and automated billing (active-member tiers page)",
   "parent_portal": "Staff and member mobile apps; branded app add-on $39/mo on the active-member tiers page"
@@ -408,7 +408,7 @@
    "martial"
   ],
   "free_trial": "unknown",
-  "contract": "Depends on plan, billing terms and any promotion (pricing page FAQ); no onboarding fee on any plan",
+  "contract": "Depends on plan, billing terms and any promotion (pricing page FAQ); no onboarding fee on any plan; data transfer from another system: \"fees may apply\" (pricing page FAQ, 2026-12-04)",
   "plans": [
    {
     "name": "Starter",
@@ -430,7 +430,7 @@
    }
   ],
   "extra_user": "Per location; unlimited users",
-  "card_fee": "Mindbody Payments optional: rate (varies by card type) + $0.10-$0.30 per transaction; third-party processors allowed; 20% fee (capped $30) on the first purchase of a new client who finds you through the Mindbody app",
+  "card_fee": "Mindbody Payments optional: rate (varies by card type) + $0.10-$0.30 per transaction; third-party processors allowed; 20% fee (capped $30) on the first purchase of a new client who finds you through the Mindbody app (pricing page FAQ, checked 2026-12-04)",
   "belt_tracking": "unknown (not listed on pricing page)",
   "attendance": "unknown",
   "online_booking": "Yes: self-serve booking, branded website widgets, Mindbody app listing; Pick-a-Spot on Accelerate and Ultimate",
@@ -453,7 +453,7 @@
    "Only the entry price is published",
    "App bookings from new clients carry a 20% fee (capped $30)"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-04",
   "parent_portal": "Branded app: not on Starter; add-on on Accelerate and Ultimate (pricing page plan table)"
  },
  {
@@ -784,7 +784,7 @@
    "Payment processing rates are not published",
    "Contract and cancellation terms are not published"
   ],
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-12-04",
   "who_html": "<p>Studio Helper describes itself as studio management software for music studios, yoga studios, dance studios, martial arts dojos and other teaching studios (music, dance, fitness, sports, martial arts). The testimonials on its homepage come mostly from music teaching businesses, including a studio with 5 teachers and more than 100 students. Features it lists: a real-time calendar for students, teachers and staff with room and teacher scheduling, reminders and attendance tracking; online invoicing and payments; payroll, expense and inventory tracking; built-in reports for key metrics and tax returns; permissions per role; student skill updates with parent alerts; mass email messaging; to-do assignments; and embedding into your existing website to show availability.</p>",
   "compare_html": "<p>For a solo music teacher, flat-priced tools cost less on paper: <a href=\"/tools/duet/\">Duet</a> ($9/mo), <a href=\"/tools/my-music-staff/\">My Music Staff</a> ($16.95/mo plus $4.95 per extra teacher) and <a href=\"/tools/fons/\">Fons</a> ($19.95/mo). At Studio Helper's published rate, 40 students works out to $60/mo and 100 students to $75/mo. <a href=\"/tools/teach-n-go/\">Teach 'n Go</a> is $79/mo for up to 100 live students, so the two are close for a mid-size multi-teacher studio; Studio Helper adds payroll, expense and inventory tracking. <a href=\"/tools/mysymphony/\">mySymphony</a> charges $0.25 per booked lesson rather than per student. See <a href=\"/best-music-lesson-studio-software/\">music lesson studio software compared</a>, <a href=\"/studios/music-lessons/\">all music lesson studio tools</a> and <a href=\"/best-dance-studio-software/\">dance studio software</a>.</p>"
  },
@@ -889,7 +889,7 @@
    "Members pay about 5% on every checkout payment",
    "Exact fee is described as 'about 5%', not a fixed published rate"
   ],
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-04",
   "autopay": "Yes: memberships with automatic retry of failed payments (pricing page)",
   "parent_portal": "Family accounts: several children under one payer and one login (pricing page)"
  },
@@ -1418,7 +1418,7 @@
    "Not a class-registration or tuition-billing system on the sales page"
   ],
   "who_html": "<p>Dance Business Solutions (DBS) was created by dance business coach Deborah Laws. It focuses on marketing and enquiries rather than class scheduling and tuition billing, so many studios pair it with a studio management tool from our <a href=\"/best-dance-studio-software/\">best dance studio software</a> guide or the <a href=\"/mindbody-alternatives-for-studios/\">Mindbody alternatives</a> list. Everything here comes from <a href=\"https://dancebusinesssolutions.com/dbs\" rel=\"nofollow\">dancebusinesssolutions.com/dbs</a>, checked 2026-11-07.</p><p>The £90/month package lists: enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys (new students, current students, after your show), all social media and email in one inbox, a parent community hub, a show tickets funnel, a special offer funnel, monthly retention emails, 100+ social templates, newsletter templates, $10 monthly communication credit, weekly Backstage Tour live help sessions and the Rehearsal Room community.</p><p><strong>Disclosure:</strong> we earn a referral fee if a studio joins DBS through our link.</p>",
-  "last_verified": "2026-11-07"
+  "last_verified": "2026-12-04"
  },
  {
   "slug": "truecoach",
@@ -1577,7 +1577,7 @@
    "Branded app costs extra ($93/mo+ plus $169 setup)",
    "No published free trial or processing rates"
   ],
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-04",
   "who_html": "<p>Jackrabbit sells one class-management product to gymnastics gyms, swim schools, cheer programs, music schools and dance studios, and markets a dance edition as Jackrabbit Dance. It says it has served 7,000+ businesses since 2004. Dance features it lists: automated tuition billing, recital planning, costume sizing and ordering, policies and waivers by class or by recreational vs competitive level, parent engagement tools and an integration marketplace.</p>",
   "compare_html": "<p>Jackrabbit's $49/mo entry price is in the same range as <a href=\"/tools/studio-pro/\">Studio Pro</a> ($49/mo, unlimited students) and <a href=\"/tools/akada/\">Akada</a> ($60/mo flat), but Jackrabbit rises with student count and the higher tiers aren't published. <a href=\"/tools/studio-director/\">The Studio Director</a> publishes its full student-count table. See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },
@@ -1637,7 +1637,7 @@
    "1.35% tech fee if you use a third-party payment processor",
    "Contract terms not published"
   ],
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-04",
   "who_html": "<p>Studio Pro is the current name of DanceStudio-Pro (dancestudio-pro.com now redirects to gostudiopro.com/dance). It also sells versions for cheer, gymnastics and other class programs and says it serves 7,000+ educators. It offers free data import from a spreadsheet.</p>",
   "compare_html": "<p>Studio Pro and <a href=\"/tools/akada/\">Akada</a> are both flat-priced with recital and costume tools; Akada is $60/mo with every feature and Studio Pro is $49-$165/mo by plan. See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },
@@ -1683,7 +1683,7 @@
    "Contract terms not published",
    "Processing rates not published"
   ],
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-04",
   "who_html": "<p>Akada is a family-run company that says it has built dance studio software for over 30 years (one homepage testimonial refers to its older Danceworks product). Features it lists: online registration with approvals, class scheduling with conflict finding, tuition billing and digital payments, staff time tracking, performance and recital scheduling with costume sizing and billing, 200+ reports, free texting and 2-way messaging, and two apps (Akada Portal for families, Akada Studio for instructors).</p>",
   "compare_html": "<p>Akada's $60/mo flat price sits between <a href=\"/tools/studio-pro/\">Studio Pro</a> Essentials ($49/mo) and Premier ($79/mo). See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },
@@ -1752,7 +1752,7 @@
    "No free trial published",
    "Processing rates not published"
   ],
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-04",
   "who_html": "<p>The Studio Director markets itself mainly to dance studios and gymnastics businesses and also lists cheer, fitness, martial arts, music, pilates, yoga and youth sports. Features it lists: texting and email with drip campaigns, virtual class links, events and recitals with ticket sales, stored card and bank payments, online enrollment through a parent portal, reports, and costume management with preloaded vendor size charts.</p>",
   "compare_html": "<p>For a studio under 100 students using built-in payments, The Studio Director's $39/mo is below <a href=\"/tools/studio-pro/\">Studio Pro</a> ($49/mo) and <a href=\"/tools/akada/\">Akada</a> ($60/mo). See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },
@@ -2021,7 +2021,7 @@
    "Premium requires a 12-month commitment",
    "Processing rates and free trial not published"
   ],
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-04",
   "who_html": "<p>iClassPro's pricing page says its plans suit gymnastics, cheer, swim and dance schools of every size. Features it lists on its plans: class and event booking, point of sale with inventory, reporting dashboard, payment services with next-day funding (US), the iClassPro app, skill tracking and student evaluations, staff management and time clock, check-in kiosk mode, online waivers and policies, make-up tokens, punch passes, marketing communications with 2-way texting, Autopilot automations, QuickBooks sync, party booking, appointments and private lessons, and one DIY website per location.</p>",
   "compare_html": "<p>iClassPro starts at $139/mo per location. Dance-focused tools publish lower entry prices: <a href=\"/tools/studio-director/\">The Studio Director</a> ($39-$65/mo for 0-100 students), <a href=\"/tools/studio-pro/\">Studio Pro</a> ($49/mo, unlimited students), <a href=\"/tools/jackrabbit-class/\">Jackrabbit Class</a> (from $49/mo) and <a href=\"/tools/akada/\">Akada</a> ($60/mo flat). See <a href=\"/jackrabbit-alternatives/\">Jackrabbit alternatives</a> and <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
  },
