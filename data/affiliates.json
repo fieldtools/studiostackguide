@@ -269,5 +269,11 @@
   "url": "https://getkonjo.com/",
   "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
   "status": "plain"
+ },
+ "enrollio": {
+  "url": "https://payments.enrollio.ai/account-creation?ref=jacob-0e8fde",
+  "program": "Enrollio affiliates (FirstPromoter), $148 per active studio (capped at $1,000 per studio); joined Dec 4, 2026; referral link ref=jacob-0e8fde",
+  "status": "live",
+  "note": "Dashboard via FirstPromoter; payout method not selected (left alone). CTA uses the account-creation referral link."
  }
 }

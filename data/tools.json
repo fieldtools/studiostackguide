@@ -2243,5 +2243,53 @@
   "last_verified": "2026-12-03",
   "autopay": "Yes: memberships billed through your dojo's own Stripe account (Stripe Billing's fee applies) (pricing page)",
   "parent_portal": "Member app included: training log, curriculum for your rank, class booking and waitlists, family accounts, kiosk check-in (pricing page)"
+ },
+ {
+  "slug": "enrollio",
+  "name": "Enrollio",
+  "website": "https://enrollio.ai/",
+  "trades": [
+   "dance"
+  ],
+  "free_trial": "30-day free trial on the full platform; card required; Stripe pre-authorizes $100 (released, not a charge); not billed until the trial ends (homepage and trial.enrollio.ai)",
+  "contract": "No cancellation fee; cancel by emailing info@enrollio.ai or via live chat (trial.enrollio.ai). Annual option is Annual Price Lock $2,970/yr",
+  "plans": [
+   {
+    "name": "Enrollio (flat)",
+    "users": "Unlimited students, staff logins and families; class registration, parent portal, tuition billing, two-way texting, automatic follow-up (homepage)",
+    "monthly_no_commit": "$297/mo",
+    "annual": "$2,970/yr (Annual Price Lock)"
+   }
+  ],
+  "extra_user": "Unlimited staff logins and families; +$147/mo per additional location (homepage)",
+  "card_fee": "Not published as a fixed Enrollio rate. Payments go through Stripe; the homepage says Enrollio never takes a percentage of tuition. Its help center tells studios to use Stripe's pricing (2.9% appears only as an example)",
+  "belt_tracking": "Not applicable (dance studio tool); no belt ranks listed",
+  "attendance": "unknown (class attendance not stated on the homepage or platform page we checked; recital check-in is listed)",
+  "online_booking": "Yes: class registration and a parent portal on the $297/mo core plan (homepage)",
+  "autopay": "Yes: automated tuition billing and retries (platform page, enrollio.ai)",
+  "parent_portal": "Yes: parent portal included in the $297/mo core plan; the branded family app is an add-on, price not published (homepage)",
+  "add_ons": "A new website, branded family app and done-for-you setup are priced separately (prices not published). Pay-as-you-go texting and calling from a prepaid balance that reloads from $10; US outbound texts $0.0249 per segment, inbound $0.0263, inbound calls $0.02/min, outbound calls $0.04/min, phone number $2.30-$4.30/mo, A2P registration typically $48.51 one time (additional-costs, rates last updated November 27, 2026). Optional ChatGPT actions $0.03 and premium workflow actions $0.025, off by default",
+  "rating": "unknown",
+  "sources": [
+   "https://enrollio.ai/",
+   "https://enrollio.ai/additional-costs",
+   "https://enrollio.ai/contacts-database-software",
+   "https://trial.enrollio.ai/"
+  ],
+  "best_for": "Dance studios that want class registration, tuition billing and automatic parent follow-up in one flat-priced system",
+  "starting_price": "$297/mo flat (unlimited students)",
+  "pros": [
+   "Flat $297/mo with unlimited students and staff logins; Annual Price Lock $2,970/yr",
+   "30-day free trial on the full platform (card required)",
+   "Automatic lead follow-up and two-way texting included in the core plan (usage billed separately)"
+  ],
+  "cons": [
+   "$297/mo is higher than other published dance-studio flat plans we list (Studio Pro Essentials $49/mo, Akada $60/mo)",
+   "A new website, branded family app and done-for-you setup are priced separately; those prices are not published",
+   "Registration approvals, staff payroll and dancer measurements for costume orders are not built in yet (homepage)"
+  ],
+  "last_verified": "2026-12-04",
+  "who_html": "<p>Enrollio is dance studio software for class registration, the parent portal, tuition billing and automatic text and email follow-up. Its public homepage, checked 2026-12-04, lists one flat price of $297/mo with unlimited students and staff logins, billed as 297 in US, Australian or Canadian dollars. It also publishes an Annual Price Lock of $2,970/yr and +$147/mo per additional location. A new website, the branded family app and done-for-you setup are priced separately; those add-on prices are not published. Texting and calling are pay as you go from a prepaid balance (US outbound texts $0.0249 per segment; rates on <a href=\"https://enrollio.ai/additional-costs\" rel=\"nofollow\">enrollio.ai/additional-costs</a>, last updated November 27, 2026). A 30-day free trial is offered on the full platform; a card is required, and Stripe pre-authorizes $100, which is released and is not a charge. Enrollio says it never takes a percentage of tuition; card payments run through Stripe, and processing rates are not published as a fixed Enrollio fee. The homepage says registration approvals, staff payroll and dancer measurements for costume orders are not built in yet. Studios can switch fully or keep their current registration software; Enrollio lists hourly Jackrabbit Sync for follow-up-only use. Its help center still refers to Starter ($97), Growth ($297) and Professional/Premier ($497) plans; those prices are not on the public homepage pricing block, so we use the homepage's $297/mo flat rate here. Sources: <a href=\"https://enrollio.ai/\" rel=\"nofollow\">enrollio.ai</a>, <a href=\"https://trial.enrollio.ai/\" rel=\"nofollow\">trial.enrollio.ai</a>.</p><p><strong>Disclosure:</strong> we may earn a referral fee if a studio signs up through our link.</p>",
+  "compare_html": "<p>Enrollio's published $297/mo flat rate is higher than <a href=\"/tools/studio-pro/\">Studio Pro</a> Essentials ($49/mo) and <a href=\"/tools/akada/\">Akada</a> ($60/mo), and higher than <a href=\"/tools/iclasspro/\">iClassPro</a> Signature ($139/mo per location). Enrollio includes automatic lead follow-up and two-way texting in that core price (message usage is extra); Studio Pro puts two-way texting and lead capture on Elite ($165/mo). See <a href=\"/best-dance-studio-software/\">best dance studio software</a>.</p>"
  }
 ]
