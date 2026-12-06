@@ -61,7 +61,7 @@
    "Price steps up with active student count",
    "Annual price shown only as \"save 10%\", not as a dollar total"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-06",
   "autopay": "Yes: payments and recurring billing included; onboarding imports live billing and payment history from your existing Stripe or GoCardless account (pricing.md)",
   "parent_portal": "Free Student App on every plan; pricing.md lists \"the branded member app\" as included with no paid add-on (whether that means your own App Store listing isn't stated)",
   "add_ons": "None: no paid add-ons (pricing FAQ). Pricing page lists a free school website, unlimited locations, users and emails on every plan"
@@ -145,7 +145,7 @@
    "$25-$40/mo more without Gymdesk Payments (Gymdesk Payments: US and Canada)",
    "Door access ($100/mo) and branded app ($100/mo) are add-ons"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-06",
   "add_ons": "Branded member app (your gym's own App Store and Google Play listing) $100/mo, first month free; door access $100/mo for up to 3 doors, then $29 per extra door (pricing page, checked 2026-11-13); SMS is a usage-based add-on (monthly fee for a texting number plus a per-message rate, varies by region; amounts not published). Email and push notifications included (SMS page, checked 2026-11-24)",
   "parent_portal": "Members book from their phone; your own branded App Store and Google Play app is a $100/mo add-on, first month free (pricing page)"
  },
@@ -219,7 +219,7 @@
    "Annual pricing not published (ask for discount at demo)",
    "Basys flat rate adds $29/mo on top of per-transaction fees"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-06",
   "add_ons": "Martial arts websites (Basic 1-3 pages, Advanced, Premium with local search, Multi-Location) for software customers; prices not published",
   "autopay": "Yes: automated recurring billing, failed payment alerts and every past-due invoice at a glance (pricing page)",
   "parent_portal": "Member Portal mobile web app: students register for classes and events (FAQ)"
@@ -286,7 +286,7 @@
    "Branded app price differs between Zen Planner's pages ($39 vs $99/mo)",
    "Payments pricing is custom (not published)"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-06",
   "add_ons": "Zen Planner Engage $249/mo, Website from $99/mo, Branded app $39/mo on the active-member tiers page but $99/mo on the main pricing page (both still differ, checked 2026-12-04), Card reader (Lane 3600) $39/mo; Zen Planner Payments custom pricing. Tools already in your package aren't billed twice. The $199/mo New Business Bundle we listed on Nov 2 is no longer on the pricing page (checked 2026-11-09)",
   "tiers_html": "<div class=\"tw\" tabindex=\"0\" role=\"region\" aria-label=\"Zen Planner price by active members\"><table><tr><th>Active members</th><th>Studio</th><th>Essentials</th><th>Ultimate</th></tr><tr><td>0-45</td><td>$99/mo</td><td>$198/mo</td><td>$348/mo</td></tr><tr><td>46-60</td><td>$133/mo</td><td>$232/mo</td><td>$382/mo</td></tr><tr><td>61-75</td><td>$155/mo</td><td>$254/mo</td><td>$404/mo</td></tr><tr><td>76-100</td><td>$189/mo</td><td>$288/mo</td><td>$438/mo</td></tr><tr><td>101-150</td><td>$229/mo</td><td>$328/mo</td><td>$478/mo</td></tr><tr><td>151-200</td><td>$239/mo</td><td>$338/mo</td><td>$488/mo</td></tr><tr><td>201-250</td><td>$269/mo</td><td>$368/mo</td><td>$518/mo</td></tr><tr><td>251+</td><td>$289/mo</td><td>$388/mo</td><td>$538/mo</td></tr></table></div><p class=\"note\">From <a href=\"https://www.zenplanner.com/pricing/active-member-tiers\" rel=\"nofollow\">Zen Planner's active-member tiers page</a>, checked 2026-11-18. Essentials includes the website; Ultimate includes the website and Engage. Add-ons: Engage $249/mo, Website $99/mo, Branded app $39/mo (the main pricing page lists $99/mo, checked 2026-11-18), Card reader (Lane 3600) $39/mo.</p>",
   "autopay": "Yes: membership management and automated billing (active-member tiers page)",
@@ -391,7 +391,7 @@
    "2% on member payments at every band",
    "New platform: the founder says it runs his own club and is inviting founding clubs (homepage)"
   ],
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-06"
  },
  {
   "slug": "mindbody",
@@ -453,7 +453,7 @@
    "Only the entry price is published",
    "App bookings from new clients carry a 20% fee (capped $30)"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-06",
   "parent_portal": "Branded app: not on Starter; add-on on Accelerate and Ultimate (pricing page plan table)"
  },
  {
@@ -843,7 +843,7 @@
    "Free plan card rate is 4.99% + $0.30",
    "Trial and contract terms not published on pricing page"
   ],
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-12-06",
   "autopay": "Yes: pro-rated recurring billing (pricing page)",
   "parent_portal": "Members app for booking, purchases and profile updates (pricing page)",
   "add_ons": "Branded App (white-labeled member app with your branding and logo, check-ins, class booking, workout tracking, push notifications) $97/mo; Train $79/mo; Grow $329/mo (pricing page FAQ, checked 2026-11-13).{{promo:pushpress-bf-2026}} Black Friday: 30% off any PushPress product incl. Branded App for the first 6 months, sign up by Dec 11, 2026{{/promo}}"
@@ -889,7 +889,7 @@
    "Members pay about 5% on every checkout payment",
    "Exact fee is described as 'about 5%', not a fixed published rate"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-06",
   "autopay": "Yes: memberships with automatic retry of failed payments (pricing page)",
   "parent_portal": "Family accounts: several children under one payer and one login (pricing page)"
  },
@@ -946,7 +946,7 @@
    "Payment processing rates not published",
    "Start Up plan's feature list omits automated payments and email/SMS (Standard only)"
   ],
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-06",
   "autopay": "Standard: Automated Payment Processing (pricing page)",
   "parent_portal": "unknown",
   "add_ons": "Custom website and hosting $25/mo; integrated EMV POS terminal $25/mo; Affiliate Pro (local SEO, review capture, listings, website) $100/mo promo for net-new US customers (pricing page, checked 2026-11-18)"
@@ -1010,7 +1010,7 @@
    "Starter plan is limited to one staff member",
    "Card processing rates not published on the pricing page"
   ],
-  "last_verified": "2026-12-01",
+  "last_verified": "2026-12-06",
   "autopay": "Yes: memberships and auto-pay billing (pricing page)",
   "parent_portal": "Branded client web portal and Achieve client app (pricing page)"
  },
@@ -1368,7 +1368,7 @@
    "No annual plan published",
    "Entry price higher than tiered options for very small schools"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-06",
   "autopay": "Yes: recurring billing, failed-payment recovery, ACH and card via Stripe (pricing feature list)",
   "parent_portal": "Member-facing public landing pages for calendars, products, memberships and events (homepage); native iOS and Android apps (vendor email Nov 4, 2026)",
   "add_ons": "School Website add-on $199/mo (custom built, synced with schedule, trial booking and forms; apply on homepage). Included in $199/mo: 10,000 emails a month and 100 free SMS credits (pricing page, checked 2026-12-03)"
@@ -1852,7 +1852,7 @@
    "Free trial is 7 days",
    "Parent/family accounts not described on the pricing page"
   ],
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-06"
  },
  {
   "slug": "matgoat",
@@ -1902,7 +1902,7 @@
    "Basic is capped at 50 students",
    "Annual pricing not published"
   ],
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-06"
  },
  {
   "slug": "matpilot",
@@ -1955,7 +1955,7 @@
    "Free plan member limit not stated",
    "Family billing and diplomas are Pro only"
   ],
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-06"
  },
  {
   "slug": "iclasspro",
@@ -2093,7 +2093,7 @@
    "Anyone who books or buys in a month counts as an active customer",
    "Processing rates and free trial not published"
   ],
-  "last_verified": "2026-12-01"
+  "last_verified": "2026-12-06"
  },
  {
   "slug": "mystudio",
@@ -2146,7 +2146,7 @@
    "Test-readiness and testing events need Growth ($159/mo)",
    "Free trial and contract terms not stated on the pricing page"
   ],
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-06"
  },
  {
   "slug": "dojomesh",
@@ -2195,7 +2195,7 @@
    "Automatic bank direct debit is not built in yet",
    "Annual pricing is not published"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-06",
   "autopay": "Yes: recurring billing on saved cards, automatic retry on failed charges; automatic bank direct debit not built in yet (pricing page)",
   "parent_portal": "Member portal included at no extra cost: attendance, payments, card updates, family members, technique video library (pricing FAQ)"
  },
@@ -2240,7 +2240,7 @@
    "Each extra location is billed as its own school",
    "Pricing page (checked 2026-12-03) says no school is billing live on Konjo payments yet; founding dojos are in free pilots"
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-06",
   "autopay": "Yes: memberships billed through your dojo's own Stripe account (Stripe Billing's fee applies) (pricing page)",
   "parent_portal": "Member app included: training log, curriculum for your rank, class booking and waitlists, family accounts, kiosk check-in (pricing page)"
  },
