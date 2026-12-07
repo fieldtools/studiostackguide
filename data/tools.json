@@ -301,7 +301,7 @@
    "martial",
    "bjj"
   ],
-  "free_trial": "8 weeks",
+  "free_trial": "30 days (new schools only)",
   "contract": "Service term set in your Order Form; auto-renews for the same term or 1 year (whichever is shorter) unless you give 30 days' notice; no termination for convenience mid-term (Terms & Conditions 9.1-9.2)",
   "plans": [
    {
@@ -335,9 +335,9 @@
    "https://sparkmembership.com/uses/kickboxing-gym-software"
   ],
   "best_for": "Martial arts schools wanting done-for-you setup and automations",
-  "starting_price": "$199/mo after 8-week trial",
+  "starting_price": "$199/mo after 30-day trial",
   "pros": [
-   "8-week free trial",
+   "30-day free trial",
    "Free student data migration",
    "Belt history and family accounts"
   ],
@@ -1764,23 +1764,23 @@
    {
     "name": "Essentials",
     "users": "Unlimited clients and employees; billing, scheduling, client management, waivers, one app for clients and staff",
-    "monthly_no_commit": "{{promo:wodify-99-2026}}$199/mo list; $99/mo if you book a demo by Nov 30{{else}}$199/mo{{/promo}}",
+    "monthly_no_commit": "{{promo:wodify-99-2026}}$199/mo list; $99/mo if you book a demo by Dec 30{{else}}$199/mo{{/promo}}",
     "annual": "unknown"
    },
    {
     "name": "Accelerate",
     "users": "Adds lead management, insights dashboards, family groups and shared payments, belt/progression tracking, pre-built automations",
-    "monthly_no_commit": "{{promo:wodify-99-2026}}$299/mo list; $199/mo if you book a demo by Nov 30{{else}}$299/mo{{/promo}}",
+    "monthly_no_commit": "{{promo:wodify-99-2026}}$299/mo list; $199/mo if you book a demo by Dec 30{{else}}$299/mo{{/promo}}",
     "annual": "unknown"
    },
    {
     "name": "Ultimate",
     "users": "Adds Wodify Perform workout tracking, custom website, unlimited automations, 1-day payouts, lowest processing rates",
-    "monthly_no_commit": "{{promo:wodify-99-2026}}$499/mo list; $399/mo if you book a demo by Nov 30{{else}}$499/mo{{/promo}}",
+    "monthly_no_commit": "{{promo:wodify-99-2026}}$499/mo list; $399/mo if you book a demo by Dec 30{{else}}$499/mo{{/promo}}",
     "annual": "unknown"
    }
   ],
-  "extra_user": "Priced per location{{promo:wodify-99-2026}} (Wodify's offer page: \"starting at $199 $99/month per location\", sign up by Nov 30){{/promo}}; unlimited clients and employees on every plan; no limit on extra locations in one Wodify environment (help center).{{promo:wodify-99-2026}} The main pricing banner says \"Book a demo by Nov. 30 and save $100 every month\" (checked 2026-11-20).{{/promo}} List prices ($199/$299/$499) come from the plan summary embedded in the pricing page source, so confirm the price on a demo.",
+  "extra_user": "Priced per location{{promo:wodify-99-2026}} (Wodify's offer page: \"starting at $199 $99/month per location\", book a demo by Dec 30){{/promo}}; unlimited clients and employees on every plan; no limit on extra locations in one Wodify environment (help center).{{promo:wodify-99-2026}} The main pricing banner says \"Book a demo by Dec. 30 and save $100 every month\" (checked 2026-11-20).{{/promo}} List prices ($199/$299/$499) come from the plan summary embedded in the pricing page source, so confirm the price on a demo.",
   "add_ons": "Branded app, 24/7 access, workout marketplace and heart-rate tracking are add-ons on all plans; Performance Tracking, custom website and unlimited automations are add-ons on Essentials and Accelerate (prices not published)",
   "card_fee": "Wodify Payments: cards as low as 2.7% + 30¢, ACH as low as 1.5% + 30¢, no monthly processing fee; rates vary by plan and country (pricing page FAQ)",
   "belt_tracking": "Yes on Accelerate and Ultimate: Progressions & Belt Tracking for martial arts and Jiu Jitsu (not on Essentials in the plan comparison)",
@@ -1793,7 +1793,7 @@
    "https://help.wodify.com/hc/en-us/articles/215133537-Choose-Between-New-Environment-vs-New-Location"
   ],
   "best_for": "CrossFit, functional fitness and Jiu Jitsu gyms that want workout tracking with billing",
-  "starting_price": "{{promo:wodify-99-2026}}$199/mo list (Essentials); $99/mo if you book a demo by Nov 30, 2026{{else}}$199/mo list (Essentials){{/promo}}",
+  "starting_price": "{{promo:wodify-99-2026}}$199/mo list (Essentials); $99/mo if you book a demo by Dec 30, 2026{{else}}$199/mo list (Essentials){{/promo}}",
   "pros": [
    "Month-to-month on every tier",
    "Unlimited clients and employees on all plans",
@@ -1801,10 +1801,9 @@
   ],
   "cons": [
    "Belt tracking not on the Essentials plan",
-   "Onboarding fee amount not published",
-   "$100/mo-off offer needs a demo booked by Nov 30"
+   "Onboarding fee amount not published"
   ],
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-07",
   "autopay": "Yes: billing and membership management; add retail purchases to a client's next invoice (pricing page)",
   "parent_portal": "Single app for clients and staff; family groups and shared payments on Accelerate and Ultimate (pricing page)"
  },
