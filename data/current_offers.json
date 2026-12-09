@@ -60,6 +60,18 @@
       "source_label": "PushPress pricing page",
       "ends_at": "2026-12-12T08:00:00Z",
       "last_verified": "2026-11-26"
+    },
+    {
+      "id": "wellnessliving-80-2026",
+      "tool_slugs": [
+        "wellnessliving"
+      ],
+      "headline": "Current offer, expires Dec 15, 2026",
+      "body_html": "<p><strong>Current offer, expires Dec 15, 2026.</strong> WellnessLiving&rsquo;s pricing page (checked Dec 9, 2026) shows 80% off the first 2 months of Business ($39/mo, then $199/mo) and BusinessPro ($69/mo, then $349/mo), or $35 and $62/mo on annual billing, plus a free website as a limited-time offer. The page says &ldquo;Offer Expires Dec. 15th, 2026&rdquo; and doesn&rsquo;t give a time zone. Confirm the current offer on <a href=\"https://www.wellnessliving.com/pricing/\" rel=\"nofollow noopener\">WellnessLiving&rsquo;s pricing page</a> before you sign up.</p>",
+      "source_url": "https://www.wellnessliving.com/pricing/",
+      "source_label": "WellnessLiving pricing page",
+      "ends_at": "2026-12-16T08:00:00Z",
+      "last_verified": "2026-12-09"
     }
   ]
 }

@@ -453,7 +453,7 @@
    "Only the entry price is published",
    "App bookings from new clients carry a 20% fee (capped $30)"
   ],
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-09",
   "parent_portal": "Branded app: not on Starter; add-on on Accelerate and Ultimate (pricing page plan table)"
  },
  {
@@ -739,7 +739,7 @@
    "Onboarding typically takes five to eight weeks",
    "Marketing automation and two-way texting need Core + Growth or above"
   ],
-  "last_verified": "2026-12-01",
+  "last_verified": "2026-12-09",
   "who_html": "<p>Mariana Tek describes itself as software for boutique fitness studios that want a high-end, branded customer experience, from single-location studios to global brands and franchises. Its customers run group classes including pilates (Lagree, Megaformer and mat), yoga, barre, indoor cycling, HIIT and boxing. Mariana Tek says typical onboarding takes five to eight weeks with dedicated onboarding specialists and a demo environment. Every plan includes multi-location management, unlimited classes and instructors, intro offers, packs and memberships, CRM, reporting, kiosk check-in, digital waivers and transactional emails.</p>",
   "compare_html": "<p><a href=\"/tools/mindbody/\">Mindbody</a> publishes an entry price (from $79/mo per location) and lists studios on its consumer app, with a 20% fee (capped at $30) on new clients' first app purchase. Mariana Tek publishes no prices and focuses on your own branded app instead of a marketplace. <a href=\"/tools/zen-planner/\">Zen Planner</a> (from $99/mo) and <a href=\"/tools/gymdesk/\">Gymdesk</a> (from $75/mo) publish prices and suit membership gyms and martial arts schools; Mariana Tek is aimed at boutique class studios with features like pick-a-spot floor plans for reformers and bikes. See also <a href=\"/studios/yoga/\">yoga studio tools</a> and <a href=\"/best-dance-studio-software/\">dance and yoga studio software compared</a>.</p>"
  },
@@ -961,7 +961,7 @@
    "martial"
   ],
   "free_trial": "unknown (demo offered)",
-  "contract": "Monthly or annual billing (annual saves 10%); change plans any time; as of Nov 14, 2026 the pricing page shows 80% off the first 2 months of Business and BusinessPro (pricing page)",
+  "contract": "Monthly or annual billing (annual saves 10%); change plans any time; {{promo:wellnessliving-80-2026}}the pricing page (checked Dec 9, 2026) shows 80% off the first 2 months of Business ($39/mo) and BusinessPro ($69/mo), offer expires Dec 15, 2026; {{/promo}}free setup and data migration (pricing page)",
   "plans": [
    {
     "name": "Starter",
@@ -1010,7 +1010,7 @@
    "Starter plan is limited to one staff member",
    "Card processing rates not published on the pricing page"
   ],
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-09",
   "autopay": "Yes: memberships and auto-pay billing (pricing page)",
   "parent_portal": "Branded client web portal and Achieve client app (pricing page)"
  },
@@ -1059,13 +1059,13 @@
   "pros": [
    "Lite is month to month unless you sign up for an annual plan",
    "7-day free trial on Lite",
-   "Free data transfer from your current software (pricing page)"
+   "Branded website on every plan; free data transfer on Core and the Bundle (on Lite you upload your data yourself)"
   ],
   "cons": [
    "Lite card payments start at 5.9% + $0.30 per transaction",
    "Core and the Bundle prices are custom quotes"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-09",
   "autopay": "Yes: memberships and recurring packages (pricing page)",
   "parent_portal": "Client booking app (pricing page)"
  },
@@ -1082,20 +1082,20 @@
   "plans": [
    {
     "name": "Core",
-    "users": "Unlimited users; classes, appointments and Book-a-Spot, payments, payroll and pay rates, email, Walla app, 2,000 transactional texts a month; branded studio app and Marketing Suite available as paid add-ons (prices not published)",
+    "users": "Unlimited users; classes, appointments and Book-a-Spot, payments, payroll and pay rates, email, Walla app, 2,000 transactional texts a month; branded studio app and Marketing Suite available as paid add-ons on Core (add-on prices not published)",
     "monthly_no_commit": "$299/mo per location (\"plans start at\")",
     "annual": "unknown"
    },
    {
     "name": "Pro",
     "users": "Core + Marketing Suite and custom automations, two-way texting, branded studio app, video on-demand courses, AI dashboards, 3,000 texts a month including marketing",
-    "monthly_no_commit": "unknown (contact sales)",
+    "monthly_no_commit": "From $499/mo per location",
     "annual": "unknown"
    },
    {
     "name": "Scale",
     "users": "Pro + Retention Suite, Concierge Agent, Walla Voice, sub management, 10,000 texts a month",
-    "monthly_no_commit": "unknown (contact sales)",
+    "monthly_no_commit": "From $749/mo per location",
     "annual": "unknown"
    }
   ],
@@ -1107,7 +1107,8 @@
   "rating": "unknown",
   "sources": [
    "https://www.hellowalla.com/pricing",
-   "https://www.hellowalla.com/made-for/pilates"
+   "https://www.hellowalla.com/made-for/pilates",
+   "https://www.hellowalla.com/made-for/lagree"
   ],
   "best_for": "Boutique yoga, pilates and fitness studios with several instructors",
   "starting_price": "$299/mo per location",
@@ -1118,12 +1119,12 @@
   ],
   "cons": [
    "Highest published entry price on this page",
-   "Pro and Scale prices not published"
+   "Add-on prices and multi-location pricing not published"
   ],
-  "last_verified": "2026-12-01",
+  "last_verified": "2026-12-09",
   "autopay": "Plans and intro offers with failed-payment reminders (pricing page)",
   "parent_portal": "Walla client app (pricing page)",
-  "add_ons": "Branded studio app, Marketing Suite, Walla Voice, Retention Suite and Concierge Agent are listed as add-ons \"available for a monthly fee\" on some plans; add-on prices not published (pricing page, checked 2026-12-01)"
+  "add_ons": "Branded studio app and Marketing Suite can be added to Core; Retention Suite, Concierge Agent and Walla Voice can be added to Core and Pro; add-on prices not published (\"ask us for add-on pricing\"). Essentials onboarding is included on every plan; Signature migration is an extra for studios switching platforms (pricing page, checked 2026-12-09)"
  },
  {
   "slug": "vagaro",
@@ -1164,7 +1165,7 @@
    "Price rises $10/mo per bookable calendar up to 7",
    "Card processing rates not published on pricing page"
   ],
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-09",
   "add_ons": "Text marketing from $20/mo, email marketing free to start, forms $10/mo, online shopping cart $10/mo, MySite website builder $20/mo, branded app $100/mo, payroll $34/mo + $5 per employee, check-in app $10/mo, live stream $10/mo, QuickBooks $10/mo, Xero $30/mo (pricing page, checked 2026-12-01). Free card reader requires 12 months on Vagaro Merchant Services or a $150 early cancellation fee"
  },
  {
