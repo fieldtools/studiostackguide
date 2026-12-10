@@ -114,7 +114,7 @@
   "card_fee": "Gymdesk Payments rate: unknown (not published). Other supported processors: Stripe, Square, Authorize.net, GoCardless, Ezypay (payment-processors page, checked 2026-11-16)",
   "belt_tracking": "Yes: per-program rank progression; flags who's ready to promote (homepage FAQ)",
   "attendance": "Yes: check-in by kiosk, name search, barcode or phone",
-  "online_booking": "Yes: members book classes from their phone",
+  "online_booking": "Yes: members book classes from their phone; booking rules by capacity and membership type, and members can join a waitlist when a session is full (booking feature page, checked 2026-12-10)",
   "rating": "unknown",
   "sources": [
    "https://gymdesk.com/pricing",
@@ -145,8 +145,8 @@
    "$25-$40/mo more without Gymdesk Payments (Gymdesk Payments: US and Canada)",
    "Door access ($100/mo) and branded app ($100/mo) are add-ons"
   ],
-  "last_verified": "2026-12-07",
-  "add_ons": "Branded member app (your gym's own App Store and Google Play listing) $100/mo, first month free; door access $100/mo for up to 3 doors, then $29 per extra door (pricing page, checked 2026-11-13); SMS is a usage-based add-on (monthly fee for a texting number plus a per-message rate, varies by region; amounts not published). Email and push notifications included (SMS page, checked 2026-11-24)",
+  "last_verified": "2026-12-10",
+  "add_ons": "Branded member app (your gym's own App Store and Google Play listing) $100/mo, first month free; door access $100/mo for up to 3 doors, then $29 per extra door (pricing page, checked 2026-12-10); SMS is a usage-based add-on (monthly fee for a texting number plus a per-message rate, varies by region; amounts not published). Email and push notifications included (SMS page, checked 2026-11-24)",
   "parent_portal": "Members book from their phone; your own branded App Store and Google Play app is a $100/mo add-on, first month free (pricing page)"
  },
  {
@@ -286,7 +286,7 @@
    "Branded app price differs between Zen Planner's pages ($39 vs $99/mo)",
    "Payments pricing is custom (not published)"
   ],
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-10",
   "add_ons": "Zen Planner Engage $249/mo, Website from $99/mo, Branded app $39/mo on the active-member tiers page but $99/mo on the main pricing page (both still differ, checked 2026-12-04), Card reader (Lane 3600) $39/mo; Zen Planner Payments custom pricing. Tools already in your package aren't billed twice. The $199/mo New Business Bundle we listed on Nov 2 is no longer on the pricing page (checked 2026-11-09)",
   "tiers_html": "<div class=\"tw\" tabindex=\"0\" role=\"region\" aria-label=\"Zen Planner price by active members\"><table><tr><th>Active members</th><th>Studio</th><th>Essentials</th><th>Ultimate</th></tr><tr><td>0-45</td><td>$99/mo</td><td>$198/mo</td><td>$348/mo</td></tr><tr><td>46-60</td><td>$133/mo</td><td>$232/mo</td><td>$382/mo</td></tr><tr><td>61-75</td><td>$155/mo</td><td>$254/mo</td><td>$404/mo</td></tr><tr><td>76-100</td><td>$189/mo</td><td>$288/mo</td><td>$438/mo</td></tr><tr><td>101-150</td><td>$229/mo</td><td>$328/mo</td><td>$478/mo</td></tr><tr><td>151-200</td><td>$239/mo</td><td>$338/mo</td><td>$488/mo</td></tr><tr><td>201-250</td><td>$269/mo</td><td>$368/mo</td><td>$518/mo</td></tr><tr><td>251+</td><td>$289/mo</td><td>$388/mo</td><td>$538/mo</td></tr></table></div><p class=\"note\">From <a href=\"https://www.zenplanner.com/pricing/active-member-tiers\" rel=\"nofollow\">Zen Planner's active-member tiers page</a>, checked 2026-11-18. Essentials includes the website; Ultimate includes the website and Engage. Add-ons: Engage $249/mo, Website $99/mo, Branded app $39/mo (the main pricing page lists $99/mo, checked 2026-11-18), Card reader (Lane 3600) $39/mo.</p>",
   "autopay": "Yes: membership management and automated billing (active-member tiers page)",
@@ -453,7 +453,7 @@
    "Only the entry price is published",
    "App bookings from new clients carry a 20% fee (capped $30)"
   ],
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-10",
   "parent_portal": "Branded app: not on Starter; add-on on Accelerate and Ultimate (pricing page plan table)"
  },
  {
@@ -739,7 +739,7 @@
    "Onboarding typically takes five to eight weeks",
    "Marketing automation and two-way texting need Core + Growth or above"
   ],
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-10",
   "who_html": "<p>Mariana Tek describes itself as software for boutique fitness studios that want a high-end, branded customer experience, from single-location studios to global brands and franchises. Its customers run group classes including pilates (Lagree, Megaformer and mat), yoga, barre, indoor cycling, HIIT and boxing. Mariana Tek says typical onboarding takes five to eight weeks with dedicated onboarding specialists and a demo environment. Every plan includes multi-location management, unlimited classes and instructors, intro offers, packs and memberships, CRM, reporting, kiosk check-in, digital waivers and transactional emails.</p>",
   "compare_html": "<p><a href=\"/tools/mindbody/\">Mindbody</a> publishes an entry price (from $79/mo per location) and lists studios on its consumer app, with a 20% fee (capped at $30) on new clients' first app purchase. Mariana Tek publishes no prices and focuses on your own branded app instead of a marketplace. <a href=\"/tools/zen-planner/\">Zen Planner</a> (from $99/mo) and <a href=\"/tools/gymdesk/\">Gymdesk</a> (from $75/mo) publish prices and suit membership gyms and martial arts schools; Mariana Tek is aimed at boutique class studios with features like pick-a-spot floor plans for reformers and bikes. See also <a href=\"/studios/yoga/\">yoga studio tools</a> and <a href=\"/best-dance-studio-software/\">dance and yoga studio software compared</a>.</p>"
  },
@@ -992,7 +992,7 @@
   "card_fee": "unknown (processing included; rates not published on pricing page)",
   "belt_tracking": "Belt Progress Tracking listed in the pricing page feature comparison",
   "attendance": "Yes: client self check-in and registration kiosk (pricing page)",
-  "online_booking": "Yes: classes, events and appointments; Reserve with Google, ClassPass and Wellhub integrations (pricing page)",
+  "online_booking": "Yes: classes, events and appointments; configurable wait lists; Book-a-Spot; Reserve with Google, ClassPass and Wellhub integrations (pricing page, checked 2026-12-10)",
   "rating": "unknown",
   "sources": [
    "https://www.wellnessliving.com/pricing/",
@@ -1010,7 +1010,7 @@
    "Starter plan is limited to one staff member",
    "Card processing rates not published on the pricing page"
   ],
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-10",
   "autopay": "Yes: memberships and auto-pay billing (pricing page)",
   "parent_portal": "Branded client web portal and Achieve client app (pricing page)"
  },
@@ -1065,7 +1065,7 @@
    "Lite card payments start at 5.9% + $0.30 per transaction",
    "Core and the Bundle prices are custom quotes"
   ],
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-10",
   "autopay": "Yes: memberships and recurring packages (pricing page)",
   "parent_portal": "Client booking app (pricing page)"
  },
@@ -1100,7 +1100,7 @@
    }
   ],
   "extra_user": "Unlimited users on every plan; priced per location",
-  "card_fee": "unknown rate; pricing page says no booking fees for your clients (checked 2026-11-14)",
+  "card_fee": "unknown: the current pricing page doesn't state a card rate (the old 'no booking fees for your clients' FAQ is gone; /us/pricing now redirects to /pricing, checked 2026-12-10). Help center: ACH 1.8% paid by the studio; optional Walla Offset (US studios) adds 3.9% to the displayed price for clients who pay by card (support.hellowalla.com/walla-offset-customer-guide, checked 2026-12-10)",
   "belt_tracking": "Not applicable (boutique fitness)",
   "attendance": "unknown",
   "online_booking": "Yes: classes, appointments and enrollments; Book-a-Spot and waitlists with notifications; website widgets and the Walla app (pricing page, all three plans)",
@@ -1108,20 +1108,21 @@
   "sources": [
    "https://www.hellowalla.com/pricing",
    "https://www.hellowalla.com/made-for/pilates",
-   "https://www.hellowalla.com/made-for/lagree"
+   "https://www.hellowalla.com/made-for/lagree",
+   "https://support.hellowalla.com/walla-offset-customer-guide",
+   "https://support.hellowalla.com/ach-payments-studio-guide"
   ],
   "best_for": "Boutique yoga, pilates and fitness studios with several instructors",
   "starting_price": "$299/mo per location",
   "pros": [
    "Unlimited users on every plan",
-   "Pricing page says no booking fees for your clients",
    "Book-a-Spot and waitlists on every plan"
   ],
   "cons": [
    "Highest published entry price on this page",
    "Add-on prices and multi-location pricing not published"
   ],
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-10",
   "autopay": "Plans and intro offers with failed-payment reminders (pricing page)",
   "parent_portal": "Walla client app (pricing page)",
   "add_ons": "Branded studio app and Marketing Suite can be added to Core; Retention Suite, Concierge Agent and Walla Voice can be added to Core and Pro; add-on prices not published (\"ask us for add-on pricing\"). Essentials onboarding is included on every plan; Signature migration is an extra for studios switching platforms (pricing page, checked 2026-12-09)"
@@ -1165,8 +1166,8 @@
    "Price rises $10/mo per bookable calendar up to 7",
    "Card processing rates not published on pricing page"
   ],
-  "last_verified": "2026-12-09",
-  "add_ons": "Text marketing from $20/mo, email marketing free to start, forms $10/mo, online shopping cart $10/mo, MySite website builder $20/mo, branded app $100/mo, payroll $34/mo + $5 per employee, check-in app $10/mo, live stream $10/mo, QuickBooks $10/mo, Xero $30/mo (pricing page, checked 2026-12-01). Free card reader requires 12 months on Vagaro Merchant Services or a $150 early cancellation fee"
+  "last_verified": "2026-12-10",
+  "add_ons": "Text marketing from $20/mo, email marketing free to start, forms $10/mo, online shopping cart $10/mo, MySite website builder $20/mo, branded app $100/mo, payroll $34/mo + $5 per employee, check-in app $10/mo, live stream $10/mo, QuickBooks $10/mo, Xero $30/mo (pricing page, checked 2026-12-10). Free card reader requires 12 months on Vagaro Merchant Services or a $150 early cancellation fee"
  },
  {
   "slug": "trio",
