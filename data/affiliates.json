@@ -82,10 +82,10 @@
   "status": "applied"
  },
  "virtuagym": {
-  "url": "https://referafriend.virtuagym.com/l/1JACOBCARMA46/",
-  "program": "Virtuagym Referral Program (Referral Rock), one-time $150 trainer / $300 studio / $500 gym, paid only if the referral signs a contract; registered Oct 26, 2026 (dashboard access granted); payout method not set up; plain URL kept on pages",
-  "status": "live",
-  "note": "Referral link (not swapped into pages): https://referafriend.virtuagym.com/l/1JACOBCARMA46/ ; dashboard https://referafriend.virtuagym.com/v2/2"
+  "url": "https://business.virtuagym.com/",
+  "program": "Virtuagym Referral Program (Referral Rock), one-time $150 trainer / $300 studio / $500 gym, paid only if the referral signs a contract; registered Oct 26, 2026 (dashboard access granted); payout method not set up. The referral code stopped working by Dec 9, 2026 (the link redirected to referafriend.virtuagym.com/codenotavailable/); official business site used until Jacob provides a new code.",
+  "status": "paused",
+  "note": "Referral code invalidated; dashboard https://referafriend.virtuagym.com/v2/2"
  },
  "pushpress": {
   "url": "https://www.pushpress.com/",
