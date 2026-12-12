@@ -6,12 +6,12 @@
       "tool_slugs": [
         "wodify"
       ],
-      "headline": "Current offer, book a demo by Dec 30, 2026",
-      "body_html": "<p><strong>Current offer, book a demo by Dec 30, 2026.</strong> Wodify&rsquo;s pricing page (checked Dec 7, 2026) shows a banner: &ldquo;Book a demo by Dec. 30 and save $100 every month.&rdquo; Each plan card on that page says &ldquo;Save $100 every month.&rdquo; The offer landing page (<a href=\"https://www.wodify.com/p/wodify-pricing\" rel=\"nofollow noopener\">wodify.com/p/wodify-pricing</a>, checked the same day) says &ldquo;Book your demo by December 31,&rdquo; &ldquo;$100/month off for life,&rdquo; and &ldquo;starting at $199 $99/month per location.&rdquo; The two pages disagree on the last day (Dec 30 vs Dec 31); this note uses the earlier date. Confirm the current offer and price on <a href=\"https://www.wodify.com/pricing\" rel=\"nofollow noopener\">Wodify&rsquo;s pricing page</a> before you book a demo.</p>",
+      "headline": "Current offers, book a demo or sign up by Dec 31, 2026",
+      "body_html": "<p><strong>Current offers, book a demo or sign up by Dec 31, 2026.</strong> Wodify&rsquo;s offer page (<a href=\"https://www.wodify.com/p/wodify-pricing\" rel=\"nofollow noopener\">wodify.com/p/wodify-pricing</a>, checked Dec 12, 2026) says &ldquo;Book your demo by December 31,&rdquo; &ldquo;$100/month off for life&rdquo; and &ldquo;starting at $199 $99/month per location.&rdquo; Wodify&rsquo;s main pricing page (checked the same day) no longer shows that banner; it now says new customers who sign up for Accelerate or Ultimate by December 31, 2026 pay nothing for their Wodify subscription until April 1, 2027. That offer covers Wodify Core plus Wodify Perform, Wodify Sites and the Branded App, excludes Workout Marketplace, Pulse and 24/7 Access, keeps the one-time Sites setup fee and standard processing fees, and bills at the standard rate from April 1. Whether the two offers combine isn&rsquo;t stated. Confirm on <a href=\"https://www.wodify.com/pricing\" rel=\"nofollow noopener\">Wodify&rsquo;s pricing page</a> before you book a demo.</p>",
       "source_url": "https://www.wodify.com/pricing",
       "source_label": "Wodify pricing page",
-      "ends_at": "2026-12-31T08:00:00Z",
-      "last_verified": "2026-12-07"
+      "ends_at": "2027-01-01T08:00:00Z",
+      "last_verified": "2026-12-12"
     },
     {
       "id": "mystudio-bf-2026",
