@@ -62,7 +62,7 @@
    "Price steps up with active student count",
    "Annual price shown only as \"save 10%\", not as a dollar total"
   ],
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-13",
   "autopay": "Yes: payments and recurring billing included; onboarding imports live billing and payment history from your existing Stripe or GoCardless account (pricing.md)",
   "parent_portal": "Branded Student App on every plan, no add-on: your logo, colours, background and school name on the welcome screen (features/member-app page and pricing.md, checked 2026-12-12); whether it gets its own App Store listing isn't stated",
   "add_ons": "None: no paid add-ons (pricing FAQ). Pricing page lists a free school website, unlimited locations, users and emails on every plan"
@@ -146,7 +146,7 @@
    "$25-$40/mo more without Gymdesk Payments (Gymdesk Payments: US and Canada)",
    "Door access ($100/mo) and branded app ($100/mo) are add-ons"
   ],
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-13",
   "add_ons": "Branded member app (your gym's own App Store and Google Play listing) $100/mo, first month free; door access $100/mo for up to 3 doors, then $29 per extra door (pricing page, checked 2026-12-10); SMS is a usage-based add-on (monthly fee for a texting number plus a per-message rate, varies by region; amounts not published). Email and push notifications included (SMS page, checked 2026-11-24)",
   "parent_portal": "Members book from their phone; your own branded App Store and Google Play app is a $100/mo add-on, first month free (pricing page)"
  },
@@ -187,7 +187,7 @@
    }
   ],
   "extra_user": "Priced by active students; all features at every tier; multi-location accounts let users switch between locations without separate logins (Kicksite 2025 review webinar); multi-location pricing not published",
-  "card_fee": "US: preferred partner Basys, flat rate $29/mo + 2.9% + $0.25 per card transaction (card + ACH option: $35 setup, $49/mo, 2.9% + $0.25 card, $0.30 ACH); international: Stripe (payment-processing page)",
+  "card_fee": "US: preferred partner Basys, flat rate $29/mo + 2.9% + $0.25 per card transaction (card + ACH option: $35 setup, $49/mo, 2.9% + $0.25 card, $0.30 ACH); international: Stripe (payment-processing page); optional service-fee setup: students automatically pay an extra 3.75% to cover processing, $29/mo (payment-processing page, checked 2026-12-13)",
   "belt_tracking": "Yes: attendance and belt tracking, promote with one click",
   "attendance": "Yes: kiosk check-in by name, PIN or member-portal barcode; check-in restrictions for past-due balances (FAQ, attendance page)",
   "online_booking": "Yes: students register for classes and events in the Member Portal mobile web app (FAQ)",
@@ -220,7 +220,7 @@
    "Annual pricing not published (ask for discount at demo)",
    "Basys flat rate adds $29/mo on top of per-transaction fees"
   ],
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-13",
   "add_ons": "Martial arts websites (Basic 1-3 pages, Advanced, Premium with local search, Multi-Location) for software customers; prices not published",
   "autopay": "Yes: automated recurring billing, failed payment alerts and every past-due invoice at a glance (pricing page)",
   "parent_portal": "Member Portal mobile web app: students register for classes and events (FAQ)"
@@ -796,7 +796,7 @@
   "trades": [
    "martial"
   ],
-  "free_trial": "unknown (Free plan has no monthly fee)",
+  "free_trial": "Not applicable: Free plan is $0 \"free, forever\" with no card to start (pricing page, checked 2026-12-13); paid-plan trial unknown",
   "contract": "unknown",
   "plans": [
    {
@@ -844,7 +844,7 @@
    "Free plan card rate is 4.99% + $0.30",
    "Trial and contract terms not published on pricing page"
   ],
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-13",
   "autopay": "Yes: pro-rated recurring billing (pricing page)",
   "parent_portal": "Members app for booking, purchases and profile updates (pricing page)",
   "add_ons": "Branded App (white-labeled member app with your branding and logo, check-ins, class booking, workout tracking, push notifications) $97/mo; Train $79/mo; Grow $329/mo (pricing page FAQ, checked 2026-11-13).{{promo:pushpress-bf-2026}} Black Friday: 30% off any PushPress product incl. Branded App for the first 6 months, sign up by Dec 11, 2026{{/promo}}"
@@ -869,7 +869,7 @@
   ],
   "extra_user": "$0 per month per location; members pay a service fee of about 5% at checkout, which covers card and bank processing; cash or cheque payments carry no fee",
   "card_fee": "Member-paid service fee of about 5% at checkout; processing covered by Recess out of that fee (pricing page)",
-  "belt_tracking": "Yes: belts, stripes and testing on a ladder you define (pricing and martial arts pages)",
+  "belt_tracking": "Yes: belts, stripes and testing on a ladder you define (pricing and martial arts pages); the martial arts page says belt and stripe progression \"is the newest part of Recess and is rolling out now\" (checked 2026-12-13)",
   "attendance": "unknown (not detailed on pricing page)",
   "online_booking": "Yes: classes, appointments, courses, waitlists; branded app (pricing page)",
   "rating": "unknown",
@@ -890,7 +890,7 @@
    "Members pay about 5% on every checkout payment",
    "Exact fee is described as 'about 5%', not a fixed published rate"
   ],
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-13",
   "autopay": "Yes: memberships with automatic retry of failed payments (pricing page)",
   "parent_portal": "Family accounts: several children under one payer and one login (pricing page)"
  },
@@ -947,7 +947,7 @@
    "Payment processing rates not published",
    "Start Up plan's feature list omits automated payments and email/SMS (Standard only)"
   ],
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-13",
   "autopay": "Standard: Automated Payment Processing (pricing page)",
   "parent_portal": "unknown",
   "add_ons": "Custom website and hosting $25/mo; integrated EMV POS terminal $25/mo; Affiliate Pro (local SEO, review capture, listings, website) $100/mo promo for net-new US customers (pricing page, checked 2026-11-18)"
@@ -1371,7 +1371,7 @@
    "No annual plan published",
    "Entry price higher than tiered options for very small schools"
   ],
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-13",
   "autopay": "Yes: recurring billing, failed-payment recovery, ACH and card via Stripe (pricing feature list)",
   "parent_portal": "Member-facing public landing pages for calendars, products, memberships and events (homepage); native iOS and Android apps (vendor email Nov 4, 2026)",
   "add_ons": "School Website add-on $199/mo (custom built, synced with schedule, trial booking and forms; apply on homepage). Included in $199/mo: 10,000 emails a month and 100 free SMS credits (pricing page, checked 2026-12-03)"
@@ -1855,7 +1855,7 @@
    "Free trial is 7 days",
    "Parent/family accounts not described on the pricing page"
   ],
-  "last_verified": "2026-12-12"
+  "last_verified": "2026-12-13"
  },
  {
   "slug": "matgoat",
@@ -1905,7 +1905,7 @@
    "Basic is capped at 50 students",
    "Annual pricing not published"
   ],
-  "last_verified": "2026-12-12"
+  "last_verified": "2026-12-13"
  },
  {
   "slug": "matpilot",
@@ -1958,7 +1958,7 @@
    "Free plan member limit not stated",
    "Family billing and diplomas are Pro only"
   ],
-  "last_verified": "2026-12-12"
+  "last_verified": "2026-12-13"
  },
  {
   "slug": "iclasspro",
