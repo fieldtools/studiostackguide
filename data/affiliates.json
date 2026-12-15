@@ -275,5 +275,20 @@
   "program": "Enrollio affiliates (FirstPromoter), $148 per active studio (capped at $1,000 per studio); joined Dec 4, 2026; referral link ref=jacob-0e8fde",
   "status": "live",
   "note": "Dashboard via FirstPromoter; payout method not selected (left alone). CTA uses the account-creation referral link."
+ },
+ "punchpass": {
+  "url": "https://punchpass.com/pricing/",
+  "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
+  "status": "plain"
+ },
+ "dancestudiomanager": {
+  "url": "https://www.dancestudiomanager.com/pricing/",
+  "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
+  "status": "plain"
+ },
+ "classmanager": {
+  "url": "https://classmanager.com/prices",
+  "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
+  "status": "plain"
  }
 }
