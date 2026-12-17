@@ -290,5 +290,25 @@
   "url": "https://classmanager.com/prices",
   "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
   "status": "plain"
+ },
+ "clientberry": {
+  "url": "https://getclientberry.com/en/",
+  "program": "No affiliate program (per developer email); plain link (added 2026-12-17)",
+  "status": "plain"
+ },
+ "aptabook": {
+  "url": "https://aptacall.ai/",
+  "program": "AptaBook, now AptaCall (aptabook.com redirects to aptacall.ai); no affiliate program known; plain link (added 2026-12-17)",
+  "status": "plain"
+ },
+ "gymmy": {
+  "url": "https://hellogymmy.com/en/pricing",
+  "program": "No affiliate program (vendor email says no affiliate pitch); plain link (added 2026-12-17)",
+  "status": "plain"
+ },
+ "coachingprotocol": {
+  "url": "https://coachingprotocol.com/bjj",
+  "program": "The Coaching Protocol (Ricavvo); no affiliate program known; plain link (added 2026-12-17)",
+  "status": "plain"
  }
 }
