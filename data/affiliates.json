@@ -269,5 +269,11 @@
   "url": "https://getkonjo.com/",
   "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
   "status": "plain"
+ },
+ "hubfit": {
+  "url": "https://hubfit.com/",
+  "program": "HubFit affiliate program - 30% recurring for 12 months (not counting add-ons), 90-day cookie, monthly bank transfer ($100 min, 30-day hold); referred coaches get 15% off first 3 months",
+  "status": "applied",
+  "note": "Source https://hubfit.com/affiliate . Applied Dec 21, 2026 via embedded form on /affiliate (confirmation: review by email). Online fitness coaching platform (50k+ coaches; adjacent to TrueCoach); no tool page yet (BACKLOG #105)."
  }
 }
