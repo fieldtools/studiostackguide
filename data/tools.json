@@ -81,7 +81,7 @@
     "contract": "Month to month, no setup or cancellation fee",
     "plans": [
       {
-        "name": "Micro Gym (≤50 active)",
+        "name": "Micro Gym (\u226450 active)",
         "users": "Unlimited staff",
         "monthly_no_commit": "$100/mo own processor; $75/mo with Gymdesk Payments",
         "annual": "unknown"
@@ -137,7 +137,7 @@
       "https://gymdesk.com/features/billing"
     ],
     "best_for": "Gyms and dojos that want a website included and can use Gymdesk Payments",
-    "starting_price": "$75/mo with Gymdesk Payments (≤50 members); $100/mo otherwise",
+    "starting_price": "$75/mo with Gymdesk Payments (\u226450 members); $100/mo otherwise",
     "pros": [
       "30-day trial, no credit card",
       "Unlimited staff and a gym website included",
@@ -667,7 +667,7 @@
         "annual": "Two months free"
       }
     ],
-    "extra_user": "Unlimited teachers included on every band (3 admins on standard, unlimited admins and locations on Pro). Priced by live students in EUR (€69/€89/€119 standard; €99/€129/€169 Pro) and separate USD list prices ($79/$99/$129 standard; $109/$139/$179 Pro), not euro conversions; yearly gives 2 months free (checked 2026-12-20)",
+    "extra_user": "Unlimited teachers included on every band (3 admins on standard, unlimited admins and locations on Pro). Priced by live students in EUR (\u20ac69/\u20ac89/\u20ac119 standard; \u20ac99/\u20ac129/\u20ac169 Pro) and separate USD list prices ($79/$99/$129 standard; $109/$139/$179 Pro), not euro conversions; yearly gives 2 months free (checked 2026-12-20)",
     "card_fee": "unknown",
     "belt_tracking": "Not applicable (music lessons)",
     "attendance": "Yes: scheduling, attendance and invoicing (pricing page)",
@@ -908,7 +908,7 @@
     "plans": [
       {
         "name": "Start Up",
-        "users": "20 or fewer active users/month; US/Canada also ≤$2,500/mo in payments",
+        "users": "20 or fewer active users/month; US/Canada also \u2264$2,500/mo in payments",
         "monthly_no_commit": "$0/mo (may restrict communications and payment processing)",
         "annual": "unknown"
       },
@@ -938,7 +938,7 @@
       "https://rhinofit.ca/gym-membership-program/"
     ],
     "best_for": "Very small or new schools (20 or fewer active students) and flat-price buyers",
-    "starting_price": "$0/mo (Start Up, ≤20 active users); $57/mo Standard",
+    "starting_price": "$0/mo (Start Up, \u226420 active users); $57/mo Standard",
     "pros": [
       "Free Start Up tier for 20 or fewer active users",
       "Flat $57/mo Standard with no member limits",
@@ -1391,17 +1391,17 @@
       {
         "name": "Studio Foundations",
         "users": "One studio; enquiry-to-enrolment system, 2 websites, 3 sales pages, review emails, 3 surveys, social and email inbox, parent community hub, live help sessions",
-        "monthly_no_commit": "£70/month",
+        "monthly_no_commit": "\u00a370/month",
         "annual": "No annual plan published"
       },
       {
         "name": "Studio Essentials",
         "users": "One studio; everything in Foundations plus show tickets funnel, special offer funnel, monthly retention emails, 100+ social templates, newsletter templates and a $10 monthly SMS/phone/email credit",
-        "monthly_no_commit": "£90/month",
-        "annual": "No annual plan published; a lifetime access offer for the first 20 people is £1,500 paid in full"
+        "monthly_no_commit": "\u00a390/month",
+        "annual": "No annual plan published; a lifetime access offer for the first 20 people is \u00a31,500 paid in full"
       }
     ],
-    "extra_user": "Two packages: Studio Foundations £70/month and Studio Essentials £90/month. Essentials includes a $10 monthly credit for SMS, phone and email usage (e.g. 5,000 emails, 1,000 texts or 300 phone minutes per month). WhatsApp incurs additional fees. Lifetime access offer for the first 20 people: £1,500 paid in full (pricing section, checked 2026-12-16)",
+    "extra_user": "Two packages: Studio Foundations \u00a370/month and Studio Essentials \u00a390/month. Essentials includes a $10 monthly credit for SMS, phone and email usage (e.g. 5,000 emails, 1,000 texts or 300 phone minutes per month). WhatsApp incurs additional fees. Lifetime access offer for the first 20 people: \u00a31,500 paid in full (pricing section, checked 2026-12-16)",
     "card_fee": "unknown (not published)",
     "belt_tracking": "Not applicable",
     "attendance": "unknown (not listed)",
@@ -1411,7 +1411,7 @@
       "https://dancebusinesssolutions.com/dbs"
     ],
     "best_for": "Dance studios (UK-based vendor) that want done-for-you marketing: enquiry-to-enrolment automation, websites and sales pages",
-    "starting_price": "£70/month (Studio Foundations)",
+    "starting_price": "\u00a370/month (Studio Foundations)",
     "pros": [
       "Enquiry-to-enrolment system with pre-built emails and follow-ups",
       "Two pre-built websites plus 3 sales pages for summer schools, parties or workshops",
@@ -1422,7 +1422,7 @@
       "WhatsApp messaging costs extra",
       "Not a class-registration or tuition-billing system on the sales page"
     ],
-    "who_html": "<p>Dance Business Solutions (DBS) was created by dance business coach Deborah Laws. It focuses on marketing and enquiries rather than class scheduling and tuition billing, so many studios pair it with a studio management tool from our <a href=\"/best-dance-studio-software/\">best dance studio software</a> guide or the <a href=\"/mindbody-alternatives-for-studios/\">Mindbody alternatives</a> list. Everything here comes from <a href=\"https://dancebusinesssolutions.com/dbs\" rel=\"nofollow\">dancebusinesssolutions.com/dbs</a>, checked 2026-12-16.</p><p>There are two packages. Studio Foundations (£70/month) lists the enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys, social media and email in one inbox, a parent community hub and the weekly live help sessions and community. The £90/month Studio Essentials package lists: enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys (new students, current students, after your show), all social media and email in one inbox, a parent community hub, a show tickets funnel, a special offer funnel, monthly retention emails, 100+ social templates, newsletter templates, $10 monthly communication credit, weekly Backstage Tour live help sessions and the Rehearsal Room community.</p><p><strong>Disclosure:</strong> we earn a referral fee if a studio joins DBS through our link.</p>",
+    "who_html": "<p>Dance Business Solutions (DBS) was created by dance business coach Deborah Laws. It focuses on marketing and enquiries rather than class scheduling and tuition billing, so many studios pair it with a studio management tool from our <a href=\"/best-dance-studio-software/\">best dance studio software</a> guide or the <a href=\"/mindbody-alternatives-for-studios/\">Mindbody alternatives</a> list. Everything here comes from <a href=\"https://dancebusinesssolutions.com/dbs\" rel=\"nofollow\">dancebusinesssolutions.com/dbs</a>, checked 2026-12-16.</p><p>There are two packages. Studio Foundations (\u00a370/month) lists the enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys, social media and email in one inbox, a parent community hub and the weekly live help sessions and community. The \u00a390/month Studio Essentials package lists: enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys (new students, current students, after your show), all social media and email in one inbox, a parent community hub, a show tickets funnel, a special offer funnel, monthly retention emails, 100+ social templates, newsletter templates, $10 monthly communication credit, weekly Backstage Tour live help sessions and the Rehearsal Room community.</p><p><strong>Disclosure:</strong> we earn a referral fee if a studio joins DBS through our link.</p>",
     "last_verified": "2026-12-16"
   },
   {
@@ -1794,7 +1794,7 @@
     ],
     "extra_user": "Priced per location{{promo:wodify-99-2026}} (Wodify's offer page: \"starting at $199 $99/month per location\", book a demo by Dec 31){{/promo}}; unlimited clients and employees on every plan; no limit on extra locations in one Wodify environment (help center).{{promo:wodify-99-2026}} Wodify's offer page says \"Book your demo by December 31\" and \"$100/month off for life\" (checked 2026-12-12); the main pricing page now shows a different offer: sign up for Accelerate or Ultimate by Dec 31, 2026 and pay nothing until April 1, 2027.{{/promo}} List prices ($199/$299/$499) come from the plan summary embedded in the pricing page source, so confirm the price on a demo.",
     "add_ons": "Branded app, 24/7 access, workout marketplace and heart-rate tracking are add-ons on all plans; Performance Tracking, custom website and unlimited automations are add-ons on Essentials and Accelerate (prices not published)",
-    "card_fee": "Wodify Payments: cards as low as 2.7% + 30¢, ACH as low as 1.5% + 30¢, no monthly processing fee; rates vary by plan and country (pricing page FAQ)",
+    "card_fee": "Wodify Payments: cards as low as 2.7% + 30\u00a2, ACH as low as 1.5% + 30\u00a2, no monthly processing fee; rates vary by plan and country (pricing page FAQ)",
     "belt_tracking": "Yes on Accelerate and Ultimate: Progressions & Belt Tracking for martial arts and Jiu Jitsu (not on Essentials in the plan comparison)",
     "attendance": "unknown (attendance streaks and Kiosk+ announcements listed; check-in details not on the pricing page)",
     "online_booking": "Yes: class and appointment scheduling, automated waitlists, online sales of memberships, packs, drop-ins and trials (pricing page)",
@@ -1809,7 +1809,7 @@
     "pros": [
       "Month-to-month on every tier",
       "Unlimited clients and employees on all plans",
-      "Card rates from 2.7% + 30¢ with no monthly processing fee"
+      "Card rates from 2.7% + 30\u00a2 with no monthly processing fee"
     ],
     "cons": [
       "Belt tracking not on the Essentials plan",
@@ -2085,7 +2085,7 @@
     "online_booking": "Yes: online booking, appointments and instructor availability, class capacities, waitlists and recurring reservations (pricing and run-your-business pages)",
     "autopay": "Yes: recurring payments, automated billing and failed-payment retries (run-your-business page)",
     "parent_portal": "Family accounts and shared memberships (pricing page)",
-    "add_ons": "Grow marketing suite (CRM, automated messaging, unified inbox) listed at $109/mo in USD; Retain custom branded app and Engage app shown in GBP only (£79/mo each) (pricing page, checked 2026-11-28)",
+    "add_ons": "Grow marketing suite (CRM, automated messaging, unified inbox) listed at $109/mo in USD; Retain custom branded app and Engage app shown in GBP only (\u00a379/mo each) (pricing page, checked 2026-11-28)",
     "promo": "Pricing page (checked 2026-11-28): 50% off the monthly plan for the first 6 months for new US customers, then standard pricing (e.g. $59.50/mo, then $119/mo, for 0-100 active customers); Grow offer price also applies for the first 6 months for new US customers.",
     "rating": "unknown",
     "sources": [
@@ -2144,7 +2144,8 @@
     "rating": "unknown",
     "sources": [
       "https://www.mystudio.io/pricing",
-      "https://www.mystudio.io/product/rank-belt-management"
+      "https://www.mystudio.io/product/rank-belt-management",
+      "https://www.mystudio.io/pricing/multi-location"
     ],
     "best_for": "Martial arts studios wanting unlimited students at a flat per-location plan price",
     "starting_price": "$79/mo per location (Essentials, unlimited students)",
@@ -2157,7 +2158,7 @@
       "Test-readiness and testing events need Growth ($159/mo)",
       "Free trial and contract terms not stated on the pricing page"
     ],
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-23"
   },
   {
     "slug": "dojomesh",
@@ -2228,7 +2229,7 @@
       }
     ],
     "extra_user": "No per-staff fee; all staff accounts included. $1 per active student per month per school, with a $49 minimum and a $199 maximum (examples on the pricing page: 30 students = $49, 112 = $112, 300 = $199). An active student is anyone on the roster who is training on the first day of the billing month (on an active plan, past due, paying at the desk or training free). Trial students, frozen memberships, former and archived students, people who have only been sent a plan link, and staff who do not also train are not counted. Someone with no plan recorded counts once they are placed in a program or have checked in within the last 60 days. Each extra location is its own school, priced on its own active students.",
-    "card_fee": "Konjo adds no fee. Payments run through your dojo's own Stripe account at Stripe's published US card rate of 2.9% + 30¢ per payment, plus Stripe Billing's fee on memberships. International cards, American Express or a currency conversion can be higher at Stripe's own rates.",
+    "card_fee": "Konjo adds no fee. Payments run through your dojo's own Stripe account at Stripe's published US card rate of 2.9% + 30\u00a2 per payment, plus Stripe Billing's fee on memberships. International cards, American Express or a currency conversion can be higher at Stripe's own rates.",
     "belt_tracking": "Yes: ranks across styles, testing and certificates, test rosters and test requirements. Head instructors set what each rank has to show, including school-specific requirements, with video. Readiness is built from those requirements and attendance (product page).",
     "attendance": "Yes: attendance in Studio and in the Teach tab's Class Mode; kiosk check-in by QR code or PIN (pricing and product pages).",
     "online_booking": "Yes: class booking and waitlists in the member app, a public dojo page that takes trial requests, and public event registration (pricing and product pages).",
@@ -2238,12 +2239,12 @@
       "https://getkonjo.com/product",
       "https://getkonjo.com/faq"
     ],
-    "best_for": "Martial arts schools that want curriculum, billing and a member app in one system, priced $49–$199/mo by active students",
+    "best_for": "Martial arts schools that want curriculum, billing and a member app in one system, priced $49\u2013$199/mo by active students",
     "starting_price": "$1 per active student per month, $49/mo minimum and $199/mo maximum",
     "pros": [
       "Every school gets every feature, including the member app, curriculum and Guided Launch, with no plan levels",
       "Price is capped at $199/mo no matter how many students you have",
-      "Konjo adds no payment-processing markup; Stripe's published US rate is 2.9% + 30¢"
+      "Konjo adds no payment-processing markup; Stripe's published US rate is 2.9% + 30\u00a2"
     ],
     "cons": [
       "No self-serve trial; paying starts with a signed order form",
