@@ -81,7 +81,7 @@
     "contract": "Month to month, no setup or cancellation fee",
     "plans": [
       {
-        "name": "Micro Gym (\u226450 active)",
+        "name": "Micro Gym (≤50 active)",
         "users": "Unlimited staff",
         "monthly_no_commit": "$100/mo own processor; $75/mo with Gymdesk Payments",
         "annual": "unknown"
@@ -137,7 +137,7 @@
       "https://gymdesk.com/features/billing"
     ],
     "best_for": "Gyms and dojos that want a website included and can use Gymdesk Payments",
-    "starting_price": "$75/mo with Gymdesk Payments (\u226450 members); $100/mo otherwise",
+    "starting_price": "$75/mo with Gymdesk Payments (≤50 members); $100/mo otherwise",
     "pros": [
       "30-day trial, no credit card",
       "Unlimited staff and a gym website included",
@@ -400,7 +400,7 @@
     "slug": "mindbody",
     "pricing_lead": "For plan-by-plan costs and fees, see",
     "pricing_page": "mindbody-pricing",
-    "seo_description": "Mindbody features, pros and cons for yoga, pilates and dance studios, from Mindbody's public pages. Plan-by-plan costs are in our Mindbody pricing guide.",
+    "seo_description": "Mindbody features, pros, cons, $79+/mo Starter pricing, app fees, 21 fitness and 13 wellness genres, and studio cost math vs alternatives (verified 2026-12-24).",
     "seo_h1": "Mindbody features, pros and cons",
     "seo_title": "Mindbody Features, Pros & Cons (2026)",
     "name": "Mindbody",
@@ -410,54 +410,95 @@
       "dance",
       "martial"
     ],
-    "free_trial": "unknown",
-    "contract": "Depends on plan, billing terms and any promotion (pricing page FAQ); no onboarding fee on any plan; data transfer from another system: \"fees may apply\" (pricing page FAQ, 2026-12-04)",
+    "free_trial": "Not published on pricing page (sales-led demo flow)",
+    "contract": "Depends on plan, billing terms and any promotion (pricing page FAQ); cancellation via account or Customer Support and may require advance notice before next billing date; $0 onboarding fee on all plans; data transfer from another system: \"fees may apply\" (pricing page FAQ, checked 2026-12-24)",
     "plans": [
       {
         "name": "Starter",
-        "users": "Unlimited users per location; booking, integrated payments, branded widgets, website, Mindbody app listing, basic reporting",
+        "users": "Unlimited users per location; booking, integrated payments, branded widgets, Customized Website, Mindbody app listing, essential reporting, unlimited email reminders, 1:1 onboarding, 24/7 support",
         "monthly_no_commit": "From $79/mo per location",
-        "annual": "unknown"
+        "annual": "unknown (sales quote)"
       },
       {
         "name": "Accelerate",
-        "users": "Unlimited users; adds advanced reporting, room/resource management, Pick-a-Spot, promo codes",
-        "monthly_no_commit": "unknown",
-        "annual": "unknown"
+        "users": "Unlimited users; adds advanced reporting/analytics, room & resource management, Pick-a-Spot, promo codes, unlimited SMS + email reminders; eligible for AI Concierge and Branded App add-ons",
+        "monthly_no_commit": "unknown (sales quote)",
+        "annual": "unknown (sales quote)"
       },
       {
         "name": "Ultimate",
-        "users": "Unlimited users; adds automated email/text marketing, lead pipeline, AI Concierge",
-        "monthly_no_commit": "unknown",
-        "annual": "unknown"
+        "users": "Unlimited users; adds automated email & SMS marketing (with monthly text bundle), lead management pipeline, AI Concierge (24/7 AI front desk) included, next-level analytics; Branded App remains an add-on",
+        "monthly_no_commit": "unknown (sales quote)",
+        "annual": "unknown (sales quote)"
       }
     ],
     "extra_user": "Per location; unlimited users",
-    "card_fee": "Mindbody Payments optional: rate (varies by card type) + $0.10-$0.30 per transaction; third-party processors allowed; 20% fee (capped $30) on the first purchase of a new client who finds you through the Mindbody app (pricing page FAQ, checked 2026-12-04)",
-    "belt_tracking": "unknown (not listed on pricing page)",
-    "attendance": "unknown",
-    "online_booking": "Yes: self-serve booking, branded website widgets, Mindbody app listing; Pick-a-Spot on Accelerate and Ultimate",
+    "card_fee": "Mindbody Payments optional (third-party processors allowed; some promos bundle Mindbody Payments). No monthly fee or minimum; per-transaction percentage rate (card-present vs card-not-present) + $0.10–$0.30 fixed fee in North America/Asia, but US percentage rates are unpublished (support doc directs US businesses to email joinmbpayments@mindbodyonline.com). Mindbody app new-client fee: 20% capped at $30 on first purchase only (0% for existing clients, tracked referrals or repeat bookings; checked 2026-12-24)",
+    "belt_tracking": "No dedicated belt-rank, stripe or curriculum module; Mindbody's martial arts page describes visit-count progress triggers to message or promote students between belts",
+    "attendance": "Yes: Class Sign In screen tracks class rosters, arrived/signed-in status and printable rosters, plus client self-check-in via the Mindbody app and Branded App (support docs, checked 2026-12-24)",
+    "online_booking": "Yes: self-serve booking, branded website widgets, Customized Website ('Zero DIY'), Mindbody app listing (3M+ monthly shoppers); Pick-a-Spot and room/resource scheduling on Accelerate and Ultimate",
     "rating": "unknown",
     "sources": [
       "https://www.mindbodyonline.com/business/pricing",
       "https://www.mindbodyonline.com/business/payments",
       "https://www.mindbodyonline.com/business/mindbody-app",
-      "https://support.mindbodyonline.com/s/article/203254153-Classes-setup-scheduling-and-pricing?language=en_US",
-      "https://support.mindbodyonline.com/s/article/203257543-How-do-I-create-an-introductory-special?language=en_US"
+      "https://support.mindbodyonline.com/s/article/List-of-Fitness-categories-and-subcategories",
+      "https://support.mindbodyonline.com/s/article/List-of-Wellness-categories-and-subcategories",
+      "https://support.mindbodyonline.com/s/article/What-are-my-MINDBODY-Payments-processing-rates-US-Beta",
+      "https://support.mindbodyonline.com/s/article/203259423-Classes-Class-Sign-in-screen",
+      "https://www.mindbodyonline.com/business/fitness/martial-arts-software"
     ],
     "best_for": "Yoga, dance and fitness studios wanting a consumer marketplace",
     "starting_price": "From $79/mo per location (Starter)",
     "pros": [
-      "Unlimited users per location",
-      "Listing on Mindbody app",
-      "No onboarding fee"
+      "Unlimited staff and user logins per location on every plan (no per-staff surcharge)",
+      "Free listing on the Mindbody consumer app (3M+ monthly shoppers) with 0% fee on existing clients and repeat bookings",
+      "Customized Website ('Zero DIY'), 1:1 onboarding ($0 setup fee) and 24/7 phone/chat/email/AI support included from $79/mo",
+      "Third-party payment processors allowed (Mindbody Payments is optional)"
     ],
     "cons": [
-      "Only the entry price is published",
-      "App bookings from new clients carry a 20% fee (capped $30)"
+      "Only Starter's entry price ($79/mo per location) is published; Accelerate, Ultimate, Branded App and US card rates require sales quotes",
+      "20% fee (capped at $30) on the first purchase of any new client who discovers you through the Mindbody app",
+      "Starter omits SMS reminders, Pick-a-Spot, room/resource management, promo codes, email/SMS marketing and Branded App eligibility",
+      "No dedicated martial arts belt-testing, stripe or curriculum system (visit-count triggers only)"
     ],
-    "last_verified": "2026-12-18",
-    "parent_portal": "Branded app: not on Starter; add-on on Accelerate and Ultimate (pricing page plan table)"
+    "last_verified": "2026-12-24",
+    "parent_portal": "Branded Mobile App: unavailable on Starter; paid add-on on Accelerate and Ultimate (pricing page plan table, checked 2026-12-24)",
+    "autopay": "Yes: automatic membership renewals and automatic late-cancel/no-show fees when using Mindbody Payments with a card on file (pricing page FAQ, checked 2026-12-24)",
+    "add_ons": "AI Concierge (add-on on Accelerate; included on Ultimate); Branded Mobile App (add-on on Accelerate and Ultimate; unavailable on Starter); Promoted Intro Offers and dynamic pricing in the Mindbody app; Mindbody Capital and Insurance (US); data migration fees may apply — add-on prices are not published",
+    "body_html": "\n<h2>What is Mindbody?</h2>\n<p>Mindbody is a cloud-based studio management platform and consumer booking marketplace for fitness, yoga, Pilates, dance, martial arts and wellness businesses. Every plan includes scheduling, class sign-in, integrated payments, a Customized Website (&ldquo;Zero DIY&rdquo;), unlimited staff logins per location, 1:1 onboarding and a listing on the Mindbody consumer app (which Mindbody reports reaches 3M+ monthly shoppers). Its trade-off is sales-led pricing: only the entry Starter tier ($79/mo per location in North America and Asia) is published, while mid/top tiers, add-ons and US card processing rates require a quote.</p>\n\n<h2>Cost by studio size and staff count (with math)</h2>\n<p>Because Mindbody prices <strong>per location with unlimited staff</strong> rather than per staff member or per active student, whether it feels &ldquo;too expensive&rdquo; depends on your instructor count, whether Starter covers your needs, and how many new clients find you through the Mindbody app. Below is the monthly software base math across three realistic studio sizes (excluding card processing fees, since Mindbody does not publish US percentage rates):</p>\n<div class='tw' tabindex='0' role='region' aria-label='Mindbody cost by studio size'>\n<table>\n<tr><th>Studio profile</th><th>Mindbody Starter (base)</th><th>With Mindbody app fees (example)</th><th>Published-price alternatives (same size)</th></tr>\n<tr>\n  <td><strong>Solo yoga or dance teacher</strong><br>1 location, 1 staff, 35 members</td>\n  <td><strong>$79/mo</strong><br>(website included)</td>\n  <td>$79 + (3 new app clients &times; $50 intro &times; 20% = $30) = <strong>$109/mo</strong></td>\n  <td><a href=\"/tools/vagaro/\">Vagaro</a> (1 calendar): <strong>$30/mo</strong> ($49/mo less)<br><a href=\"/tools/arketa/\">Arketa</a> Lite (1 admin): <strong>$59/mo</strong><br><a href=\"/tools/wellnessliving/\">WellnessLiving</a> Starter (1 staff): <strong>$69/mo</strong><br><a href=\"/tools/gymdesk/\">Gymdesk</a> Micro (&le;50, GP): <strong>$75/mo</strong></td>\n</tr>\n<tr>\n  <td><strong>Growing multi-instructor studio</strong><br>1 location, 5 staff, 90 active members</td>\n  <td><strong>$79/mo</strong><br>(unlimited users; SMS reminders &amp; Pick-a-Spot require unpublished Accelerate)</td>\n  <td>$79 + (6 new app clients &times; $100 pass &times; 20% = $120) = <strong>$199/mo</strong></td>\n  <td><a href=\"/tools/vagaro/\">Vagaro</a> (5 calendars: $30 + 4&times;$10): <strong>$70/mo</strong><br><a href=\"/tools/gymdesk/\">Gymdesk</a> Small (51&ndash;100, GP): <strong>$100/mo</strong><br><a href=\"/tools/teamup/\">TeamUp</a> (0&ndash;100 active): <strong>$119/mo</strong><br><a href=\"/tools/wellnessliving/\">WellnessLiving</a> Business (unlim. staff): <strong>$199/mo</strong></td>\n</tr>\n<tr>\n  <td><strong>Multi-location studio</strong><br>2 locations, 8 staff, 220 active members</td>\n  <td>2 &times; $79 = <strong>$158/mo</strong> minimum<br>(Accelerate, Ultimate &amp; Branded App quoted by sales)</td>\n  <td>$158 + (10 new app clients &times; $200 plan, capped $30 each = $300) = <strong>$458/mo</strong></td>\n  <td><a href=\"/tools/teamup/\">TeamUp</a> (201&ndash;300 active, unlim. locations): <strong>$219/mo</strong><br><a href=\"/tools/gymdesk/\">Gymdesk</a> (151&ndash;250 + 2nd loc, GP): $200 + $50 = <strong>$250/mo</strong><br><a href=\"/tools/walla/\">Walla</a> Core (2 &times; $299): <strong>$598/mo</strong></td>\n</tr>\n</table>\n</div>\n<p class=\"note\"><strong>How the Mindbody app 20% fee works:</strong> Listing is $0, and existing clients, tracked referral links and repeat bookings carry 0% marketplace commission. The 20% fee (capped at $30 USD) applies <em>only</em> to the first purchase of a new client who discovers you through the Mindbody app&mdash;so a $40 intro pack costs $8 once, and a $150+ first membership hits the $30 cap once. For a deeper fee breakdown, see our <a href=\"/mindbody-pricing/\">Mindbody pricing guide</a> and <a href=\"/yoga-studio-software-cost/\">yoga studio software cost breakdown</a>.</p>\n\n<h2>Mindbody included genres: Fitness and Wellness categories</h2>\n<p>In Mindbody, &ldquo;genres&rdquo; are configured as <strong>categories and subcategories</strong> for classes, appointments and enrollments; they control how your studio is filtered and discovered in the Mindbody consumer app. Per Mindbody&rsquo;s official support lists (Fitness updated Sep 9, 2026; Wellness updated Apr 17, 2025), Mindbody includes <strong>21 primary Fitness categories</strong> and <strong>13 primary Wellness categories</strong> (in addition to salon/spa categories):</p>\n<div class='tw' tabindex='0' role='region' aria-label='Mindbody included fitness categories and subcategories'>\n<table>\n<tr><th>Primary Fitness category</th><th>Included subcategories (Mindbody support list)</th></tr>\n<tr><td><strong>Yoga</strong> (20)</td><td>Anusara, Ashtanga, Bikram, Buti, Chair, Gentle, Hatha, Heated, Iyengar, Jivamukti, Kids, Kundalini, PiYo, Power / Vinyasa, Prenatal, Restorative, Triyoga, Yin / Yang, Yoga sculpt, General</td></tr>\n<tr><td><strong>Dance</strong> (17)</td><td>Ballet, Ballroom, Belly dance, Contemporary, Drumming, Hip hop, Hooping, Hula, Jazzercise, Kids, Line dancing, Pole fitness, Salsa, Swing, Tango, Zumba, General</td></tr>\n<tr><td><strong>Martial arts</strong> (13)</td><td>Grappling, Jiu jitsu, Judo, Karate, Kids, Krav Maga, Kung fu, MMA (Mixed Martial Arts), Self defense, Tai chi, Tricking, Wrestling, General</td></tr>\n<tr><td><strong>Pilates</strong> (9)</td><td>Contemporary Pilates, Equipment, Lagree, Mat, PiYo, Prenatal, Reformer, Yogalates, General</td></tr>\n<tr><td><strong>Boxing / kickboxing</strong> (8)</td><td>Boxing, Fundamentals, Kickboxing, Power boxing, Power kickboxing, Sparring, Wrestling, General</td></tr>\n<tr><td><strong>Aerial</strong> (7) &amp; <strong>Barre</strong> (6)</td><td>Aerial: Acrobatics, Hammock, Kids, Lyra, Silks, Yoga, General. Barre: Barre yoga, Cardio Barre, Fundamentals, Postnatal, Prenatal, General</td></tr>\n<tr><td><strong>Gymnastics</strong> (6) &amp; <strong>Tai chi</strong> (7)</td><td>Gymnastics: Competitive, Kids, Trampoline, Tricking, Tumbling, General. Tai chi: Chen, Combination, Hao, Outdoor, Wang, Wu, General</td></tr>\n<tr><td><strong>Other Fitness categories</strong> (12)</td><td>Bootcamp (8), Circuit training (12), Crossfit (6), Cycling (3), Gym classes (22), Interval training (11), Outdoor (9), Personal training (8), Pole fitness (1), Rock climbing (5), Sports (15), Weight training (9)</td></tr>\n</table>\n</div>\n<p><strong>13 primary Wellness categories:</strong> Acupuncture, Body treatments, Chiropractor, Coaching / healing, Cryotherapy, Heated therapy, Massage, Meditation, Naturopathic medicine, Nutrition, Physical Therapy / Physiotherapy, Reflexology, and Water therapy.</p>\n\n<h2>Plan limits, hidden costs and gotchas</h2>\n<ul>\n  <li><strong>Only Starter ($79/mo) has a public price:</strong> Accelerate, Ultimate, AI Concierge (as an Accelerate add-on) and Branded Mobile App all require talking to sales. Get the full 12-month total—including any post-promo renewal rate—in writing before signing.</li>\n  <li><strong>US card processing rates are not published:</strong> Mindbody&rsquo;s Dec 14, 2026 payments rates article lists specific rates for Canada and Europe, but for the US states only: <em>&ldquo;Email us at joinmbpayments@mindbodyonline.com to learn more about our rates in the US.&rdquo;</em> The pricing FAQ confirms a $0.10&ndash;$0.30 fixed fee plus a card-present or card-not-present percentage rate, with no monthly gateway fee.</li>\n  <li><strong>Key studio features are gated above Starter:</strong> Starter includes email reminders only&mdash;unlimited <strong>SMS reminders</strong>, <strong>Pick-a-Spot</strong> (important for Pilates reformers, cycling bikes or barre spots), room/resource scheduling, promo codes and advanced reporting all start on Accelerate. Automated email/SMS marketing and lead pipelines require Ultimate.</li>\n  <li><strong>Branded Mobile App is never included in base plans:</strong> It is unavailable on Starter and a paid add-on on both Accelerate and Ultimate.</li>\n  <li><strong>Contracts and data migration:</strong> Contract length and cancellation notice depend on your plan, billing terms and promotions. Onboarding has a $0 setup fee, but migrating client/payment data from another platform carries a note that <em>&ldquo;fees may apply.&rdquo;</em></li>\n  <li><strong>Martial arts gap:</strong> While Mindbody lists 13 martial arts subcategories in its app and tracks class attendance via the Class Sign In screen, it does not offer native belt-testing rosters, stripe tracking or curriculum libraries—only visit-count triggers to message or promote students.</li>\n</ul>\n",
+    "who_html": "<p><strong>Pick Mindbody if</strong> you run a multi-instructor yoga, Pilates, barre, dance or boutique fitness studio in a metro area where the Mindbody consumer app brings new drop-ins, you want unlimited staff logins and a built-in website from $79/mo per location, and you are comfortable negotiating custom quotes for Accelerate or Ultimate.</p><p><strong>Skip Mindbody if</strong> you are a solo instructor renting shared space (Mindbody&rsquo;s own pricing FAQ notes it <em>&ldquo;may not be a fit for independent, one-person operators who rent time at a shared location&rdquo;</em>&mdash;<a href=\"/tools/vagaro/\">Vagaro</a> at $30/mo or <a href=\"/software-for-independent-martial-arts-instructors/\">independent instructor tools</a> cost less), you want published pricing at every tier (<a href=\"/tools/gymdesk/\">Gymdesk</a>, <a href=\"/tools/teamup/\">TeamUp</a>, <a href=\"/tools/pushpress/\">PushPress</a>), or you run a martial arts school that needs structured belt-rank testing and curriculum tracking (<a href=\"/best-martial-arts-school-software/\">best martial arts school software</a>).</p>",
+    "compare_html": "<p>Compare Mindbody head-to-head and by studio type in our sourced guides: <a href=\"/mindbody-pricing/\">Mindbody pricing: plans, fees and add-ons</a>, <a href=\"/wellnessliving-vs-mindbody/\">WellnessLiving vs Mindbody</a>, <a href=\"/zen-planner-vs-mindbody/\">Zen Planner vs Mindbody</a>, <a href=\"/yoga-studio-software-cost/\">yoga studio software cost</a>, <a href=\"/best-yoga-studio-software/\">best yoga studio software</a>, <a href=\"/best-pilates-studio-software/\">best Pilates studio software</a>, <a href=\"/best-dance-studio-software/\">best dance studio software</a> and <a href=\"/best-martial-arts-school-software/\">best martial arts school software</a>.</p>",
+    "faq": [
+      [
+        "How much does Mindbody cost per month?",
+        "Mindbody Starter starts at $79 USD/month per location in North America and Asia with unlimited users, a Customized Website, $0 onboarding fee and a Mindbody app listing. Prices for Accelerate, Ultimate, Branded App and US Mindbody Payments percentage rates are unpublished and quoted by sales."
+      ],
+      [
+        "Is Mindbody too expensive for a yoga studio?",
+        "For a solo yoga teacher, $79/mo is higher than Vagaro ($30/mo for 1 calendar) or Arketa Lite ($59/mo for 1 admin). For a studio with 4 to 6 instructors, $79/mo with unlimited staff logins and a website can be competitive—provided Starter's features are enough and you factor in the 20% fee (capped at $30) on new Mindbody app clients' first purchase."
+      ],
+      [
+        "What genres and categories are included in Mindbody?",
+        "Mindbody's official support lists include 21 primary Fitness categories—Yoga (20 subcategories), Dance (17), Martial arts (13), Pilates (9), Boxing/kickboxing (8), Aerial (7), Barre (6), Gymnastics (6), Tai chi (7), Bootcamp, Circuit training, Crossfit, Cycling, Gym classes, Interval training, Outdoor, Personal training, Pole fitness, Rock climbing, Sports and Weight training—plus 13 primary Wellness categories."
+      ],
+      [
+        "Does Mindbody take a percentage of every booking?",
+        "No. Listing on the Mindbody app is free, and existing clients, tracked referral links and all repeat bookings carry 0% marketplace commission. Mindbody charges 20% (capped at $30 USD) only on the first purchase of a new client who discovers your business through the Mindbody app. Standard payment processing fees still apply."
+      ],
+      [
+        "Is Mindbody good for martial arts schools?",
+        "Mindbody covers class scheduling, roster sign-in, autopay and 13 martial arts subcategories in its consumer app, but it lacks dedicated belt-testing rosters, stripe tracking and curriculum tools—its martial arts page describes visit-count progress triggers only. Schools needing native belt management typically prefer Gymdesk, Kicksite, Spark Membership or Martialytics."
+      ],
+      [
+        "Does Mindbody offer a free trial or require a contract?",
+        "Mindbody does not publish a free trial on its pricing page (sign-up goes through sales). Contract length and cancellation notice depend on the specific plan, billing terms and promotions in your agreement; onboarding has no setup fee, though data migration from another platform may carry a fee."
+      ],
+      [
+        "Do I have to use Mindbody Payments?",
+        "No. Mindbody's pricing FAQ confirms you can use a third-party payment processor instead of Mindbody Payments, though some promotional offers bundle Mindbody Payments and external processors require separate reporting and reconciliation."
+      ]
+    ]
   },
   {
     "slug": "my-music-staff",
@@ -667,7 +708,7 @@
         "annual": "Two months free"
       }
     ],
-    "extra_user": "Unlimited teachers included on every band (3 admins on standard, unlimited admins and locations on Pro). Priced by live students in EUR (\u20ac69/\u20ac89/\u20ac119 standard; \u20ac99/\u20ac129/\u20ac169 Pro) and separate USD list prices ($79/$99/$129 standard; $109/$139/$179 Pro), not euro conversions; yearly gives 2 months free (checked 2026-12-20)",
+    "extra_user": "Unlimited teachers included on every band (3 admins on standard, unlimited admins and locations on Pro). Priced by live students in EUR (€69/€89/€119 standard; €99/€129/€169 Pro) and separate USD list prices ($79/$99/$129 standard; $109/$139/$179 Pro), not euro conversions; yearly gives 2 months free (checked 2026-12-20)",
     "card_fee": "unknown",
     "belt_tracking": "Not applicable (music lessons)",
     "attendance": "Yes: scheduling, attendance and invoicing (pricing page)",
@@ -908,7 +949,7 @@
     "plans": [
       {
         "name": "Start Up",
-        "users": "20 or fewer active users/month; US/Canada also \u2264$2,500/mo in payments",
+        "users": "20 or fewer active users/month; US/Canada also ≤$2,500/mo in payments",
         "monthly_no_commit": "$0/mo (may restrict communications and payment processing)",
         "annual": "unknown"
       },
@@ -938,7 +979,7 @@
       "https://rhinofit.ca/gym-membership-program/"
     ],
     "best_for": "Very small or new schools (20 or fewer active students) and flat-price buyers",
-    "starting_price": "$0/mo (Start Up, \u226420 active users); $57/mo Standard",
+    "starting_price": "$0/mo (Start Up, ≤20 active users); $57/mo Standard",
     "pros": [
       "Free Start Up tier for 20 or fewer active users",
       "Flat $57/mo Standard with no member limits",
@@ -1391,17 +1432,17 @@
       {
         "name": "Studio Foundations",
         "users": "One studio; enquiry-to-enrolment system, 2 websites, 3 sales pages, review emails, 3 surveys, social and email inbox, parent community hub, live help sessions",
-        "monthly_no_commit": "\u00a370/month",
+        "monthly_no_commit": "£70/month",
         "annual": "No annual plan published"
       },
       {
         "name": "Studio Essentials",
         "users": "One studio; everything in Foundations plus show tickets funnel, special offer funnel, monthly retention emails, 100+ social templates, newsletter templates and a $10 monthly SMS/phone/email credit",
-        "monthly_no_commit": "\u00a390/month",
-        "annual": "No annual plan published; a lifetime access offer for the first 20 people is \u00a31,500 paid in full"
+        "monthly_no_commit": "£90/month",
+        "annual": "No annual plan published; a lifetime access offer for the first 20 people is £1,500 paid in full"
       }
     ],
-    "extra_user": "Two packages: Studio Foundations \u00a370/month and Studio Essentials \u00a390/month. Essentials includes a $10 monthly credit for SMS, phone and email usage (e.g. 5,000 emails, 1,000 texts or 300 phone minutes per month). WhatsApp incurs additional fees. Lifetime access offer for the first 20 people: \u00a31,500 paid in full (pricing section, checked 2026-12-16)",
+    "extra_user": "Two packages: Studio Foundations £70/month and Studio Essentials £90/month. Essentials includes a $10 monthly credit for SMS, phone and email usage (e.g. 5,000 emails, 1,000 texts or 300 phone minutes per month). WhatsApp incurs additional fees. Lifetime access offer for the first 20 people: £1,500 paid in full (pricing section, checked 2026-12-16)",
     "card_fee": "unknown (not published)",
     "belt_tracking": "Not applicable",
     "attendance": "unknown (not listed)",
@@ -1411,7 +1452,7 @@
       "https://dancebusinesssolutions.com/dbs"
     ],
     "best_for": "Dance studios (UK-based vendor) that want done-for-you marketing: enquiry-to-enrolment automation, websites and sales pages",
-    "starting_price": "\u00a370/month (Studio Foundations)",
+    "starting_price": "£70/month (Studio Foundations)",
     "pros": [
       "Enquiry-to-enrolment system with pre-built emails and follow-ups",
       "Two pre-built websites plus 3 sales pages for summer schools, parties or workshops",
@@ -1422,7 +1463,7 @@
       "WhatsApp messaging costs extra",
       "Not a class-registration or tuition-billing system on the sales page"
     ],
-    "who_html": "<p>Dance Business Solutions (DBS) was created by dance business coach Deborah Laws. It focuses on marketing and enquiries rather than class scheduling and tuition billing, so many studios pair it with a studio management tool from our <a href=\"/best-dance-studio-software/\">best dance studio software</a> guide or the <a href=\"/mindbody-alternatives-for-studios/\">Mindbody alternatives</a> list. Everything here comes from <a href=\"https://dancebusinesssolutions.com/dbs\" rel=\"nofollow\">dancebusinesssolutions.com/dbs</a>, checked 2026-12-16.</p><p>There are two packages. Studio Foundations (\u00a370/month) lists the enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys, social media and email in one inbox, a parent community hub and the weekly live help sessions and community. The \u00a390/month Studio Essentials package lists: enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys (new students, current students, after your show), all social media and email in one inbox, a parent community hub, a show tickets funnel, a special offer funnel, monthly retention emails, 100+ social templates, newsletter templates, $10 monthly communication credit, weekly Backstage Tour live help sessions and the Rehearsal Room community.</p><p><strong>Disclosure:</strong> we earn a referral fee if a studio joins DBS through our link.</p>",
+    "who_html": "<p>Dance Business Solutions (DBS) was created by dance business coach Deborah Laws. It focuses on marketing and enquiries rather than class scheduling and tuition billing, so many studios pair it with a studio management tool from our <a href=\"/best-dance-studio-software/\">best dance studio software</a> guide or the <a href=\"/mindbody-alternatives-for-studios/\">Mindbody alternatives</a> list. Everything here comes from <a href=\"https://dancebusinesssolutions.com/dbs\" rel=\"nofollow\">dancebusinesssolutions.com/dbs</a>, checked 2026-12-16.</p><p>There are two packages. Studio Foundations (£70/month) lists the enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys, social media and email in one inbox, a parent community hub and the weekly live help sessions and community. The £90/month Studio Essentials package lists: enquiry to enrolment system, 2 websites, 3 sales pages, automated review requests, 3 surveys (new students, current students, after your show), all social media and email in one inbox, a parent community hub, a show tickets funnel, a special offer funnel, monthly retention emails, 100+ social templates, newsletter templates, $10 monthly communication credit, weekly Backstage Tour live help sessions and the Rehearsal Room community.</p><p><strong>Disclosure:</strong> we earn a referral fee if a studio joins DBS through our link.</p>",
     "last_verified": "2026-12-16"
   },
   {
@@ -1794,7 +1835,7 @@
     ],
     "extra_user": "Priced per location{{promo:wodify-99-2026}} (Wodify's offer page: \"starting at $199 $99/month per location\", book a demo by Dec 31){{/promo}}; unlimited clients and employees on every plan; no limit on extra locations in one Wodify environment (help center).{{promo:wodify-99-2026}} Wodify's offer page says \"Book your demo by December 31\" and \"$100/month off for life\" (checked 2026-12-12); the main pricing page now shows a different offer: sign up for Accelerate or Ultimate by Dec 31, 2026 and pay nothing until April 1, 2027.{{/promo}} List prices ($199/$299/$499) come from the plan summary embedded in the pricing page source, so confirm the price on a demo.",
     "add_ons": "Branded app, 24/7 access, workout marketplace and heart-rate tracking are add-ons on all plans; Performance Tracking, custom website and unlimited automations are add-ons on Essentials and Accelerate (prices not published)",
-    "card_fee": "Wodify Payments: cards as low as 2.7% + 30\u00a2, ACH as low as 1.5% + 30\u00a2, no monthly processing fee; rates vary by plan and country (pricing page FAQ)",
+    "card_fee": "Wodify Payments: cards as low as 2.7% + 30¢, ACH as low as 1.5% + 30¢, no monthly processing fee; rates vary by plan and country (pricing page FAQ)",
     "belt_tracking": "Yes on Accelerate and Ultimate: Progressions & Belt Tracking for martial arts and Jiu Jitsu (not on Essentials in the plan comparison)",
     "attendance": "unknown (attendance streaks and Kiosk+ announcements listed; check-in details not on the pricing page)",
     "online_booking": "Yes: class and appointment scheduling, automated waitlists, online sales of memberships, packs, drop-ins and trials (pricing page)",
@@ -1809,7 +1850,7 @@
     "pros": [
       "Month-to-month on every tier",
       "Unlimited clients and employees on all plans",
-      "Card rates from 2.7% + 30\u00a2 with no monthly processing fee"
+      "Card rates from 2.7% + 30¢ with no monthly processing fee"
     ],
     "cons": [
       "Belt tracking not on the Essentials plan",
@@ -2085,7 +2126,7 @@
     "online_booking": "Yes: online booking, appointments and instructor availability, class capacities, waitlists and recurring reservations (pricing and run-your-business pages)",
     "autopay": "Yes: recurring payments, automated billing and failed-payment retries (run-your-business page)",
     "parent_portal": "Family accounts and shared memberships (pricing page)",
-    "add_ons": "Grow marketing suite (CRM, automated messaging, unified inbox) listed at $109/mo in USD; Retain custom branded app and Engage app shown in GBP only (\u00a379/mo each) (pricing page, checked 2026-11-28)",
+    "add_ons": "Grow marketing suite (CRM, automated messaging, unified inbox) listed at $109/mo in USD; Retain custom branded app and Engage app shown in GBP only (£79/mo each) (pricing page, checked 2026-11-28)",
     "promo": "Pricing page (checked 2026-11-28): 50% off the monthly plan for the first 6 months for new US customers, then standard pricing (e.g. $59.50/mo, then $119/mo, for 0-100 active customers); Grow offer price also applies for the first 6 months for new US customers.",
     "rating": "unknown",
     "sources": [
@@ -2229,7 +2270,7 @@
       }
     ],
     "extra_user": "No per-staff fee; all staff accounts included. $1 per active student per month per school, with a $49 minimum and a $199 maximum (examples on the pricing page: 30 students = $49, 112 = $112, 300 = $199). An active student is anyone on the roster who is training on the first day of the billing month (on an active plan, past due, paying at the desk or training free). Trial students, frozen memberships, former and archived students, people who have only been sent a plan link, and staff who do not also train are not counted. Someone with no plan recorded counts once they are placed in a program or have checked in within the last 60 days. Each extra location is its own school, priced on its own active students.",
-    "card_fee": "Konjo adds no fee. Payments run through your dojo's own Stripe account at Stripe's published US card rate of 2.9% + 30\u00a2 per payment, plus Stripe Billing's fee on memberships. International cards, American Express or a currency conversion can be higher at Stripe's own rates.",
+    "card_fee": "Konjo adds no fee. Payments run through your dojo's own Stripe account at Stripe's published US card rate of 2.9% + 30¢ per payment, plus Stripe Billing's fee on memberships. International cards, American Express or a currency conversion can be higher at Stripe's own rates.",
     "belt_tracking": "Yes: ranks across styles, testing and certificates, test rosters and test requirements. Head instructors set what each rank has to show, including school-specific requirements, with video. Readiness is built from those requirements and attendance (product page).",
     "attendance": "Yes: attendance in Studio and in the Teach tab's Class Mode; kiosk check-in by QR code or PIN (pricing and product pages).",
     "online_booking": "Yes: class booking and waitlists in the member app, a public dojo page that takes trial requests, and public event registration (pricing and product pages).",
@@ -2239,12 +2280,12 @@
       "https://getkonjo.com/product",
       "https://getkonjo.com/faq"
     ],
-    "best_for": "Martial arts schools that want curriculum, billing and a member app in one system, priced $49\u2013$199/mo by active students",
+    "best_for": "Martial arts schools that want curriculum, billing and a member app in one system, priced $49–$199/mo by active students",
     "starting_price": "$1 per active student per month, $49/mo minimum and $199/mo maximum",
     "pros": [
       "Every school gets every feature, including the member app, curriculum and Guided Launch, with no plan levels",
       "Price is capped at $199/mo no matter how many students you have",
-      "Konjo adds no payment-processing markup; Stripe's published US rate is 2.9% + 30\u00a2"
+      "Konjo adds no payment-processing markup; Stripe's published US rate is 2.9% + 30¢"
     ],
     "cons": [
       "No self-serve trial; paying starts with a signed order form",
