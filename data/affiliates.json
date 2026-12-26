@@ -1,314 +1,319 @@
 {
- "_note": "Plain links for now. After approval, replace url with affiliate link and set status live.",
- "martialytics": {
-  "url": "https://www.martialytics.com/",
-  "program": "Rewardful, 40% for 12 months",
-  "status": "applied"
- },
- "gymdesk": {
-  "url": "https://gymdesk.com/",
-  "program": "100% of first 3 payments",
-  "status": "plain"
- },
- "zenplanner": {
-  "url": "https://zenplanner.com/",
-  "program": "15% then 20% for 12 months - application pending; plain link until approved",
-  "status": "pending"
- },
- "kicksite": {
-  "url": "https://www.kicksite.com/",
-  "program": "Customer referral: $20 + free month",
-  "status": "plain"
- },
- "sparkmembership": {
-  "url": "https://sparkmembership.com/",
-  "program": "Ambassador (unverified)",
-  "status": "plain"
- },
- "mass": {
-  "url": "https://www.mass-system.com/",
-  "program": "Federation revenue share only",
-  "status": "plain"
- },
- "mindbody": {
-  "url": "https://www.mindbodyonline.com/",
-  "program": "Customer credit only",
-  "status": "plain"
- },
- "mymusicstaff": {
-  "url": "https://www.mymusicstaff.com/",
-  "program": "No affiliate program (non-affiliate)",
-  "status": "plain"
- },
- "fons": {
-  "url": "https://www.studio.makemusic.com/",
-  "program": "No affiliate program (non-affiliate); Fons is now MakeMusic Studio (fons.com redirects)",
-  "status": "plain"
- },
- "duet": {
-  "url": "https://www.duetpartner.com/",
-  "program": "No affiliate program (non-affiliate): program not active, confirmed by Duet support 2026-10-25 (old 20% figure came from an outdated page; signup link dead)",
-  "status": "plain"
- },
- "mysymphony": {
-  "url": "https://www.mysymphony.net/",
-  "program": "25% recurring per scout; not applied, no approved link; plain",
-  "status": "plain"
- },
- "teachngo": {
-  "url": "https://www.teachngo.com/",
-  "program": "40% of first year per scout; not applied, no approved link; plain",
-  "status": "plain"
- },
- "wellnessliving": {
-  "url": "https://www.wellnessliving.com/",
-  "program": "WellnessLiving Partner Program (Brand Ambassador), $1,500 per signed business paid in 3x$500 via Wise; applied Oct 25, 2026, pending; plain URL until approved",
-  "status": "applied"
- },
- "marianatek": {
-  "url": "https://TSGFitness.referralrock.com/l/1JACOBCARMA68/",
-  "program": "Mariana Tek affiliate; Referral Rock, set up 2026-10-26 (/tools/mariana-tek/ page exists)",
-  "status": "affiliate"
- },
- "studio-helper": {
-  "url": "https://studiohelper.com/promo/12B827",
-  "program": "Studio Helper distributor program",
-  "status": "affiliate",
-  "note": "Studio Helper distributor, joined 2026-10-26, promo 12B827"
- },
- "arketa": {
-  "url": "https://www.arketa.com/",
-  "program": "Arketa Affiliate Referral Program (partner.io), $750 per Closed/Won referral; applied Oct 26, 2026 as Affiliate Partner, pending; plain URL until approved",
-  "status": "applied"
- },
- "virtuagym": {
-  "url": "https://business.virtuagym.com/",
-  "program": "Virtuagym Referral Program (Referral Rock), one-time $150 trainer / $300 studio / $500 gym, paid only if the referral signs a contract; registered Oct 26, 2026 (dashboard access granted); payout method not set up. The referral code stopped working by Dec 9, 2026 (the link redirected to referafriend.virtuagym.com/codenotavailable/); official business site used until Jacob provides a new code.",
-  "status": "paused",
-  "note": "Referral code invalidated; dashboard https://referafriend.virtuagym.com/v2/2"
- },
- "pushpress": {
-  "url": "https://www.pushpress.com/",
-  "program": "No approved affiliate program (non-affiliate)",
-  "status": "plain"
- },
- "recess": {
-  "url": "https://www.recess.tv/",
-  "program": "No approved affiliate program (non-affiliate)",
-  "status": "plain"
- },
- "rhinofit": {
-  "url": "https://www.rhinofit.ca/",
-  "program": "No approved affiliate program (non-affiliate)",
-  "status": "plain"
- },
- "walla": {
-  "url": "https://www.hellowalla.com/",
-  "program": "No approved affiliate program (non-affiliate)",
-  "status": "plain"
- },
- "vagaro": {
-  "url": "https://www.vagaro.com/",
-  "program": "No approved affiliate program (non-affiliate)",
-  "status": "plain"
- },
- "trainolm": {
-  "url": "https://www.trainolm.com/pricing",
-  "program": "No affiliate program confirmed; plain link",
-  "status": "plain"
- },
- "matpilot": {
-  "url": "https://matpilot.io/us/pricing.html",
-  "program": "No affiliate program confirmed; plain link",
-  "status": "plain"
- },
- "truecoach": {
-  "url": "https://truecoach.co/",
-  "program": "TrueCoach affiliate (Referral Rock), joined 2026-11-01, $75 per customer after 90 days paying. Referral code 1JACOBCARMA19 was invalidated Nov 26, 2026 (https://TSGFitness.referralrock.com/l/1JACOBCARMA19/ redirected to ReferralRock 'codenotavailable'); official site used until Jacob provides a new code.",
-  "status": "paused"
- },
- "trio": {
-  "url": "https://www.musicaltrio.com/",
-  "program": "No affiliate program known (non-affiliate); plain link",
-  "status": "plain"
- },
- "novamusic": {
-  "url": "https://trynovamusic.com/",
-  "program": "No affiliate program known (non-affiliate); plain link",
-  "status": "plain"
- },
- "tutortally": {
-  "url": "https://tutortally.com/",
-  "program": "No affiliate program (per developer email); plain link",
-  "status": "plain"
- },
- "dancebusinesssolutions": {
-  "url": "https://dancebusinesssolutions.com/dbs?am_id=jacob9124",
-  "program": "Dance Business Solutions Affiliate - £100 one-off after referred studio pays first 3 months; approved Nov 3, 2026; link am_id=jacob9124",
-  "status": "live",
-  "note": "Portal https://community.dancebusinesssolutions.com/affiliate/campaign (login j.carman991@gmail.com); welcome email Nov 3 ~11:13 AM CST"
- },
- "dojochamp": {
-  "url": "https://dojochamp.com/",
-  "program": "No affiliate program (per Donna Park email Nov 4, 2026); plain link",
-  "status": "plain",
-  "note": "Logo use OK (white wordmark). Regions: US, Canada, EU. Published 2026-11-04 (approved by Jacob)."
- },
- "hexfit": {
-  "url": "https://hexfit.com/",
-  "program": "Hexfit Affiliate Program — 20% recurring for up to 12 months (80% of first 3 prepaid months' bill; max $1,000 per sale; 2 referrals/year to stay); form submitted Nov 6, 2026 at https://hexfit.com/en/become-an-affiliate-form/ but no on-page confirmation (unconfirmed); plain URL until approved",
-  "status": "applied",
-  "note": "Moderate SSG fit (PT/coach/gym client-tracking; Xplor/Resamania partnership). Confirmation not shown after Submit; check j.carman991@gmail.com for Hexfit reply."
- },
- "jackrabbitclass": {
-  "url": "https://www.jackrabbitclass.com/",
-  "program": "Affiliate program not checked or joined; plain link (added 2026-11-08)",
-  "status": "plain"
- },
- "studiopro": {
-  "url": "https://gostudiopro.com/dance",
-  "program": "Affiliate program not checked or joined; plain link (added 2026-11-08)",
-  "status": "plain"
- },
- "akada": {
-  "url": "https://www.akadasoftware.com/",
-  "program": "Affiliate program not checked or joined; plain link (added 2026-11-08)",
-  "status": "plain"
- },
- "studiodirector": {
-  "url": "https://www.thestudiodirector.com/",
-  "program": "Affiliate program not checked or joined; plain link (added 2026-11-08)",
-  "status": "plain"
- },
- "wodify": {
-  "url": "https://www.wodify.com/",
-  "program": "No affiliate program checked or joined (non-affiliate)",
-  "status": "plain"
- },
- "maat": {
-  "url": "https://maatapp.com/pricing",
-  "program": "No affiliate program checked or joined; MAAT's page lists a gym-to-gym referral (\"Refer, earn €100\") only; plain link",
-  "status": "plain"
- },
- "matgoat": {
-  "url": "https://matgoat.com/en/pricing/",
-  "program": "No affiliate program checked or joined; plain link",
-  "status": "plain"
- },
- "bjjlink": {
-  "url": "https://bjjlink.com/pricing",
-  "program": "No affiliate program checked or joined; plain link",
-  "status": "plain"
- },
- "gympoint": {
-  "url": "https://gympoint.ai/pricing/",
-  "program": "Pricing page mentions a partner program (contact by message, no application platform); not applied; plain link",
-  "status": "plain"
- },
- "iclasspro": {
-  "url": "https://www.iclasspro.com/",
-  "program": "Affiliate program not checked or joined; plain link (added 2026-11-10)",
-  "status": "plain"
- },
- "teamup": {
-  "url": "https://goteamup.com/",
-  "program": "No affiliate program checked or joined (non-affiliate)",
-  "status": "plain"
- },
- "finegym": {
-  "url": "https://www.finegym.io/pricing",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
-  "status": "plain"
- },
- "stepsi": {
-  "url": "https://www.stepsi.dance/pricing",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
-  "status": "plain"
- },
- "spoteca": {
-  "url": "https://spoteca.com/dance-studio-management-software",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
-  "status": "plain"
- },
- "userssolutions": {
-  "url": "https://users.solutions/pricing.html",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
-  "status": "plain"
- },
- "squareappointments": {
-  "url": "https://squareup.com/us/en/appointments/pricing",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
-  "status": "plain"
- },
- "stripe": {
-  "url": "https://stripe.com/pricing",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
-  "status": "plain"
- },
- "mystudio": {
-  "url": "https://www.mystudio.io/",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
-  "status": "plain"
- },
- "kekoa": {
-  "url": "https://kekoa.app/",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
-  "status": "plain"
- },
- "dojozeus": {
-  "url": "https://dojozeus.com/",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
-  "status": "plain"
- },
- "dojomesh": {
-  "url": "https://www.dojomesh.com/",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
-  "status": "plain"
- },
- "konjo": {
-  "url": "https://getkonjo.com/",
-  "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
-  "status": "plain"
- },
- "enrollio": {
-  "url": "https://payments.enrollio.ai/account-creation?ref=jacob-0e8fde",
-  "program": "Enrollio affiliates (FirstPromoter), $148 per active studio (capped at $1,000 per studio); joined Dec 4, 2026; referral link ref=jacob-0e8fde",
-  "status": "live",
-  "note": "Dashboard via FirstPromoter; payout method not selected (left alone). CTA uses the account-creation referral link."
- },
- "punchpass": {
-  "url": "https://punchpass.com/pricing/",
-  "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
-  "status": "plain"
- },
- "dancestudiomanager": {
-  "url": "https://www.dancestudiomanager.com/pricing/",
-  "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
-  "status": "plain"
- },
- "classmanager": {
-  "url": "https://classmanager.com/prices",
-  "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
-  "status": "plain"
- },
- "clientberry": {
-  "url": "https://getclientberry.com/en/",
-  "program": "No affiliate program (per developer email); plain link (added 2026-12-17)",
-  "status": "plain"
- },
- "aptabook": {
-  "url": "https://aptacall.ai/",
-  "program": "AptaBook, now AptaCall (aptabook.com redirects to aptacall.ai); no affiliate program known; plain link (added 2026-12-17)",
-  "status": "plain"
- },
- "gymmy": {
-  "url": "https://hellogymmy.com/en/pricing",
-  "program": "No affiliate program (vendor email says no affiliate pitch); plain link (added 2026-12-17)",
-  "status": "plain"
- },
- "coachingprotocol": {
-  "url": "https://coachingprotocol.com/bjj",
-  "program": "The Coaching Protocol (Ricavvo); no affiliate program known; plain link (added 2026-12-17)",
-  "status": "plain"
- }
+  "_note": "Plain links for now. After approval, replace url with affiliate link and set status live.",
+  "martialytics": {
+    "url": "https://www.martialytics.com/",
+    "program": "Rewardful, 40% for 12 months",
+    "status": "applied"
+  },
+  "gymdesk": {
+    "url": "https://gymdesk.com/",
+    "program": "100% of first 3 payments",
+    "status": "plain"
+  },
+  "zenplanner": {
+    "url": "https://zenplanner.com/",
+    "program": "15% then 20% for 12 months - application pending; plain link until approved",
+    "status": "pending"
+  },
+  "kicksite": {
+    "url": "https://www.kicksite.com/",
+    "program": "Customer referral: $20 + free month",
+    "status": "plain"
+  },
+  "sparkmembership": {
+    "url": "https://sparkmembership.com/",
+    "program": "Ambassador (unverified)",
+    "status": "plain"
+  },
+  "mass": {
+    "url": "https://www.mass-system.com/",
+    "program": "Federation revenue share only",
+    "status": "plain"
+  },
+  "mindbody": {
+    "url": "https://www.mindbodyonline.com/",
+    "program": "Customer credit only",
+    "status": "plain"
+  },
+  "mymusicstaff": {
+    "url": "https://www.mymusicstaff.com/",
+    "program": "No affiliate program (non-affiliate)",
+    "status": "plain"
+  },
+  "fons": {
+    "url": "https://www.studio.makemusic.com/",
+    "program": "No affiliate program (non-affiliate); Fons is now MakeMusic Studio (fons.com redirects)",
+    "status": "plain"
+  },
+  "duet": {
+    "url": "https://www.duetpartner.com/",
+    "program": "No affiliate program (non-affiliate): program not active, confirmed by Duet support 2026-10-25 (old 20% figure came from an outdated page; signup link dead)",
+    "status": "plain"
+  },
+  "mysymphony": {
+    "url": "https://www.mysymphony.net/",
+    "program": "25% recurring per scout; not applied, no approved link; plain",
+    "status": "plain"
+  },
+  "teachngo": {
+    "url": "https://www.teachngo.com/",
+    "program": "40% of first year per scout; not applied, no approved link; plain",
+    "status": "plain"
+  },
+  "wellnessliving": {
+    "url": "https://www.wellnessliving.com/",
+    "program": "WellnessLiving Partner Program (Brand Ambassador), $1,500 per signed business paid in 3x$500 via Wise; applied Oct 25, 2026, pending; plain URL until approved",
+    "status": "applied"
+  },
+  "marianatek": {
+    "url": "https://TSGFitness.referralrock.com/l/1JACOBCARMA68/",
+    "program": "Mariana Tek affiliate; Referral Rock, set up 2026-10-26 (/tools/mariana-tek/ page exists)",
+    "status": "affiliate"
+  },
+  "studio-helper": {
+    "url": "https://studiohelper.com/promo/12B827",
+    "program": "Studio Helper distributor program",
+    "status": "affiliate",
+    "note": "Studio Helper distributor, joined 2026-10-26, promo 12B827"
+  },
+  "arketa": {
+    "url": "https://www.arketa.com/",
+    "program": "Arketa Affiliate Referral Program (partner.io), $750 per Closed/Won referral; applied Oct 26, 2026 as Affiliate Partner, pending; plain URL until approved",
+    "status": "applied"
+  },
+  "virtuagym": {
+    "url": "https://business.virtuagym.com/",
+    "program": "Virtuagym Referral Program (Referral Rock), one-time $150 trainer / $300 studio / $500 gym, paid only if the referral signs a contract; registered Oct 26, 2026 (dashboard access granted); payout method not set up. The referral code stopped working by Dec 9, 2026 (the link redirected to referafriend.virtuagym.com/codenotavailable/); official business site used until Jacob provides a new code.",
+    "status": "paused",
+    "note": "Referral code invalidated; dashboard https://referafriend.virtuagym.com/v2/2"
+  },
+  "pushpress": {
+    "url": "https://www.pushpress.com/",
+    "program": "No approved affiliate program (non-affiliate)",
+    "status": "plain"
+  },
+  "recess": {
+    "url": "https://www.recess.tv/",
+    "program": "No approved affiliate program (non-affiliate)",
+    "status": "plain"
+  },
+  "rhinofit": {
+    "url": "https://www.rhinofit.ca/",
+    "program": "No approved affiliate program (non-affiliate)",
+    "status": "plain"
+  },
+  "walla": {
+    "url": "https://www.hellowalla.com/",
+    "program": "No approved affiliate program (non-affiliate)",
+    "status": "plain"
+  },
+  "vagaro": {
+    "url": "https://www.vagaro.com/",
+    "program": "No approved affiliate program (non-affiliate)",
+    "status": "plain"
+  },
+  "trainolm": {
+    "url": "https://www.trainolm.com/pricing",
+    "program": "No affiliate program confirmed; plain link",
+    "status": "plain"
+  },
+  "matpilot": {
+    "url": "https://matpilot.io/us/pricing.html",
+    "program": "No affiliate program confirmed; plain link",
+    "status": "plain"
+  },
+  "truecoach": {
+    "url": "https://truecoach.co/",
+    "program": "TrueCoach affiliate (Referral Rock), joined 2026-11-01, $75 per customer after 90 days paying. Referral code 1JACOBCARMA19 was invalidated Nov 26, 2026 (https://TSGFitness.referralrock.com/l/1JACOBCARMA19/ redirected to ReferralRock 'codenotavailable'); official site used until Jacob provides a new code.",
+    "status": "paused"
+  },
+  "trio": {
+    "url": "https://www.musicaltrio.com/",
+    "program": "No affiliate program known (non-affiliate); plain link",
+    "status": "plain"
+  },
+  "novamusic": {
+    "url": "https://trynovamusic.com/",
+    "program": "No affiliate program known (non-affiliate); plain link",
+    "status": "plain"
+  },
+  "tutortally": {
+    "url": "https://tutortally.com/",
+    "program": "No affiliate program (per developer email); plain link",
+    "status": "plain"
+  },
+  "dancebusinesssolutions": {
+    "url": "https://dancebusinesssolutions.com/dbs?am_id=jacob9124",
+    "program": "Dance Business Solutions Affiliate - £100 one-off after referred studio pays first 3 months; approved Nov 3, 2026; link am_id=jacob9124",
+    "status": "live",
+    "note": "Portal https://community.dancebusinesssolutions.com/affiliate/campaign (login j.carman991@gmail.com); welcome email Nov 3 ~11:13 AM CST"
+  },
+  "dojochamp": {
+    "url": "https://dojochamp.com/",
+    "program": "No affiliate program (per Donna Park email Nov 4, 2026); plain link",
+    "status": "plain",
+    "note": "Logo use OK (white wordmark). Regions: US, Canada, EU. Published 2026-11-04 (approved by Jacob)."
+  },
+  "hexfit": {
+    "url": "https://hexfit.com/",
+    "program": "Hexfit Affiliate Program — 20% recurring for up to 12 months (80% of first 3 prepaid months' bill; max $1,000 per sale; 2 referrals/year to stay); form submitted Nov 6, 2026 at https://hexfit.com/en/become-an-affiliate-form/ but no on-page confirmation (unconfirmed); plain URL until approved",
+    "status": "applied",
+    "note": "Moderate SSG fit (PT/coach/gym client-tracking; Xplor/Resamania partnership). Confirmation not shown after Submit; check j.carman991@gmail.com for Hexfit reply."
+  },
+  "jackrabbitclass": {
+    "url": "https://www.jackrabbitclass.com/",
+    "program": "Affiliate program not checked or joined; plain link (added 2026-11-08)",
+    "status": "plain"
+  },
+  "studiopro": {
+    "url": "https://gostudiopro.com/dance",
+    "program": "Affiliate program not checked or joined; plain link (added 2026-11-08)",
+    "status": "plain"
+  },
+  "akada": {
+    "url": "https://www.akadasoftware.com/",
+    "program": "Affiliate program not checked or joined; plain link (added 2026-11-08)",
+    "status": "plain"
+  },
+  "studiodirector": {
+    "url": "https://www.thestudiodirector.com/",
+    "program": "Affiliate program not checked or joined; plain link (added 2026-11-08)",
+    "status": "plain"
+  },
+  "wodify": {
+    "url": "https://www.wodify.com/",
+    "program": "No affiliate program checked or joined (non-affiliate)",
+    "status": "plain"
+  },
+  "maat": {
+    "url": "https://maatapp.com/pricing",
+    "program": "No affiliate program checked or joined; MAAT's page lists a gym-to-gym referral (\"Refer, earn €100\") only; plain link",
+    "status": "plain"
+  },
+  "matgoat": {
+    "url": "https://matgoat.com/en/pricing/",
+    "program": "No affiliate program checked or joined; plain link",
+    "status": "plain"
+  },
+  "bjjlink": {
+    "url": "https://bjjlink.com/pricing",
+    "program": "No affiliate program checked or joined; plain link",
+    "status": "plain"
+  },
+  "gympoint": {
+    "url": "https://gympoint.ai/pricing/",
+    "program": "Pricing page mentions a partner program (contact by message, no application platform); not applied; plain link",
+    "status": "plain"
+  },
+  "iclasspro": {
+    "url": "https://www.iclasspro.com/",
+    "program": "Affiliate program not checked or joined; plain link (added 2026-11-10)",
+    "status": "plain"
+  },
+  "teamup": {
+    "url": "https://goteamup.com/",
+    "program": "No affiliate program checked or joined (non-affiliate)",
+    "status": "plain"
+  },
+  "finegym": {
+    "url": "https://www.finegym.io/pricing",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+    "status": "plain"
+  },
+  "stepsi": {
+    "url": "https://www.stepsi.dance/pricing",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+    "status": "plain"
+  },
+  "spoteca": {
+    "url": "https://spoteca.com/dance-studio-management-software",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+    "status": "plain"
+  },
+  "userssolutions": {
+    "url": "https://users.solutions/pricing.html",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+    "status": "plain"
+  },
+  "squareappointments": {
+    "url": "https://squareup.com/us/en/appointments/pricing",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+    "status": "plain"
+  },
+  "stripe": {
+    "url": "https://stripe.com/pricing",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-29)",
+    "status": "plain"
+  },
+  "mystudio": {
+    "url": "https://www.mystudio.io/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
+    "status": "plain"
+  },
+  "kekoa": {
+    "url": "https://kekoa.app/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
+    "status": "plain"
+  },
+  "dojozeus": {
+    "url": "https://dojozeus.com/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
+    "status": "plain"
+  },
+  "dojomesh": {
+    "url": "https://www.dojomesh.com/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
+    "status": "plain"
+  },
+  "konjo": {
+    "url": "https://getkonjo.com/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-11-30)",
+    "status": "plain"
+  },
+  "enrollio": {
+    "url": "https://payments.enrollio.ai/account-creation?ref=jacob-0e8fde",
+    "program": "Enrollio affiliates (FirstPromoter), $148 per active studio (capped at $1,000 per studio); joined Dec 4, 2026; referral link ref=jacob-0e8fde",
+    "status": "live",
+    "note": "Dashboard via FirstPromoter; payout method not selected (left alone). CTA uses the account-creation referral link."
+  },
+  "punchpass": {
+    "url": "https://punchpass.com/pricing/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
+    "status": "plain"
+  },
+  "dancestudiomanager": {
+    "url": "https://www.dancestudiomanager.com/pricing/",
+    "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
+    "status": "plain"
+  },
+  "classmanager": {
+    "url": "https://classmanager.com/prices",
+    "program": "No affiliate program checked or joined; plain link (added 2026-12-15)",
+    "status": "plain"
+  },
+  "clientberry": {
+    "url": "https://getclientberry.com/en/",
+    "program": "No affiliate program (per developer email); plain link (added 2026-12-17)",
+    "status": "plain"
+  },
+  "aptabook": {
+    "url": "https://aptacall.ai/",
+    "program": "AptaBook, now AptaCall (aptabook.com redirects to aptacall.ai); no affiliate program known; plain link (added 2026-12-17)",
+    "status": "plain"
+  },
+  "gymmy": {
+    "url": "https://hellogymmy.com/en/pricing",
+    "program": "No affiliate program (vendor email says no affiliate pitch); plain link (added 2026-12-17)",
+    "status": "plain"
+  },
+  "coachingprotocol": {
+    "url": "https://coachingprotocol.com/bjj",
+    "program": "The Coaching Protocol (Ricavvo); no affiliate program known; plain link (added 2026-12-17)",
+    "status": "plain"
+  },
+  "dojoexpert": {
+    "url": "https://www.dojoexpert.com/pricing.aspx",
+    "program": "No affiliate program checked or joined; plain link (added 2026-12-26)",
+    "status": "plain"
+  }
 }
