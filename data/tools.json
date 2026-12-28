@@ -147,7 +147,7 @@
       "$25-$40/mo more without Gymdesk Payments (Gymdesk Payments: US and Canada)",
       "Door access ($100/mo) and branded app ($100/mo) are add-ons"
     ],
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-28",
     "add_ons": "Branded member app (your gym's own App Store and Google Play listing) $100/mo, first month free; door access $100/mo for up to 3 doors, then $29 per extra door (pricing page, checked 2026-12-10); SMS is a usage-based add-on (monthly fee for a texting number plus a per-message rate, varies by region; amounts not published). Email and push notifications included (SMS page, checked 2026-11-24)",
     "parent_portal": "Members book from their phone; your own branded App Store and Google Play app is a $100/mo add-on, first month free (pricing page)",
     "autopay": "Yes: recurring and one-time billing, automatic retry schedule for failed payments, expired-card/overdue links, daily billing report email, and Gymdesk Payments or own Stripe/Square/Authorize.net/GoCardless/Ezypay (billing feature page)"
@@ -502,7 +502,7 @@
       "Starter omits SMS reminders, Pick-a-Spot, room/resource management, promo codes, email/SMS marketing and Branded App eligibility",
       "No dedicated martial arts belt-testing, stripe or curriculum system (visit-count triggers only)"
     ],
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-28",
     "parent_portal": "Branded Mobile App: unavailable on Starter; paid add-on on Accelerate and Ultimate (pricing page plan table, checked 2026-12-24)",
     "autopay": "Yes: automatic membership renewals and automatic late-cancel/no-show fees when using Mindbody Payments with a card on file (pricing page FAQ, checked 2026-12-24)",
     "add_ons": "AI Concierge (add-on on Accelerate; included on Ultimate); Branded Mobile App (add-on on Accelerate and Ultimate; unavailable on Starter); Promoted Intro Offers and dynamic pricing in the Mindbody app; Mindbody Capital and Insurance (US); data migration fees may apply — add-on prices are not published",
@@ -823,7 +823,7 @@
       "Onboarding typically takes five to eight weeks",
       "Marketing automation and two-way texting need Core + Growth or above"
     ],
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-28",
     "who_html": "<p>Mariana Tek describes itself as software for boutique fitness studios that want a high-end, branded customer experience, from single-location studios to global brands and franchises. Its customers run group classes including pilates (Lagree, Megaformer and mat), yoga, barre, indoor cycling, HIIT and boxing. Mariana Tek says typical onboarding takes five to eight weeks with dedicated onboarding specialists and a demo environment. Every plan includes multi-location management, unlimited classes and instructors, intro offers, packs and memberships, CRM, reporting, kiosk check-in, digital waivers and transactional emails.</p>",
     "compare_html": "<p><a href=\"/tools/mindbody/\">Mindbody</a> publishes an entry price (from $79/mo per location) and lists studios on its consumer app, with a 20% fee (capped at $30) on new clients' first app purchase. Mariana Tek publishes no prices and focuses on your own branded app instead of a marketplace. <a href=\"/tools/zen-planner/\">Zen Planner</a> (from $99/mo) and <a href=\"/tools/gymdesk/\">Gymdesk</a> (from $75/mo) publish prices and suit membership gyms and martial arts schools; Mariana Tek is aimed at boutique class studios with features like pick-a-spot floor plans for reformers and bikes. See also <a href=\"/studios/yoga/\">yoga studio tools</a> and <a href=\"/best-dance-studio-software/\">dance and yoga studio software compared</a>.</p>"
   },
@@ -1094,7 +1094,7 @@
       "Starter plan is limited to one staff member",
       "Card processing rates not published on the pricing page"
     ],
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-28",
     "autopay": "Yes: memberships and auto-pay billing (pricing page)",
     "parent_portal": "Branded client web portal and Achieve client app (pricing page)"
   },
@@ -1111,19 +1111,19 @@
     "plans": [
       {
         "name": "Lite",
-        "users": "1 admin login; 100 emails a month; SMS $99/mo for 500; branded app and Financial Suite are add-ons; for solo and new studios",
+        "users": "1 admin login; $10 of AI credits to start; Marketing Suite $99/mo add-on (10,000 emails and 2,500 SMS a month); branded app and Financial Suite are add-ons; for solo and new studios",
         "monthly_no_commit": "$59/mo",
         "annual": "2 months free when you pay annually (dollar total not shown)"
       },
       {
         "name": "Core",
-        "users": "Unlimited admin logins; $10 of AI credits a month; emails $99/mo for 10,000; SMS $99/mo for 2,500; branded app and Financial Suite are add-ons; for growing studios",
+        "users": "Unlimited admin logins; $10 of AI credits to start; Marketing Suite $99/mo add-on (10,000 emails and 2,500 SMS a month); branded app and Financial Suite are add-ons; for growing studios",
         "monthly_no_commit": "unknown (custom quote)",
         "annual": "unknown"
       },
       {
         "name": "The Bundle",
-        "users": "Unlimited admin logins; $25 of AI credits a month; 10,000 emails and 2,500 SMS included; branded app included; Financial Suite is an add-on; for studios ready to scale",
+        "users": "Unlimited admin logins; $10 of AI credits to start; 10,000 emails and 2,500 SMS included; branded app included; Financial Suite is an add-on; for studios ready to scale",
         "monthly_no_commit": "unknown (custom quote)",
         "annual": "unknown"
       }
@@ -1149,7 +1149,7 @@
       "Lite card payments start at 5.9% + $0.30 per transaction",
       "Core and the Bundle prices are custom quotes"
     ],
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-28",
     "autopay": "Yes: memberships and recurring packages (pricing page)",
     "parent_portal": "Client booking app (pricing page)"
   },
@@ -1161,8 +1161,8 @@
       "yoga",
       "dance"
     ],
-    "free_trial": "unknown",
-    "contract": "unknown (the billing-term FAQ we saw on Nov 4 is no longer on the pricing page, checked 2026-11-14)",
+    "free_trial": "No free trial; 5-minute tour or live demo (pricing page, checked 2026-12-28)",
+    "contract": "1-year minimum contract, billed monthly, with 1-, 2- or 3-year term options (pricing page, checked 2026-12-28)",
     "plans": [
       {
         "name": "Core",
@@ -1206,7 +1206,7 @@
       "Highest published entry price on this page",
       "Add-on prices and multi-location pricing not published"
     ],
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-28",
     "autopay": "Plans and intro offers with failed-payment reminders (pricing page)",
     "parent_portal": "Walla client app (pricing page)",
     "add_ons": "Branded studio app and Marketing Suite can be added to Core; Retention Suite, Concierge Agent and Walla Voice can be added to Core and Pro; add-on prices not published (\"ask us for add-on pricing\"). Essentials onboarding is included on every plan; Signature migration is an extra for studios switching platforms (pricing page, checked 2026-12-09)"
@@ -1232,7 +1232,7 @@
     "extra_user": "$10/mo per extra bookable calendar (US), up to 7 licenses; more employees free after that",
     "card_fee": "unknown (Vagaro Merchant Services rates not published on pricing page); optional \"Free with Credit Card Processing\" plan: you can add a platform fee of up to 3% on client transactions to pay for the subscription, which can be as low as $0/mo with enough volume (volume not published; pricing page, checked 2026-12-04)",
     "belt_tracking": "unknown",
-    "attendance": "unknown",
+    "attendance": "Yes: Check-In App add-on ($10/mo) lets customers check themselves in for a class by scanning a QR code (pricing page, checked 2026-12-28)",
     "online_booking": "Yes: booking widget, plus booking through Google, Apple Maps, Instagram and Facebook (pricing page)",
     "rating": "unknown",
     "sources": [
@@ -1250,7 +1250,7 @@
       "Price rises $10/mo per bookable calendar up to 7",
       "Card processing rates not published on pricing page"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-28",
     "add_ons": "Text marketing from $20/mo, email marketing free to start, forms $10/mo, online shopping cart $10/mo, MySite website builder $20/mo, branded app $100/mo, payroll $34/mo + $5 per employee, check-in app $10/mo, live stream $10/mo, QuickBooks $10/mo, Xero $30/mo (pricing page, checked 2026-12-10). Free card reader requires 12 months on Vagaro Merchant Services or a $150 early cancellation fee"
   },
   {
