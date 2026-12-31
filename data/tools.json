@@ -973,7 +973,7 @@
       "Members pay about 5% on every checkout payment",
       "Exact fee is described as 'about 5%', not a fixed published rate"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "autopay": "Yes: memberships with automatic retry of failed payments (pricing page)",
     "parent_portal": "Family accounts: several children under one payer and one login (pricing page)"
   },
@@ -1233,7 +1233,7 @@
     "card_fee": "unknown (Vagaro Merchant Services rates not published on pricing page); optional \"Free with Credit Card Processing\" plan: you can add a platform fee of up to 3% on client transactions to pay for the subscription, which can be as low as $0/mo with enough volume (volume not published; pricing page, checked 2026-12-04)",
     "belt_tracking": "unknown",
     "attendance": "Yes: Check-In App add-on ($10/mo) lets customers check themselves in for a class by scanning a QR code (pricing page, checked 2026-12-28)",
-    "online_booking": "Yes: booking widget, plus booking through Google, Apple Maps, Instagram and Facebook (pricing page)",
+    "online_booking": "Yes: booking widget, plus booking through Instagram, Facebook and Apple Maps; waitlist options and optional appointment approval (pricing and online booking pages, checked 2026-12-31)",
     "rating": "unknown",
     "sources": [
       "https://www.vagaro.com/pro/pricing",
@@ -1250,7 +1250,7 @@
       "Price rises $10/mo per bookable calendar up to 7",
       "Card processing rates not published on pricing page"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "add_ons": "Text marketing from $20/mo, email marketing free to start, forms $10/mo, online shopping cart $10/mo, MySite website builder $20/mo, branded app $100/mo, payroll $34/mo + $5 per employee, check-in app $10/mo, live stream $10/mo, QuickBooks $10/mo, Xero $30/mo (pricing page, checked 2026-12-10). Free card reader requires 12 months on Vagaro Merchant Services or a $150 early cancellation fee"
   },
   {
@@ -1641,10 +1641,10 @@
     "extra_user": "Priced by total student count at month end; student-count breakpoints above the $49 starting tier are not published (pricing page)",
     "card_fee": "Integrated ePayments (Jackrabbit Pay) for cards and bank drafts; option to pass card processing fees to families, next-day payouts, Buy Now Pay Later (Klarna, Affirm) and capital loans; rates not published (ePayments page)",
     "belt_tracking": "Not applicable (dance studio tool); no belt ranks listed",
-    "attendance": "unknown (not listed on the pages we checked)",
-    "online_booking": "Yes: online registration and enrollment, class scheduling (pricing page)",
+    "attendance": "Yes: electronic attendance in the Staff Portal and family self check-in (class management and parent experience pages, checked 2026-12-31)",
+    "online_booking": "Yes: online registration, optional waitlists (staff enroll from the waitlist), makeups and private lesson appointments (class management, appointments and help pages, checked 2026-12-31)",
     "autopay": "Yes: automated tuition billing (jackrabbitdance.com)",
-    "parent_portal": "Parent engagement tools; custom-branded parent app only with Jackrabbit Plus (pricing page)",
+    "parent_portal": "Yes: Parent Portal for enrollment, account details, makeups and absences; custom-branded app with Jackrabbit Plus (parent experience and pricing pages, checked 2026-12-31)",
     "rating": "unknown",
     "sources": [
       "https://www.jackrabbitclass.com/pricing/",
@@ -1664,7 +1664,7 @@
       "Branded app costs extra ($93/mo+ plus $169 setup)",
       "No published free trial or processing rates"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "who_html": "<p>Jackrabbit sells one class-management product to gymnastics gyms, swim schools, cheer programs, music schools and dance studios, and markets a dance edition as Jackrabbit Dance. It says it has served 7,000+ businesses since 2004. Dance features it lists: automated tuition billing, recital planning, costume sizing and ordering, policies and waivers by class or by recreational vs competitive level, parent engagement tools and an integration marketplace.</p>",
     "compare_html": "<p>Jackrabbit's $49/mo entry price is in the same range as <a href=\"/tools/studio-pro/\">Studio Pro</a> ($49/mo, unlimited students) and <a href=\"/tools/akada/\">Akada</a> ($60/mo flat), but Jackrabbit rises with student count and the higher tiers aren't published. <a href=\"/tools/studio-director/\">The Studio Director</a> publishes its full student-count table. See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
   },
@@ -1701,7 +1701,7 @@
     "card_fee": "Studio Pro Merchant Services (powered by Stripe): from 2.66% + $0.25 for U.S. merchants; ACH bank payments offered; third-party processors (Stripe, PayPal, Authorize.net) incur a 1.35% Studio Pro tech fee on top of the processor's fee; optional surcharging up to 3% (payment processing page)",
     "belt_tracking": "Not applicable (dance studio tool); no belt ranks listed",
     "attendance": "unknown (not listed on the pricing page)",
-    "online_booking": "Yes: class scheduling and registration on every plan (pricing page)",
+    "online_booking": "Yes: class scheduling and registration on every plan; waitlists turn on when a class has a maximum size (pricing and dance registration pages, checked 2026-12-31)",
     "autopay": "Yes: tuition management and integrated payment processing on every plan (pricing page)",
     "parent_portal": "Yes: Parent Portal app on every plan (pricing page)",
     "add_ons": "Elite texts beyond 3,000/mo are $0.02 per message; additional call and texting fees apply on lower plans",
@@ -1724,7 +1724,7 @@
       "1.35% tech fee if you use a third-party payment processor",
       "Contract terms not published"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "who_html": "<p>Studio Pro is the current name of DanceStudio-Pro (dancestudio-pro.com now redirects to gostudiopro.com/dance). It also sells versions for cheer, gymnastics and other class programs and says it serves 7,000+ educators. It offers free data import from a spreadsheet.</p>",
     "compare_html": "<p>Studio Pro and <a href=\"/tools/akada/\">Akada</a> are both flat-priced with recital and costume tools; Akada is $60/mo with every feature and Studio Pro is $49-$165/mo by plan. See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
   },
@@ -1735,7 +1735,7 @@
     "trades": [
       "dance"
     ],
-    "free_trial": "unknown (not published; 1:1 demo offered)",
+    "free_trial": "30-day free trial (registration and scheduling pages, checked 2026-12-31); 1:1 demo also offered",
     "contract": "unknown (not published)",
     "plans": [
       {
@@ -1749,14 +1749,15 @@
     "card_fee": "Card payments through the parent portal; recurring billing with Stripe enabled (FAQ); processing rates not published",
     "belt_tracking": "Not applicable (dance studio tool); no belt ranks listed",
     "attendance": "Yes: instructors take attendance in the Akada Studio app; attendance reports (FAQ, homepage)",
-    "online_booking": "Yes: online registration with admin review and approvals; class scheduling (pricing page, FAQ)",
+    "online_booking": "Yes: online registration with admin review and approvals; class scheduling with alerts for student, instructor and room conflicts (pricing, features and FAQ pages, checked 2026-12-31)",
     "autopay": "Yes: families can save a card and opt into recurring payments with Stripe enabled (FAQ)",
     "parent_portal": "Yes: Akada Portal app for families to register, view schedules and pay (FAQ)",
     "rating": "unknown",
     "sources": [
       "https://www.akadasoftware.com/pricing/",
       "https://www.akadasoftware.com/faqs/",
-      "https://www.akadasoftware.com/"
+      "https://www.akadasoftware.com/",
+      "https://www.akadasoftware.com/registration/"
     ],
     "best_for": "Small and mid-size dance studios that want every feature at one flat $60/mo price",
     "starting_price": "$60/mo (flat, all features)",
@@ -1766,11 +1767,10 @@
       "Recital and costume sizing/billing plus staff time tracking"
     ],
     "cons": [
-      "No published free trial",
       "Contract terms not published",
       "Processing rates not published"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "who_html": "<p>Akada is a family-run company that says it has built dance studio software for over 30 years (one homepage testimonial refers to its older Danceworks product). Features it lists: online registration with approvals, class scheduling with conflict finding, tuition billing and digital payments, staff time tracking, performance and recital scheduling with costume sizing and billing, 200+ reports, free texting and 2-way messaging, and two apps (Akada Portal for families, Akada Studio for instructors).</p>",
     "compare_html": "<p>Akada's $60/mo flat price sits between <a href=\"/tools/studio-pro/\">Studio Pro</a> Essentials ($49/mo) and Premier ($79/mo). See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
   },
@@ -1819,7 +1819,7 @@
     "card_fee": "US credit card processing with PaySimple as low as 2.49% + $0.29; actual rate depends on a rate review (payment processing page). Pricing page also mentions Stripe for Buy Now, Pay Later and cash advances. Using its payments lowers the subscription (e.g. $39 vs $65/mo for 0-100 students)",
     "belt_tracking": "Not applicable (dance studio tool); no belt ranks listed",
     "attendance": "Yes: attendance reports (homepage)",
-    "online_booking": "Yes: online enrollment through the parent portal, including trial and makeup class requests (homepage)",
+    "online_booking": "Yes: online enrollment through the parent portal, including trial and makeup class requests; waitlists with automatic notification when a spot opens (homepage and features pages, checked 2026-12-31)",
     "autopay": "Yes: card or bank info kept on file for checkout (homepage)",
     "parent_portal": "Yes: customer portal for online registration, schedules and payments (pricing page, homepage)",
     "rating": "unknown",
@@ -1841,7 +1841,7 @@
       "Trial length is described as both 30 and 15 days in its FAQ",
       "Only a starting card processing rate is published"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "who_html": "<p>The Studio Director markets itself mainly to dance studios and gymnastics businesses and also lists cheer, fitness, martial arts, music, pilates, yoga and youth sports. Features it lists: texting and email with drip campaigns, virtual class links, events and recitals with ticket sales, stored card and bank payments, online enrollment through a parent portal, reports, and costume management with preloaded vendor size charts.</p>",
     "compare_html": "<p>For a studio under 100 students using built-in payments, The Studio Director's $39/mo is below <a href=\"/tools/studio-pro/\">Studio Pro</a> ($49/mo) and <a href=\"/tools/akada/\">Akada</a> ($60/mo). See <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
   },
@@ -2090,7 +2090,7 @@
     "card_fee": "US & Canada: Visa/Mastercard/Discover 2.9%, AmEx 3.5%, eCheck 1%; per transaction fee $0.50; monthly gateway fee $10; monthly eCheck fee $10; chargeback $25 (payment services page). Next-Day Funding on Premium (US and Australia)",
     "belt_tracking": "Not belt ranks; Skill Tracking & Student Evaluations listed (pricing page)",
     "attendance": "Yes: attendance tracking and check-in kiosk mode (pricing page)",
-    "online_booking": "Yes: class/event booking and management, appointments and private lessons, party booking (pricing page)",
+    "online_booking": "Yes: class/event booking and management, makeup tokens and punch passes; appointments and private lessons on Elite and Premium (pricing and dance pages, checked 2026-12-31)",
     "parent_portal": "iClassPro app on every plan; branded app optional at $499 setup + $150/mo (pricing page)",
     "add_ons": "Branded App $499 setup + $150/mo; Growth Engine (CRM/leads) $59/mo; outbound texts $0.03 per credit in US/Canada (inbound free); website Kickstart Package from $899 (pricing page)",
     "rating": "unknown",
@@ -2113,7 +2113,7 @@
       "Premium requires a 12-month commitment",
       "Processing rates and free trial not published"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "who_html": "<p>iClassPro's pricing page says its plans suit gymnastics, cheer, swim and dance schools of every size. Features it lists on its plans: class and event booking, point of sale with inventory, reporting dashboard, payment services with next-day funding on Premium (US and Australia), the iClassPro app, skill tracking and student evaluations, staff management and time clock, check-in kiosk mode, online waivers and policies, make-up tokens, punch passes, marketing communications with 2-way texting, Autopilot automations, QuickBooks sync, party booking and appointments (Elite and Premium), and one DIY website per location (Premium).</p>",
     "compare_html": "<p>iClassPro starts at $139/mo per location. Dance-focused tools publish lower entry prices: <a href=\"/tools/studio-director/\">The Studio Director</a> ($39-$65/mo for 0-100 students), <a href=\"/tools/studio-pro/\">Studio Pro</a> ($49/mo, unlimited students), <a href=\"/tools/jackrabbit-class/\">Jackrabbit Class</a> (from $49/mo) and <a href=\"/tools/akada/\">Akada</a> ($60/mo flat). See <a href=\"/jackrabbit-alternatives/\">Jackrabbit alternatives</a> and <a href=\"/dance-studio-software-comparison/\">dance studio software compared</a>.</p>"
   },
