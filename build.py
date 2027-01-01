@@ -211,6 +211,12 @@ def afflink(key, text):
     a = aff[key]; rel = "nofollow noopener" if a.get("status") in ("plain", "paused") else "sponsored nofollow noopener"
     return f'<a class="cta" href="{e(a["url"])}" rel="{rel}" target="_blank">{e(text)}</a>'
 
+def tool_cards_html(t, ts):
+    # Hubs whose body already lists every tool can drop the repeated cards.
+    if t.get("hide_tool_cards"):
+        return "<h2 id='tools'>Side-by-side comparison</h2>"
+    return f"<h2 id='tools'>Tools</h2><div class='grid tools-g'>{''.join(toolcard(x) for x in ts)}</div><h2>Side-by-side comparison</h2>"
+
 def table(slugs):
     ts = [tools[s] for s in slugs]
     rows = [("Starting price", lambda t: t["starting_price"]), ("Pricing basis", lambda t: t["extra_user"]), ("Free trial", lambda t: t["free_trial"]),
@@ -457,7 +463,8 @@ def similar(x, k=4):
     return f"<section class='related'><h2>Similar tools</h2><ul>{li}</ul></section>"
 
 def build():
-    global tools, pages
+    global tools, pages, trades
+    trades = [expand_obj(t) for t in json.loads((D/"trades.json").read_text())]
     tools = {t["slug"]: expand_obj(t) for t in json.loads((D/"tools.json").read_text())}
     pages = [expand_obj(json.loads(pf.read_text())) for pf in PAGE_FILES]
     if OUT.exists(): shutil.rmtree(OUT)
@@ -523,7 +530,7 @@ def build():
         lm(path, gitdate(D/"trades.json"), *[x.get("last_verified") for x in ts])
         write(path, layout(path, (t["seo_title"].replace("{n}", str(len(ts))) if t.get("seo_title") else fit_title(f"{t['name']} Software: Tools, Prices & Comparisons ({LC[:4]})", f"{t['name']} Software: {len(ts)} Tools Compared ({LC[:4]})")),
             (t["seo_description"].replace("{n}", str(len(ts))) if t.get("seo_description") else None) or fit_desc(f"{t['name']} software compared: ", [x['name'] for x in ts], f"Sourced prices and trials, checked {LC}."),
-            f"{pic(t['key'])}<div class='ph'>{icon(t['key'],'ic big')}<h1>{e(t.get('h1','').replace('{n}', str(len(ts))) or t['name']+' software')}</h1></div><p class='lead'>{t['intro']}{(' '+t['lead_html']) if t.get('lead_html') else ''}</p>{trustbar(t.get('last_verified') or min((x['last_verified'] for x in ts if x.get('last_verified')), default=None))}{current_offers_html([x['slug'] for x in ts])}{t.get('body_html','')}<h2 id='tools'>Tools</h2><div class='grid tools-g'>{''.join(toolcard(x) for x in ts)}</div><h2>Side-by-side comparison</h2>{table([x['slug'] for x in ts])}<ul class='sr'>{li}</ul>" + (f"<h2>Guides</h2><ul>{rel}</ul>" if rel else "") + SIGNUP + ("<h2 id='faq'>FAQ</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q,a in t["faq"]) if t.get("faq") else ""),
+            f"{pic(t['key'])}<div class='ph'>{icon(t['key'],'ic big')}<h1>{e(t.get('h1','').replace('{n}', str(len(ts))) or t['name']+' software')}</h1></div><p class='lead'>{t['intro']}{(' '+t['lead_html']) if t.get('lead_html') else ''}</p>{trustbar(t.get('last_verified') or min((x['last_verified'] for x in ts if x.get('last_verified')), default=None))}{current_offers_html([x['slug'] for x in ts])}{t.get('body_html','')}{tool_cards_html(t, ts)}{table([x['slug'] for x in ts])}<ul class='sr'>{li}</ul>" + (f"<h2>Guides</h2><ul>{rel}</ul>" if rel else "") + SIGNUP + ("<h2 id='faq'>FAQ</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q,a in t["faq"]) if t.get("faq") else ""),
             [crumbs([("Home","/"),(t["name"],path)])] + ([{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in t["faq"]]}] if t.get("faq") else [])))
     PIMG = {slug: k for _, slug, k in page_targets()}
     # tools

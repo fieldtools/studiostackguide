@@ -72,6 +72,28 @@
       "source_label": "WellnessLiving pricing page",
       "ends_at": "2026-12-16T08:00:00Z",
       "last_verified": "2026-12-09"
+    },
+    {
+      "id": "wodify-99-2027-01",
+      "tool_slugs": [
+        "wodify"
+      ],
+      "headline": "Current Wodify offer, book a demo by Jan 31, 2027",
+      "body_html": "<p><strong>Current Wodify offer, book a demo by Jan 31, 2027.</strong> Wodify's pricing page and <a href=\"https://www.wodify.com/p/wodify-pricing\" rel=\"nofollow noopener\">offer page</a>, checked January 1, 2027, advertise $100 off every month if you book a demo by January 31. The offer page shows a starting price of $99/mo per location (list $199) and says the discount is for life. Its earlier deferred-payment offer required signing up by December 31, 2026.</p>",
+      "source_url": "https://www.wodify.com/pricing",
+      "source_label": "Wodify pricing page",
+      "ends_at": "2027-02-01T08:00:00Z",
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "dojomesh-web-2027-01",
+      "tool_slugs": [],
+      "headline": "DojoMesh custom website offer through Jan 31, 2027",
+      "body_html": "<p>DojoMesh: start a free trial by January 31, 2027 and the custom website add-on is free for six months from launch.</p>",
+      "source_url": "https://www.dojomesh.com/pricing/",
+      "source_label": "DojoMesh pricing page",
+      "ends_at": "2027-02-01T08:00:00Z",
+      "last_verified": "2027-01-01"
     }
   ]
 }
